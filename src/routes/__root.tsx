@@ -56,7 +56,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Chama Viva" },
       { name: "description", content: "Artigos bíblicos e guias práticos para uma fé cristã pentecostal vivida no dia a dia." },
-      { name: "author", content: "Equipe editorial Chama Viva" },
+      { name: "author", content: "Chama Viva" },
       { property: "og:title", content: "Chama Viva" },
       { property: "og:description", content: "Artigos bíblicos e guias práticos para uma fé cristã pentecostal vivida no dia a dia." },
       { property: "og:type", content: "website" },
