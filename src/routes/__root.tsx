@@ -15,23 +15,15 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
-      <div className="max-w-md text-center">
-        <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
-        </p>
-        <div className="mt-6">
-          <Link
-            to="/"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Go home
-          </Link>
-        </div>
+    <main className="mx-auto flex min-h-[60vh] max-w-3xl items-center justify-center px-5 py-16 text-center">
+      <div>
+        <p className="font-semibold uppercase tracking-[0.18em] text-primary">Chama Viva</p>
+        <h1 className="mt-3 font-serif text-6xl font-bold">404</h1>
+        <h2 className="mt-3 font-serif text-2xl font-semibold">Não encontramos esta página</h2>
+        <p className="mx-auto mt-3 max-w-lg text-muted-foreground">O endereço pode ter mudado. Volte aos artigos para continuar sua leitura.</p>
+        <Link to="/" className="mt-7 inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground transition hover:brightness-110">Ir para a página inicial</Link>
       </div>
-    </div>
+    </main>
   );
 }
 
@@ -43,60 +35,37 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
-      <div className="max-w-md text-center">
-        <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
-        </h1>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
-        </p>
-        <div className="mt-6 flex flex-wrap justify-center gap-2">
-          <button
-            onClick={() => {
-              router.invalidate();
-              reset();
-            }}
-            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            Try again
-          </button>
-          <a
-            href="/"
-            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
-          >
-            Go home
-          </a>
+    <main className="mx-auto flex min-h-[60vh] max-w-3xl items-center justify-center px-5 py-16 text-center">
+      <div>
+        <p className="font-semibold uppercase tracking-[0.18em] text-primary">Chama Viva</p>
+        <h1 className="mt-3 font-serif text-3xl font-semibold">Esta página não carregou</h1>
+        <p className="mx-auto mt-3 max-w-lg text-muted-foreground">Tente novamente. Se o problema continuar, volte ao início e escolha outro artigo.</p>
+        <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <button onClick={() => { router.invalidate(); reset(); }} className="min-h-11 rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground transition hover:brightness-110">Tentar novamente</button>
+          <a href="/" className="inline-flex min-h-11 items-center rounded-full border px-6 py-3 font-semibold transition hover:bg-accent">Página inicial</a>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Chama Viva" },
-      { name: "description", content: "Blog cristão pentecostal: Palavra, Espírito e esperança." },
-      { name: "author", content: "Lovable" },
+      { name: "description", content: "Artigos bíblicos e guias práticos para uma fé cristã pentecostal vivida no dia a dia." },
+      { name: "author", content: "Equipe editorial Chama Viva" },
       { property: "og:title", content: "Chama Viva" },
-      { property: "og:description", content: "Blog cristão pentecostal: Palavra, Espírito e esperança." },
+      { property: "og:description", content: "Artigos bíblicos e guias práticos para uma fé cristã pentecostal vivida no dia a dia." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
+      { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;600&display=swap" },
+      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
@@ -109,13 +78,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR">
-      <head>
-        <HeadContent />
-      </head>
-      <body>
-        {children}
-        <Scripts />
-      </body>
+      <head><HeadContent /></head>
+      <body>{children}<Scripts /></body>
     </html>
   );
 }
@@ -125,16 +89,29 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <header className="border-b">
-        <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4">
-          <Link to="/" className="font-serif text-2xl font-bold">Chama <span className="text-primary">Viva</span></Link>
-          <span className="text-sm text-muted-foreground">Blog pentecostal</span>
+      <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
+      <header className="site-header">
+        <div className="site-header-inner">
+          <Link to="/" className="brand" aria-label="Chama Viva, página inicial">Chama <span>Viva</span></Link>
+          <p className="brand-note">Palavra · Espírito · Esperança</p>
+          <nav className="site-nav" aria-label="Navegação principal">
+            <Link to="/">Início</Link>
+            <a href="/#artigos">Artigos</a>
+            <Link to="/sobre">Sobre</Link>
+            <Link to="/privacidade">Privacidade</Link>
+          </nav>
         </div>
       </header>
       <Outlet />
-      <footer className="border-t py-8 text-center text-sm text-muted-foreground">
-        “Não por força nem por violência, mas pelo meu Espírito.” — Zacarias 4.6
+      <footer className="site-footer">
+        <p className="footer-verse">“Não por força nem por violência, mas pelo meu Espírito.” <span>— Zacarias 4:6</span></p>
+        <nav aria-label="Navegação do rodapé">
+          <Link to="/">Início</Link>
+          <a href="/#artigos">Artigos</a>
+          <Link to="/sobre">Sobre o Chama Viva</Link>
+          <Link to="/privacidade">Política de Privacidade</Link>
+        </nav>
+        <p className="footer-copy">Conteúdo bíblico para estudo e edificação. © {new Date().getFullYear()} Chama Viva.</p>
       </footer>
     </QueryClientProvider>
   );
