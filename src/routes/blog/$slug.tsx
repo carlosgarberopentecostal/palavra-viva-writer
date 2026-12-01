@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { getPost, formatDate, type Block } from "../../lib/posts";
+import { getPost, formatDate, posts, type Block } from "../../lib/posts";
 
 const siteOrigin = "https://palavra-viva-writer.lovable.app";
 const courseUrl = "https://go.hotmart.com/M107871308V";
@@ -112,12 +112,12 @@ function CourseCta({ location }: { location: "top" | "middle" | "end" }) {
 
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Curso recomendado">
-      <p className="font-serif text-xl">Quer aprofundar sua preparação para pregar?</p>
+      <p className="font-serif text-xl">{location === "top" ? "Uma formação complementar para continuar aprendendo" : location === "middle" ? "Organize seu próximo passo como pregador" : "Conheça os detalhes antes de decidir"}</p>
       <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed">Conheça o Curso Manual Completo Pregador Vocacionado e avalie se o conteúdo atende ao seu momento de estudo.</p>
       <a href={courseUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${label} (abre em nova aba)`}>
         {label}
       </a>
-      <p className="mt-3 text-sm text-muted-foreground">Link de afiliado: podemos receber comissão se você comprar por este link, sem custo adicional indicado ao comprador. Confira os detalhes e as condições na página oficial.</p>
+      {location === "top" && <p className="mt-3 text-sm text-muted-foreground">Este artigo contém link de afiliado. Podemos receber comissão se você comprar por ele, sem custo adicional indicado ao comprador. Confira as informações atualizadas na página oficial.</p>}
     </aside>
   );
 }
@@ -125,6 +125,7 @@ function CourseCta({ location }: { location: "top" | "middle" | "end" }) {
 function PostPage() {
   const post = Route.useLoaderData();
   const headings = post.blocks.filter((block): block is Extract<Block, { type: "h2" }> => block.type === "h2");
+  const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
 
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 pt-10">
@@ -172,6 +173,20 @@ function PostPage() {
           </div>
         ))}
       </article>
+
+      {relatedPosts.length > 0 && (
+        <nav className="my-12 rounded-2xl bg-secondary p-6" aria-label="Artigos relacionados sobre pregação">
+          <h2 className="text-center font-serif text-2xl">Continue estudando</h2>
+          <ul className="mt-4 space-y-3">
+            {relatedPosts.map((related) => (
+              <li key={related.slug}>
+                <a href={`/blog/${related.slug}`} className="font-semibold text-primary underline underline-offset-4">{related.title}</a>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{related.description}</p>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       <CourseCta location="end" />
 
