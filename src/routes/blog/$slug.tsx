@@ -103,30 +103,65 @@ function Content({ block }: { block: Block }) {
   }
 }
 
-function CourseCta({ location }: { location: "top" | "middle" | "end" }) {
-  const label = location === "top"
-    ? "Ver o conteúdo do curso"
-    : location === "middle"
-      ? "Conhecer o Curso Manual Completo Pregador Vocacionado"
-      : "Conferir conteúdo e condições na Hotmart";
-
+const courseCtaCopy: Record<string, { top: { heading: string; body: string; label: string; disclosure: string }; middle: { heading: string; body: string; label: string }; end: { heading: string; body: string; label: string } }> = {
+  "como-preparar-sermao-biblico-passo-a-passo": {
+    top: { heading: "Formação para aprofundar a preparação bíblica", body: "Consulte o programa do Curso Manual Completo Pregador Vocacionado e veja se os módulos dialogam com seu plano de estudo.", label: "Consultar programa e conteúdo", disclosure: "Aviso: este artigo contém link de afiliado. Uma compra pode gerar comissão ao responsável pelo conteúdo. Confira as condições vigentes na Hotmart." },
+    middle: { heading: "Leve o estudo para uma trilha organizada", body: "Compare o conteúdo do manual com as perguntas que surgiram durante sua leitura bíblica.", label: "Examinar a formação" },
+    end: { heading: "Escolha seu próximo recurso com critério", body: "Veja currículo, acesso e preço antes de decidir se essa formação complementa sua preparação.", label: "Ver detalhes atualizados" },
+  },
+  "como-montar-esboco-de-pregacao-pentecostal": {
+    top: { heading: "Uma referência para estudar a construção do sermão", body: "Avalie se o Curso Manual Completo Pregador Vocacionado oferece os tópicos de estrutura que você procura.", label: "Ver os tópicos do curso", disclosure: "Transparência: o link é afiliado e pode gerar comissão, sem custo adicional indicado ao comprador. Consulte a página oficial para as condições atuais." },
+    middle: { heading: "Compare o manual com suas necessidades de estrutura", body: "Confira se a grade aborda organização de mensagens e comunicação bíblica de modo adequado ao seu objetivo.", label: "Conferir a grade" },
+    end: { heading: "Decida depois de examinar a proposta", body: "Considere o conteúdo e as condições oficiais para saber se esse material faz sentido para você.", label: "Avaliar na Hotmart" },
+  },
+  "como-pregar-pela-primeira-vez-sem-medo": {
+    top: { heading: "Apoio de estudo para quem está começando", body: "Conheça o programa do Curso Manual Completo Pregador Vocacionado e avalie se acompanha sua etapa atual.", label: "Conhecer a proposta", disclosure: "Este conteúdo inclui recomendação afiliada. Se houver compra pelo link, o responsável poderá receber comissão. A decisão e a consulta das condições ficam com você." },
+    middle: { heading: "Sua experiência também pode incluir formação", body: "Veja os módulos e decida se o formato combina com seu tempo, seu orçamento e sua caminhada na igreja.", label: "Ver módulos e formato" },
+    end: { heading: "Sem pressa: confira antes de comprar", body: "A página oficial traz os detalhes atuais do curso para você comparar com outras opções.", label: "Consultar a página oficial" },
+  },
+  "pregacao-com-uncao-e-estudo-biblico": {
+    top: { heading: "Examine a formação à luz das suas convicções", body: "Leia o conteúdo do Curso Manual Completo Pregador Vocacionado e verifique se corresponde à sua perspectiva e às suas necessidades.", label: "Examinar o conteúdo", disclosure: "Nota de afiliado: este link pode gerar comissão para o responsável pelo artigo. A recomendação não substitui seu discernimento; confira os dados atuais na página oficial." },
+    middle: { heading: "Formação é recurso, não medida de unção", body: "Analise a grade como uma ferramenta possível de estudo, sem tratá-la como promessa de resultado espiritual.", label: "Revisar a grade" },
+    end: { heading: "Veja se o material serve à sua jornada", body: "Consulte condições, currículo e formato diretamente na Hotmart e decida com liberdade.", label: "Abrir informações atuais" },
+  },
+  "curso-de-pregacao-como-escolher-formacao": {
+    top: { heading: "Inclua esta opção na sua comparação", body: "Consulte currículo, formato, suporte e preço do Curso Manual Completo Pregador Vocacionado antes de avaliar a compra.", label: "Adicionar à comparação", disclosure: "Este é um link de afiliado: uma compra feita por ele pode gerar comissão ao autor do artigo. Confira preço e regras atualizados na página da Hotmart." },
+    middle: { heading: "Compare o que será entregue", body: "Use os critérios deste guia para examinar o curso, inclusive acesso, suporte e adequação ao seu objetivo.", label: "Checar dados oficiais" },
+    end: { heading: "A decisão final é sua", body: "Considere o investimento com calma e confirme todos os termos diretamente com a plataforma.", label: "Conferir preço e condições" },
+  },
+};
+const defaultCta = {
+  top: { heading: "Formação complementar para continuar aprendendo", body: "Consulte o programa e avalie se a formação atende ao seu momento de estudo.", label: "Ver detalhes", disclosure: "Este artigo contém link de afiliado e pode gerar comissão ao autor." },
+  middle: { heading: "Continue desenvolvendo seu aprendizado", body: "Confira os detalhes atualizados na página oficial antes de decidir.", label: "Conhecer a formação" },
+  end: { heading: "Avalie esta opção com calma", body: "Consulte currículo e condições diretamente na Hotmart.", label: "Ver informações oficiais" },
+};
+function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slug: string }) {
+  const copy = (courseCtaCopy[slug] ?? defaultCta)[location];
   return (
-    <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Curso recomendado">
-      <p className="font-serif text-xl">{location === "top" ? "Uma formação complementar para continuar aprendendo" : location === "middle" ? "Organize seu próximo passo como pregador" : "Conheça os detalhes antes de decidir"}</p>
-      <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed">Conheça o Curso Manual Completo Pregador Vocacionado e avalie se o conteúdo atende ao seu momento de estudo.</p>
-      <a href={courseUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${label} (abre em nova aba)`}>
-        {label}
+    <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
+      <p className="font-serif text-xl">{copy.heading}</p>
+      <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed">{copy.body}</p>
+      <a href={courseUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
+        {copy.label}
       </a>
-      {location === "top" && <p className="mt-3 text-sm text-muted-foreground">Este artigo contém link de afiliado. Podemos receber comissão se você comprar por ele, sem custo adicional indicado ao comprador. Confira as informações atualizadas na página oficial.</p>}
+      {location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
     </aside>
   );
 }
 
+const shareCopyBySlug: Record<string, { heading: string; description: string; relatedHeading: string }> = {
+  "como-preparar-sermao-biblico-passo-a-passo": { heading: "Compartilhe este roteiro de estudo", description: "Envie para alguém que esteja aprofundando a leitura bíblica antes de pregar.", relatedHeading: "Explore outros ângulos da pregação" },
+  "como-montar-esboco-de-pregacao-pentecostal": { heading: "Passe este modelo adiante", description: "Compartilhe com quem está organizando uma mensagem para a igreja.", relatedHeading: "Continue pela estrutura e pela prática" },
+  "como-pregar-pela-primeira-vez-sem-medo": { heading: "Você conhece alguém prestes a pregar?", description: "Este guia pode servir de apoio antes da primeira experiência no púlpito.", relatedHeading: "Outras leituras para sua caminhada" },
+  "pregacao-com-uncao-e-estudo-biblico": { heading: "Abra esta conversa com a sua igreja", description: "Compartilhe a reflexão sobre dons, discernimento e cuidado comunitário.", relatedHeading: "Leia também sobre comunicação e estudo" },
+  "curso-de-pregacao-como-escolher-formacao": { heading: "Ajude alguém a comparar cursos", description: "Envie os critérios deste guia para uma pessoa que esteja avaliando uma formação.", relatedHeading: "Veja outros conteúdos de formação" },
+};
 function PostPage() {
   const post = Route.useLoaderData();
   const headings = post.blocks.filter((block): block is Extract<Block, { type: "h2" }> => block.type === "h2");
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
   const pageUrl = `${siteOrigin}/blog/${post.slug}`;
+  const socialCopy = shareCopyBySlug[post.slug] ?? { heading: "Compartilhe este artigo", description: "Envie este conteúdo a alguém que possa aproveitá-lo.", relatedHeading: "Continue lendo" };
 
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 pt-10">
@@ -151,7 +186,7 @@ function PostPage() {
         </section>
       )}
 
-      <CourseCta location="top" />
+      <CourseCta location="top" slug={post.slug} />
 
       {headings.length > 0 && (
         <nav className="my-10 rounded-2xl border p-6" aria-label="Neste artigo">
@@ -170,14 +205,14 @@ function PostPage() {
         {post.blocks.map((block, index) => (
           <div key={index}>
             <Content block={block} />
-            {index === Math.floor(post.blocks.length / 2) && <CourseCta location="middle" />}
+            {index === Math.floor(post.blocks.length / 2) && <CourseCta location="middle" slug={post.slug} />}
           </div>
         ))}
       </article>
 
       <nav className="my-10 rounded-2xl border p-6 text-center" aria-label="Compartilhar este artigo">
-        <h2 className="font-serif text-xl">Este guia pode ajudar alguém?</h2>
-        <p className="mt-2 text-muted-foreground">Compartilhe com uma pessoa que esteja aprendendo a pregar.</p>
+        <h2 className="font-serif text-xl">{socialCopy.heading}</h2>
+        <p className="mt-2 text-muted-foreground">{socialCopy.description}</p>
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           <a href={"https://wa.me/?text=" + encodeURIComponent(post.title + " — " + pageUrl)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border px-4 py-2 font-semibold text-primary underline underline-offset-4">WhatsApp</a>
           <a href={"https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(pageUrl)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border px-4 py-2 font-semibold text-primary underline underline-offset-4">Facebook</a>
@@ -187,7 +222,7 @@ function PostPage() {
 
       {relatedPosts.length > 0 && (
         <nav className="my-12 rounded-2xl bg-secondary p-6" aria-label="Artigos relacionados sobre pregação">
-          <h2 className="text-center font-serif text-2xl">Continue estudando</h2>
+          <h2 className="text-center font-serif text-2xl">{socialCopy.relatedHeading}</h2>
           <ul className="mt-4 space-y-3">
             {relatedPosts.map((related) => (
               <li key={related.slug}>
@@ -199,7 +234,7 @@ function PostPage() {
         </nav>
       )}
 
-      <CourseCta location="end" />
+      <CourseCta location="end" slug={post.slug} />
 
       <aside className="mt-12 rounded-2xl border-2 border-primary p-6 text-center">
         <p className="font-serif text-xl">Para refletir</p>
