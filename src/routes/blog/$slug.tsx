@@ -126,6 +126,7 @@ function PostPage() {
   const post = Route.useLoaderData();
   const headings = post.blocks.filter((block): block is Extract<Block, { type: "h2" }> => block.type === "h2");
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
+  const pageUrl = `${siteOrigin}/blog/${post.slug}`;
 
   return (
     <main className="mx-auto max-w-3xl px-5 pb-20 pt-10">
@@ -173,6 +174,16 @@ function PostPage() {
           </div>
         ))}
       </article>
+
+      <nav className="my-10 rounded-2xl border p-6 text-center" aria-label="Compartilhar este artigo">
+        <h2 className="font-serif text-xl">Este guia pode ajudar alguém?</h2>
+        <p className="mt-2 text-muted-foreground">Compartilhe com uma pessoa que esteja aprendendo a pregar.</p>
+        <div className="mt-4 flex flex-wrap justify-center gap-3">
+          <a href={"https://wa.me/?text=" + encodeURIComponent(post.title + " — " + pageUrl)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border px-4 py-2 font-semibold text-primary underline underline-offset-4">WhatsApp</a>
+          <a href={"https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(pageUrl)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border px-4 py-2 font-semibold text-primary underline underline-offset-4">Facebook</a>
+          <a href={"https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(pageUrl)} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-lg border px-4 py-2 font-semibold text-primary underline underline-offset-4">LinkedIn</a>
+        </div>
+      </nav>
 
       {relatedPosts.length > 0 && (
         <nav className="my-12 rounded-2xl bg-secondary p-6" aria-label="Artigos relacionados sobre pregação">
