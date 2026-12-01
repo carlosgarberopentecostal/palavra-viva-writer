@@ -14,6 +14,10 @@ export type Post = {
   date: string;
   blocks: Block[];
   question: string;
+  coverImage?: string;
+  coverAlt?: string;
+  quickAnswer?: string;
+  seoTitle?: string;
 };
 
 export const posts: Post[] = [
@@ -112,6 +116,10 @@ export const posts: Post[] = [
     description: "Guia prático para preparar uma pregação fiel às Escrituras, com oração, contexto, esboço e aplicação pentecostal.",
     category: "Pregação", verse: "2 Timóteo 2.15", readMinutes: 12, date: "2026-12-01",
     question: "Qual parte da preparação do sermão mais desafia você hoje?",
+    coverImage: "/images/sermao-biblico.svg",
+    coverAlt: "Bíblia aberta, caderno de anotações e púlpito em uma igreja acolhedora.",
+    quickAnswer: "Para preparar um sermão bíblico, leia a passagem no contexto, identifique sua ideia central, organize um esboço claro, desenvolva aplicações pastorais e revise a mensagem em oração.",
+    seoTitle: "Como preparar um sermão bíblico: guia passo a passo",
     blocks: [
       { type: "p", text: "Preparar um sermão não começa com uma frase de efeito, mas com a Bíblia aberta e o coração diante de Deus. O pregador cristão serve à Palavra e às pessoas que a ouvirão. Na tradição pentecostal, dependemos do Espírito Santo, que ilumina, consola e capacita a igreja; essa dependência caminha junto com estudo cuidadoso. Orar não substitui ler o contexto, e estudar não substitui buscar a direção de Deus. O alvo é comunicar com fidelidade o que a passagem ensina, apontar para Cristo e ajudar os ouvintes a responderem com fé." },
       { type: "quote", text: "Procura apresentar-te a Deus aprovado, como obreiro que não tem de que se envergonhar, que maneja bem a palavra da verdade.", ref: "2 Timóteo 2.15" },
@@ -168,6 +176,10 @@ export const posts: Post[] = [
     description: "Aprenda a transformar uma passagem bíblica em um esboço claro, cristocêntrico e aberto à direção do Espírito Santo.",
     category: "Pregação", verse: "Atos 2.14-41", readMinutes: 11, date: "2026-12-01",
     question: "Que tipo de esboço ajuda você a acompanhar uma mensagem bíblica?",
+    coverImage: "/images/esboco-sermao.svg",
+    coverAlt: "Pessoa lendo a Bíblia e anotando observações para uma mensagem.",
+    quickAnswer: "Um esboço pentecostal claro nasce do texto bíblico, apresenta Cristo, aplica a mensagem à vida e permanece aberto à direção do Espírito Santo com discernimento.",
+    seoTitle: "Como montar esboço de pregação pentecostal",
     blocks: [
       { type: "p", text: "Um esboço é um mapa para servir à mensagem, não uma fórmula que substitui a direção de Deus. Em Atos 2, Pedro se levanta depois do derramamento do Espírito, explica o acontecimento pelas Escrituras e anuncia Jesus. Há fervor, mas também conteúdo, raciocínio e chamado à resposta. Esse equilíbrio ensina que a pregação pentecostal pode ser cheia de expectativa espiritual e, ao mesmo tempo, cuidadosamente preparada. Um esboço claro ajuda a congregação a ouvir, compreender e lembrar a Palavra." },
       { type: "quote", text: "Varões judeus e todos os que habitais em Jerusalém, seja-vos isto notório, e escutai as minhas palavras.", ref: "Atos 2.14" },
@@ -220,6 +232,10 @@ export const posts: Post[] = [
     description: "Orientação bíblica e prática para preparar sua primeira pregação, organizar as ideias e servir a igreja com confiança humilde.",
     category: "Pregação", verse: "Êxodo 4.10-12", readMinutes: 10, date: "2026-12-01",
     question: "O que mais causa insegurança quando você pensa em falar diante da igreja?",
+    coverImage: "/images/primeira-pregacao.svg",
+    coverAlt: "Pregador compartilhando a Palavra ao púlpito diante da congregação.",
+    quickAnswer: "Para pregar pela primeira vez, escolha uma passagem curta, prepare uma ideia central e um esboço simples, pratique em voz alta e converse com sua liderança.",
+    seoTitle: "Como pregar pela primeira vez: guia prático",
     blocks: [
       { type: "p", text: "Pensar em pregar pela primeira vez pode trazer alegria e ansiedade juntas. A voz treme, as mãos ficam frias e surgem perguntas: e se eu esquecer tudo? E se alguém criticar? A Bíblia não trata o medo como prova automática de falta de fé. Moisés expressou sua dificuldade para falar, Jeremias sentiu-se jovem demais, e Timóteo recebeu encorajamento. Deus chama pessoas reais e também as prepara por meio de estudo, comunidade e dependência. Você não precisa esperar sentir confiança perfeita para começar a servir com responsabilidade." },
       { type: "quote", text: "Vai, pois, agora, e eu serei com a tua boca e te ensinarei o que hás de falar.", ref: "Êxodo 4.12" },
@@ -273,6 +289,10 @@ export const posts: Post[] = [
     description: "Veja como oração, preparo bíblico e dependência do Espírito Santo se unem numa pregação pentecostal saudável.",
     category: "Pregação", verse: "Atos 6.4", readMinutes: 11, date: "2026-12-01",
     question: "Como sua igreja equilibra oração, estudo bíblico e cuidado com quem ouve?",
+    coverImage: "/images/uncao-e-estudo.svg",
+    coverAlt: "Pastor experiente orienta um jovem pregador durante o estudo bíblico.",
+    quickAnswer: "A pregação pentecostal equilibrada une oração, interpretação bíblica cuidadosa e sensibilidade ao Espírito, sem manipular ouvintes nem fazer promessas fora do texto.",
+    seoTitle: "Pregação com unção e estudo bíblico",
     blocks: [
       { type: "p", text: "Às vezes se pergunta se a pregação deve ser espontânea ou cuidadosamente preparada, como se fosse necessário escolher entre as duas coisas. Os apóstolos perseveravam na oração e no ministério da Palavra. A tradição pentecostal confessa que o Espírito Santo continua agindo e capacitando a igreja; essa convicção pode aprofundar o estudo, não torná-lo desnecessário. A unção não substitui a verdade bíblica, e a técnica, sozinha, não produz vida espiritual. O pregador serve melhor quando ora, estuda, ama as pessoas e permanece ensinável." },
       { type: "quote", text: "Mas nós perseveraremos na oração e no ministério da palavra.", ref: "Atos 6.4" },
@@ -317,6 +337,12 @@ export const posts: Post[] = [
       {"type":"p","text":"Como agir quando alguém questiona o sermão? Escute, peça que indique o ponto e examine a passagem. Nem toda crítica está correta, mas a postura defensiva também não prova que você está certo. E se uma mensagem não produzir mudança visível? Continue servindo sem atribuir a si o controle dos resultados. Ensinar envolve semear, acompanhar e confiar em Deus. O pregador é responsável pela fidelidade e pelo cuidado; a transformação profunda não pode ser fabricada por pressão."},
       {"type":"h2","text":"Formação para continuar crescendo"},
       {"type":"p","text":"Se deseja organizar o aprendizado em pregação, você pode conhecer o Curso Manual Completo Pregador Vocacionado neste link: https://go.hotmart.com/M107871308V. Confira currículo, formato, suporte, preço e condições na página oficial. Esta recomendação usa link de afiliado: uma compra feita por ele pode gerar comissão ao responsável por este conteúdo, sem custo adicional indicado ao comprador. Avalie se o curso combina com suas necessidades e orçamento. Nenhum curso substitui a Bíblia, a igreja local, a oração, a prática supervisionada ou o cuidado de profissionais quando necessário."}
+      {"type":"h2","text":"Exercício de avaliação: antes e depois de pregar"},
+      {"type":"p","text":"Separe o manuscrito depois do culto e avalie-o com quatro perguntas. Primeiro, fidelidade: minha explicação veio da passagem e respeitou seu contexto? Segundo, clareza: uma pessoa que nunca ouviu esse ensino conseguiu acompanhar? Terceiro, cuidado: usei alguma frase que culpou quem sofre ou prometeu um resultado que não controlo? Quarto, edificação: ofereci um passo concreto que a comunidade pode praticar? Convide uma pessoa madura para conversar sobre essas questões. Anote pontos específicos, não rótulos como “faltou unção”. Comentários vagos pouco ensinam; observações concretas permitem crescer."},
+      {"type":"p","text":"Se perceber um erro doutrinário ou pastoral, corrija-o sem esperar que o assunto desapareça. Você pode conversar com as pessoas afetadas, explicar o que queria dizer, reconhecer o impacto e pedir perdão quando necessário. Não se desqualifique por uma falha, mas também não a esconda atrás de “foi o Espírito”. Responsabilidade fortalece a confiança comunitária. Quando uma mensagem toca questões clínicas, jurídicas ou de segurança, procure orientação apropriada e evite oferecer soluções fora da sua competência. O cuidado espiritual é importante, mas não substitui especialistas."},
+      {"type":"h2","text":"Uma semana de preparo com oração e estudo"},
+      {"type":"p","text":"No primeiro dia, escolha a passagem, leia o contexto e ore pela congregação. No segundo, faça observações e procure o argumento central. No terceiro, consulte fontes de apoio e anote as perguntas que ainda não consegue responder. No quarto, escreva a tese e os pontos. No quinto, desenvolva aplicações que considerem diferentes realidades e revise possíveis danos. No sexto, leia em voz alta, ajuste o tempo e peça retorno a alguém confiável. No dia da pregação, ore, sirva com serenidade e esteja presente. A rotina pode ser adaptada à sua agenda; a finalidade é evitar improviso irresponsável e preservar espaço para Deus e para as pessoas."},
+      {"type":"p","text":"Essa organização não significa que a mensagem ficará rígida. Quando o pregador conhece a passagem e seu propósito, pode ajustar a explicação com liberdade sem perder o centro. A oração acompanha cada etapa: ela ajuda a reconhecer onde existe vaidade, onde há medo e onde é preciso pedir perdão antes de ensinar perdão. A preparação também revela quando você deve conversar com uma liderança sobre uma ilustração, um testemunho ou uma aplicação sensível. O resultado é uma fala mais preparada e uma atitude mais disponível ao serviço."}
     ],
   },
   {
@@ -325,6 +351,10 @@ export const posts: Post[] = [
     description: "O que avaliar antes de escolher um curso de pregação, comparar conteúdos e investir no desenvolvimento ministerial.",
     category: "Formação de Pregadores", verse: "Provérbios 18.15", readMinutes: 10, date: "2026-12-01",
     question: "Qual habilidade de pregação você quer desenvolver primeiro: interpretação, esboço ou comunicação?",
+    coverImage: "/images/formacao-pregadores.svg",
+    coverAlt: "Bíblia aberta em um santuário iluminado, representando estudo e formação cristã.",
+    quickAnswer: "Para escolher um curso de pregação, compare conteúdo, instrutor, formato, suporte, condições de compra e aderência aos seus objetivos; nenhum curso garante chamado ou convite.",
+    seoTitle: "Curso de pregação: guia para escolher com segurança",
     blocks: [
       { type: "p", text: "Quem deseja pregar costuma procurar um curso para organizar os estudos e aprender a comunicar a Bíblia com clareza. Há formações em homilética, exposição bíblica, comunicação e ministério pastoral. Antes de comprar, defina seu objetivo, verifique o conteúdo e entenda as condições. Um curso pode ser útil, mas não confirma sozinho um chamado, não garante convite ao púlpito e não substitui a vida em comunidade." },
       { type: "h2", text: "Defina o que você precisa aprender" },
