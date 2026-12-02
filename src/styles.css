@@ -295,3 +295,8 @@
   .site-nav a:hover { background: var(--color-accent); text-decoration: none; }
   .hero-section { padding: 3.25rem 0 2.5rem; }
 }
+
+/* Hide the platform's fixed Lovable edit badge on the published site. */
+#lovable-badge {
+  display: none !important;
+}
