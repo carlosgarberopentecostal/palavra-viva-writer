@@ -1,3 +1,5 @@
+import { extraPosts } from "./extra-posts";
+
 export type Block =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
@@ -340,6 +342,7 @@ export const posts: Post[] = [
       {"type":"p","text":"Depois de comparar, marque a decisão como seguir, esperar ou não comprar. Escreva em uma frase por que escolheu essa opção. Se seguir, defina quando vai estudar e qual mensagem preparará com o material. Se esperar, registre o que falta esclarecer e uma data para revisar. Se não comprar, escolha uma alternativa gratuita ou uma conversa com seu pastor. Todas as três decisões podem ser responsáveis. O valor da sua vocação não muda conforme a resposta comercial, e a página não deve fazer você sentir que uma compra é prova de fé."}
     ],
   },
+  ...extraPosts,
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
