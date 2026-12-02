@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -86,6 +86,7 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -94,11 +95,23 @@ function RootComponent() {
         <div className="site-header-inner">
           <Link to="/" className="brand" aria-label="Chama Viva, página inicial">Chama <span>Viva</span></Link>
           <p className="brand-note">Palavra · Espírito · Esperança</p>
-          <nav className="site-nav" aria-label="Navegação principal">
-            <Link to="/">Início</Link>
-            <a href="/#artigos">Artigos</a>
-            <Link to="/sobre">Sobre</Link>
-            <Link to="/privacidade">Privacidade</Link>
+          <button
+            type="button"
+            className="mobile-menu-toggle"
+            aria-controls="site-nav"
+            aria-expanded={mobileMenuOpen}
+            aria-label={mobileMenuOpen ? "Fechar menu" : "Abrir menu"}
+            onClick={() => setMobileMenuOpen((open) => !open)}
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+            </svg>
+          </button>
+          <nav id="site-nav" className={`site-nav${mobileMenuOpen ? " is-open" : ""}`} aria-label="Navegação principal">
+            <Link to="/" onClick={() => setMobileMenuOpen(false)}>Início</Link>
+            <a href="/#artigos" onClick={() => setMobileMenuOpen(false)}>Artigos</a>
+            <Link to="/sobre" onClick={() => setMobileMenuOpen(false)}>Sobre</Link>
+            <Link to="/privacidade" onClick={() => setMobileMenuOpen(false)}>Privacidade</Link>
           </nav>
         </div>
       </header>
