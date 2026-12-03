@@ -1,4 +1,5 @@
 import type { Post } from "./posts";
+import { newPosts } from "./new-december-articles";
 
 export const extraPosts: Post[] = [
   {
@@ -1050,5 +1051,6 @@ export const extraPosts: Post[] = [
         "text": "Se quer aprofundar sua preparação ministerial, você pode avaliar o Curso Manual Completo Pregador Vocacionado como uma opção de estudo. Confira o conteúdo programático, a forma de acesso, o suporte, os recursos de acessibilidade e o preço atual diretamente na página oficial. Compare a proposta com suas necessidades e com outras fontes de formação. Um curso pode auxiliar a organização do aprendizado, mas não substitui o estudo pessoal da Bíblia, o diálogo com a igreja local e a dependência do Espírito Santo. Decida sem pressa e sem associar uma compra a garantia de crescimento, chamado ou posição de destaque."
       }
     ]
-  }
+  },
+  ...newPosts,
 ];
