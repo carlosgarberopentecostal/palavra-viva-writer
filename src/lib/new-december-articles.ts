@@ -1272,4 +1272,140 @@ export const newPosts: Post[] = [
     }
   ]
 },
+{
+  "slug": "como-corrigir-com-mansidao-atos-18",
+  "title": "Como corrigir com mansidão: lições de Apolo em Atos 18",
+  "description": "Veja como Atos 18 apresenta ensino bíblico, humildade e correção respeitosa para formar pregadores e fortalecer o serviço cristão.",
+  "category": "Pregação",
+  "verse": "Atos 18.24–28",
+  "readMinutes": 15,
+  "date": "2026-12-04",
+  "question": "Como sua igreja pode formar pregadores com verdade e respeito?",
+  "coverImage": "/images/como-corrigir-com-mansidao-atos-18.svg",
+  "coverAlt": "Casal orienta um pregador jovem durante estudo bíblico em uma sala acolhedora.",
+  "quickAnswer": "Atos 18.24–28 mostra Apolo, eloquente e conhecedor das Escrituras, recebendo instrução mais precisa de Priscila e Áquila em particular. A passagem ensina que dons não eliminam a necessidade de aprender e que a correção cristã pode ser clara, bíblica e respeitosa, com o propósito de fortalecer o serviço.",
+  "seoTitle": "Corrigir com mansidão: lições de Atos 18",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Apolo conhecia as Escrituras e falava com fervor, mas seu entendimento ainda precisava ser completado. Em Atos 18, Priscila e Áquila o ouvem, acolhem-no e lhe explicam com mais exatidão o caminho de Deus. O episódio oferece ao pregador um retrato raro de ensino e aprendizagem: alguém dotado de capacidade aceita crescer, e um casal corrige sem transformar a conversa em espetáculo público."
+    },
+    {
+      "type": "quote",
+      "text": "E começou a falar ousadamente na sinagoga; e, quando o ouviram Priscila e Áquila, o levaram consigo e lhe declararam mais pontualmente o caminho de Deus.",
+      "ref": "Atos 18.26"
+    },
+    {
+      "type": "h2",
+      "text": "O cenário de Atos 18 e o crescimento de Apolo"
+    },
+    {
+      "type": "p",
+      "text": "O texto não descreve um debate para decidir quem merece o púlpito. Apolo já ensinava com coragem na sinagoga, e sua disposição para aprender se torna parte da narrativa. Priscila e Áquila não o ridicularizam; chamam-no à parte e conversam com ele. O detalhe orienta nossa prática ministerial: a correção pode ser firme e precisa, mas deve proteger a dignidade de quem está aprendendo."
+    },
+    {
+      "type": "p",
+      "text": "Leia Atos 18.24–28 junto do contexto maior. Lucas apresenta a chegada de Apolo a Éfeso, a instrução recebida, sua viagem à Acaia e o serviço que realiza entre os irmãos. A perícope não informa cada frase dita por Priscila e Áquila; portanto, não invente um diálogo completo como se fosse bíblico. Exponha o que está escrito e identifique com honestidade o que é inferência."
+    },
+    {
+      "type": "h2",
+      "text": "Talento e humildade podem caminhar juntos"
+    },
+    {
+      "type": "p",
+      "text": "Apolo era eloquente e poderoso nas Escrituras; ainda assim, eloquência não o tornou imune à necessidade de formação. Essa observação ajuda o pregador a avaliar seus dons sem confundi-los com maturidade completa. A capacidade de falar bem é útil, mas não substitui o entendimento do evangelho, o caráter cristão, a escuta e a disposição de receber orientação. A igreja precisa celebrar talentos e também cultivar ambientes em que perguntas sejam bem-vindas."
+    },
+    {
+      "type": "p",
+      "text": "Priscila e Áquila demonstram hospitalidade pedagógica. Eles não descartam Apolo por seu conhecimento incompleto, nem deixam a lacuna sem cuidado. O casal cria espaço para uma conversa mais detalhada e contribui para que ele siga seu ministério com maior clareza. A passagem não autoriza disputa sobre quem teve maior protagonismo; o foco de Lucas está no ensino compartilhado e no serviço que se fortalece."
+    },
+    {
+      "type": "h2",
+      "text": "O que significa corrigir com mansidão"
+    },
+    {
+      "type": "p",
+      "text": "Corrigir com mansidão não significa esconder o que está errado. A expressão “com mais exatidão” indica que a conversa tinha conteúdo. Uma correção pastoral precisa nomear a questão, apresentar as Escrituras, ouvir a resposta e indicar um próximo passo. Mansidão aparece no modo como a verdade é comunicada: sem humilhação, sarcasmo, ameaça ou prazer em vencer. O objetivo é a edificação, não o prestígio do corretor."
+    },
+    {
+      "type": "p",
+      "text": "Antes de preparar uma mensagem, observe os verbos de Atos 18: Apolo chega, fala, recebe instrução, atravessa para outra região e ajuda os que creram. A sequência sugere crescimento em movimento. Consulte referências bíblicas sobre Priscila, Áquila e Apolo, mas não permita que uma busca por detalhes biográficos ocupe o lugar da cena principal. Delimite a ideia central e mantenha a exposição ancorada nos versículos."
+    },
+    {
+      "type": "h2",
+      "text": "Guia passo a passo para ensinar sem humilhar"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Prepare a conversa",
+          "text": "Ore, delimite a questão e escolha um ambiente privado quando isso for apropriado."
+        },
+        {
+          "title": "Comece ouvindo",
+          "text": "Peça que a pessoa explique como chegou à interpretação e que dúvidas ainda possui."
+        },
+        {
+          "title": "Abra o texto",
+          "text": "Leia a passagem em contexto e explique com clareza o ponto que precisa ser completado."
+        },
+        {
+          "title": "Combine um passo seguinte",
+          "text": "Sugira leitura, acompanhamento ou revisão de uma mensagem; encoraje o serviço fiel."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Práticas de mentoria para pregadores"
+    },
+    {
+      "type": "p",
+      "text": "Uma aplicação útil para pregadores é estabelecer vínculos de formação confiáveis. Procure alguém maduro que possa ouvir uma mensagem, perguntar sobre a interpretação do texto e dar retorno específico. Em vez de perguntar apenas “ficou bom?”, pergunte: “Minha ideia central vem da passagem?”, “Fui claro?”, “A aplicação respeita as pessoas?” e “O que posso retirar?”. A humildade não reduz a autoridade bíblica; ela torna o ensino responsável."
+    },
+    {
+      "type": "p",
+      "text": "A passagem também orienta quem corrige. Converse em particular quando a questão permitir, explique o motivo da conversa, cite a passagem bíblica em seu contexto e não exija concordância instantânea como prova de submissão. Se houver dano público ou erro que afete a igreja, talvez seja necessária uma resposta comunitária proporcional, conduzida pela liderança. Atos 18 não substitui processos de cuidado e responsabilidade, mas oferece um padrão de instrução respeitosa."
+    },
+    {
+      "type": "p",
+      "text": "Para ensinar uma doutrina, identifique primeiro o que a pessoa entendeu e quais perguntas permanecem. Não use uma divergência pequena como pretexto para questionar o chamado inteiro de alguém. Dê espaço para leitura conjunta, oração e consulta a recursos confiáveis. A formação cristã envolve verdade e relação: uma explicação correta dita com desprezo pode fechar a porta para o aprendizado; uma conversa paciente pode fortalecer a fidelidade e a confiança."
+    },
+    {
+      "type": "h2",
+      "text": "Modelo completo de esboço de pregação"
+    },
+    {
+      "type": "p",
+      "text": "Modelo de esboço: Tema — O pregador também precisa aprender. Texto — Atos 18.24–28. Propósito — mostrar que dons e conhecimento crescem quando a igreja ensina com precisão e dignidade. Introdução — apresente a diferença entre ser eloquente e estar plenamente instruído. Ponto 1, vv. 24–25: reconhecer capacidades e limites; aplicação: agradeça pelos dons, sem tratá-los como prova de infalibilidade. Ponto 2, v. 26: ensinar com cuidado; aplicação: converse em particular, explique a Palavra e preserve a dignidade. Ponto 3, vv. 27–28: apoiar o serviço que amadurece; aplicação: ofereça mentoria, recursos e encorajamento. Conclusão — ore por humildade para aprender e sabedoria para corrigir."
+    },
+    {
+      "type": "p",
+      "text": "Perguntas frequentes: Apolo estava totalmente errado? O texto diz que ele ensinava com fervor, mas precisava de instrução mais exata sobre o caminho de Deus; não fornece detalhes para além disso. Priscila e Áquila o corrigiram publicamente? Lucas registra que o chamaram à parte, indicando conversa reservada naquela situação. Como corrigir um pregador? Com clareza bíblica, respeito e foco na edificação; questões graves devem ser tratadas com a liderança apropriada. O que essa passagem ensina sobre mentoria? Que a igreja pode reconhecer dons, complementar o entendimento e apoiar o serviço do irmão."
+    },
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre Atos 18.24–28"
+    },
+    {
+      "type": "p",
+      "text": "Frase citável: “Eloquência abre ouvidos; humildade mantém o pregador ensinável.” Oração: Senhor, dá-nos amor à verdade e humildade para aprender. Ensina-nos a corrigir com mansidão, a ouvir sem orgulho e a fortalecer o serviço de nossos irmãos. Que a Palavra seja anunciada com fidelidade e que nossas conversas preservem a dignidade de cada pessoa. Amém."
+    },
+    {
+      "type": "quote",
+      "text": "Eloquência abre ouvidos; humildade mantém o pregador ensinável.",
+      "ref": "Síntese pastoral de Atos 18"
+    },
+    {
+      "type": "h2",
+      "text": "Oração final"
+    },
+    {
+      "type": "quote",
+      "text": "Senhor, dá-nos amor à verdade e humildade para aprender. Ensina-nos a corrigir com mansidão, a ouvir sem orgulho e a fortalecer o serviço de nossos irmãos. Que a Palavra seja anunciada com fidelidade e que nossas conversas preservem a dignidade de cada pessoa. Amém.",
+      "ref": "Oração pastoral"
+    }
+  ]
+},
 ];
