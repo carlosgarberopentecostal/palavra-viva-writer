@@ -1141,8 +1141,6 @@ export const newPosts: Post[] = [
       "type": "p",
       "text": "Conclusão: convide a congregação a apresentar a Deus aquilo que continua sem solução. Não pressione ninguém a contar sua história. Ore por consolo, perseverança e uma comunidade que saiba acompanhar. Depois do culto, deixe claro como falar com uma liderança pastoral. A mensagem termina com esperança, mas não fecha a porta para o cuidado contínuo."
     },
-    {
-      "type": "h2",
             {
         "type": "p",
         "text": "Uma pregação no Salmo 13 também pode ajudar quem não sabe como acompanhar outra pessoa. Ensine que presença, escuta e oração simples muitas vezes servem melhor do que uma explicação apressada. Perguntas como “quer que eu fique com você?” e “há algo concreto em que posso ajudar?” abrem espaço sem pressionar. A igreja não resolve todo sofrimento, mas pode recusar o abandono e caminhar ao lado de quem atravessa dias difíceis."
@@ -1219,7 +1217,9 @@ export const newPosts: Post[] = [
         "type": "p",
         "text": "Pregadores podem preparar uma breve nota de cuidado para a equipe que atenderá após a mensagem. A nota pode orientar a ouvir sem pressionar, manter discrição, identificar necessidades urgentes e procurar os responsáveis adequados. Esse planejamento evita que um apelo sensível termine com pessoas sem acolhimento. A equipe não precisa ser especialista em tudo; precisa saber escutar, respeitar limites e encaminhar."
       },
-"text": "Perguntas frequentes sobre pregar o Salmo 13"
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre pregar o Salmo 13"
     },
     {
       "type": "p",
@@ -1406,8 +1406,6 @@ export const newPosts: Post[] = [
       "type": "p",
       "text": "Modelo de esboço: Tema — Uma comunidade conduzida pelo Espírito. Texto — Gálatas 5.13–26. Propósito — mostrar que a liberdade em Cristo se expressa em amor e que o Espírito forma um caráter que abençoa a comunidade. Introdução — contraste entre liberdade usada para servir e liberdade usada para satisfazer o ego. Ponto 1, vv. 13–15: servir uns aos outros em amor; explique o resumo da lei e o risco de “morder e devorar”. Ponto 2, vv. 16–21: reconhecer práticas que destroem a comunhão; explique o conflito e chame à responsabilidade sem acusação pessoal. Ponto 3, vv. 22–26: viver o fruto que o Espírito produz; percorra as virtudes e proponha ações comunitárias. Conclusão — oração de dependência, arrependimento e reconciliação."
     },
-    {
-      "type": "h2",
             {
         "type": "p",
         "text": "A imagem de fruto também sugere crescimento, não fabricação instantânea. O agricultor cultiva, rega e aguarda, mas não puxa o ramo para fazê-lo amadurecer à força. Use essa comparação com cuidado: Paulo não ensina passividade, pois a carta chama os crentes a andar no Espírito. A figura pode ajudar a igreja a compreender que mudança de caráter é obra de Deus que envolve perseverança, comunidade e decisões concretas ao longo do tempo."
@@ -1484,7 +1482,9 @@ export const newPosts: Post[] = [
         "type": "p",
         "text": "Para criar retenção, abra com uma situação conhecida — uma resposta atravessada, uma promessa esquecida, uma discussão que cresce — e retome a cena ao final. A narrativa não deve manipular culpa; serve para mostrar por que o caráter importa na convivência. Entre o início e o fechamento, deixe Paulo conduzir o argumento. Essa técnica de comunicação ajuda a acompanhar a mensagem sem substituir a autoridade do texto."
       },
-"text": "Perguntas frequentes sobre o fruto do Espírito"
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre o fruto do Espírito"
     },
     {
       "type": "p",
@@ -1655,8 +1655,6 @@ export const newPosts: Post[] = [
       "type": "p",
       "text": "Modelo de esboço: Tema — O pregador também precisa aprender. Texto — Atos 18.24–28. Propósito — mostrar que dons e conhecimento crescem quando a igreja ensina com precisão e dignidade. Introdução — apresente a diferença entre ser eloquente e estar plenamente instruído. Ponto 1, vv. 24–25: reconhecer capacidades e limites; aplicação: agradeça pelos dons, sem tratá-los como prova de infalibilidade. Ponto 2, v. 26: ensinar com cuidado; aplicação: converse em particular, explique a Palavra e preserve a dignidade. Ponto 3, vv. 27–28: apoiar o serviço que amadurece; aplicação: ofereça mentoria, recursos e encorajamento. Conclusão — ore por humildade para aprender e sabedoria para corrigir."
     },
-    {
-      "type": "p",
             {
         "type": "p",
         "text": "A menção a Priscila e Áquila é significativa para uma leitura atenta. Lucas registra o casal como participante da instrução de Apolo, e o pregador não deve apagar a atuação de Priscila nem inventar conclusões além da passagem. O foco narrativo é a colaboração no ensino e o cuidado com a formação de um irmão. A igreja pode aprender a reconhecer contribuições ministeriais com honestidade, sem transformar o episódio em disputa contemporânea desconectada do texto."
@@ -1737,7 +1735,9 @@ export const newPosts: Post[] = [
         "type": "p",
         "text": "Em conflitos de interpretação, diferencie o que é central ao evangelho do que é preferência de estilo. Uma divergência sobre duração do sermão, ilustração ou ordem de tópicos não tem o mesmo peso de uma afirmação que distorce o evangelho. A exposição de Atos 18 pode ensinar precisão e humildade sem prometer que toda diferença desaparecerá. A igreja pode manter unidade e dialogar com respeito."
       },
-"text": "Perguntas frequentes: Apolo estava totalmente errado? O texto diz que ele ensinava com fervor, mas precisava de instrução mais exata sobre o caminho de Deus; não fornece detalhes para além disso. Priscila e Áquila o corrigiram publicamente? Lucas registra que o chamaram à parte, indicando conversa reservada naquela situação. Como corrigir um pregador? Com clareza bíblica, respeito e foco na edificação; questões graves devem ser tratadas com a liderança apropriada. O que essa passagem ensina sobre mentoria? Que a igreja pode reconhecer dons, complementar o entendimento e apoiar o serviço do irmão."
+    {
+      "type": "p",
+      "text": "Perguntas frequentes: Apolo estava totalmente errado? O texto diz que ele ensinava com fervor, mas precisava de instrução mais exata sobre o caminho de Deus; não fornece detalhes para além disso. Priscila e Áquila o corrigiram publicamente? Lucas registra que o chamaram à parte, indicando conversa reservada naquela situação. Como corrigir um pregador? Com clareza bíblica, respeito e foco na edificação; questões graves devem ser tratadas com a liderança apropriada. O que essa passagem ensina sobre mentoria? Que a igreja pode reconhecer dons, complementar o entendimento e apoiar o serviço do irmão."
     },
     {
       "type": "h2",
@@ -1912,8 +1912,6 @@ export const newPosts: Post[] = [
       "type": "p",
       "text": "Esboço: Tema — O que Deus pede do seu povo? Texto — Miqueias 6.6–8. Propósito — mostrar que culto e vida ética não podem ser separados. Introdução — apresente a pergunta sobre ofertas e explique por que não se trata de barganha. Ponto 1, vv. 6–7: não se compra a aprovação do Senhor com ritos grandiosos; examine motivações. Ponto 2, v. 8: pratique a justiça; reveja processos injustos com transparência. Ponto 3, v. 8: ame misericórdia e ande humildemente; una compaixão e responsabilidade. Conclusão — oração e compromisso comunitário, sem prometer mérito diante de Deus."
     },
-    {
-      "type": "h2",
             {
         "type": "p",
         "text": "Os três chamados do versículo não formam compartimentos independentes. Justiça, misericórdia e humildade se esclarecem mutuamente. Justiça sem compaixão pode virar dureza; misericórdia sem verdade pode encobrir dano; humildade sem responsabilidade pode servir de desculpa para não agir. Ao desenvolver o sermão, mantenha o conjunto visível. Uma tabela simples na preparação pode relacionar cada verbo a uma pergunta prática, mas a pregação precisa explicar como eles se conectam no argumento profético."
@@ -1998,7 +1996,9 @@ export const newPosts: Post[] = [
         "type": "p",
         "text": "Uma comunidade pode celebrar passos pequenos sem declarar que já resolveu tudo. Transparência melhorada, escuta mais ampla ou acompanhamento consistente são sinais de compromisso, não prova de perfeição. A humildade permite reconhecer avanços e lacunas ao mesmo tempo. Assim, o sermão inspira perseverança e evita o triunfalismo que contradiz a própria chamada do profeta."
       },
-"text": "Perguntas frequentes sobre Miqueias 6:8"
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre Miqueias 6:8"
     },
     {
       "type": "p",
@@ -2165,8 +2165,6 @@ export const newPosts: Post[] = [
       "type": "p",
       "text": "Modelo de esboço: Tema — Deus cuida do servo cansado e o conduz adiante. Texto — 1 Reis 19.1–18. Propósito — mostrar o cuidado de Deus com a fragilidade e incentivar uma resposta comunitária responsável. Introdução — lembre que momentos intensos não impedem a chegada do medo. Ponto 1, vv. 1–4: reconheça a fragilidade sem condenação apressada. Ponto 2, vv. 5–8: observe o cuidado que oferece descanso e alimento. Ponto 3, vv. 9–18: Deus ouve, amplia a perspectiva e orienta a continuidade. Conclusão — convide a buscar apoio, organizar descanso e confiar na presença do Senhor."
     },
-    {
-      "type": "h2",
             {
         "type": "p",
         "text": "Não trate o descanso como uma técnica que garante recuperação para todos. A narrativa mostra Deus provendo sono e alimento naquele momento, mas não prescreve um protocolo clínico. Pessoas podem precisar de avaliação médica, acompanhamento psicológico, mudanças no trabalho ou proteção diante de situações perigosas. O pregador deve manter a distinção entre aplicação bíblica e orientação de saúde. Uma palavra de fé pode encorajar a busca por ajuda sem competir com ela."
@@ -2255,7 +2253,9 @@ export const newPosts: Post[] = [
         "type": "p",
         "text": "Uma reunião de obreiros pode começar com leitura de 1 Reis 19 e perguntas simples: como reconhecemos que alguém está sobrecarregado? Quem acompanha essa pessoa? O que pode ser redistribuído? Como protegemos a privacidade? Transforme a reflexão em acordos concretos e revise-os. Assim, a passagem influencia a cultura da equipe, não apenas a linguagem de uma pregação."
       },
-"text": "Perguntas frequentes sobre 1 Reis 19"
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre 1 Reis 19"
     },
     {
       "type": "p",
