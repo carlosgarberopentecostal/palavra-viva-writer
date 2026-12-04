@@ -4,7 +4,8 @@ export type Block =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
   | { type: "quote"; text: string; ref: string }
-  | { type: "steps"; items: { title: string; text: string }[] };
+  | { type: "steps"; items: { title: string; text: string }[] }
+  | { type: "image"; src: string; alt: string; caption: string; prompt: string };
 
 export type Post = {
   slug: string;
@@ -20,6 +21,9 @@ export type Post = {
   coverAlt?: string;
   quickAnswer?: string;
   seoTitle?: string;
+  focusKeyword?: string;
+  secondaryKeywords?: string[];
+  faqItems?: { question: string; answer: string }[];
 };
 
 export const posts: Post[] = [
