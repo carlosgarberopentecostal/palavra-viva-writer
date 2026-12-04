@@ -1408,4 +1408,136 @@ export const newPosts: Post[] = [
     }
   ]
 },
+{
+  "slug": "pregacao-miqueias-6-8-justica-misericordia-humildade",
+  "title": "Miqueias 6:8: justiça, misericórdia e humildade no púlpito",
+  "description": "Prepare uma pregação em Miqueias 6:8 que una justiça, misericórdia e humildade, respeitando o contexto profético e a vida comunitária.",
+  "category": "Pregação",
+  "verse": "Miqueias 6.6–8",
+  "readMinutes": 14,
+  "date": "2026-12-04",
+  "question": "Que prática da sua comunidade precisa refletir melhor justiça e misericórdia?",
+  "coverImage": "/images/pregacao-miqueias-6-8-justica-misericordia-humildade.svg",
+  "coverAlt": "Bíblia aberta em Miqueias 6 ao lado de uma balança e mãos estendidas em cuidado.",
+  "quickAnswer": "Para pregar Miqueias 6:8, explique a pergunta sobre ofertas nos versículos anteriores e mostre que Deus chama seu povo a praticar a justiça, amar a misericórdia e andar humildemente com Ele. Aplique o texto à vida comunitária sem reduzi-lo a slogan nem sugerir que boas obras compram a graça.",
+  "seoTitle": "Miqueias 6:8: pregação sobre justiça e misericórdia",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Miqueias 6.8 costuma ser citado como uma frase sobre justiça, mas o versículo responde a uma pergunta sobre como o povo se apresentaria diante de Deus. O profeta confronta uma religiosidade que imagina compensar a infidelidade com ofertas cada vez maiores. A resposta conduz a uma vida inteira diante do Senhor: praticar a justiça, amar a misericórdia e andar humildemente com Deus."
+    },
+    {
+      "type": "quote",
+      "text": "Ele te declarou, ó homem, o que é bom; e que é o que o Senhor pede de ti, senão que pratiques a justiça, e ames a beneficência, e andes humildemente com o teu Deus?",
+      "ref": "Miqueias 6.8, ARC"
+    },
+    {
+      "type": "h2",
+      "text": "Leia o versículo dentro do argumento profético"
+    },
+    {
+      "type": "p",
+      "text": "O contexto de Miqueias inclui denúncia de exploração, corrupção e violência. O profeta não separa culto de vida pública nem devoção do tratamento dado ao próximo. Leia a unidade que antecede o versículo, observe a pergunta e a resposta e localize as acusações do livro. Não use o texto como lema partidário: deixe a passagem confrontar a comunidade diante de Deus."
+    },
+    {
+      "type": "p",
+      "text": "A pergunta sobre o que levar ao Senhor cresce em intensidade: ofertas, milhares de carneiros, rios de azeite e até o primogênito. Essa escalada evidencia o absurdo de tentar comprar aceitação divina com sacrifícios espetaculares. Miqueias responde que Deus já mostrou o que é bom. A ênfase não é substituir toda adoração por ativismo, mas rejeitar a ideia de que rito compensa injustiça."
+    },
+    {
+      "type": "h2",
+      "text": "Justiça e misericórdia na vida da igreja"
+    },
+    {
+      "type": "p",
+      "text": "Praticar a justiça envolve agir com retidão e não explorar o vulnerável. Faça a ponte com prudência: o princípio bíblico permanece, mas a aplicação precisa ser explicada. Pergunte como a igreja trata trabalhadores, famílias pobres, pessoas sem voz e membros em conflito. Convide a examinar práticas concretas sem expor histórias privadas nem usar pessoas como ilustrações involuntárias."
+    },
+    {
+      "type": "p",
+      "text": "Amar a misericórdia aponta para uma disposição constante de bondade, lealdade e compaixão. Misericórdia não é conivência com o mal, e justiça não é licença para crueldade. Uma comunidade que busca justiça sem misericórdia pode esmagar pessoas; outra que fala de misericórdia sem enfrentar injustiça pode proteger privilégios. O profeta chama a uma fidelidade que se vê nas relações."
+    },
+    {
+      "type": "p",
+      "text": "Andar humildemente com Deus situa as outras práticas diante do Senhor. Humildade não é desprezar a própria dignidade nem aceitar toda injustiça em silêncio. É reconhecer que Deus é Senhor e que nosso poder é limitado. Para o pregador, essa expressão corrige o tom: anunciar justiça sem humildade pode virar superioridade moral; falar de compaixão sem caminhar com Deus pode virar sentimentalismo."
+    },
+    {
+      "type": "h2",
+      "text": "Como evitar uma aplicação moralista"
+    },
+    {
+      "type": "p",
+      "text": "Uma exposição fiel evita transformar o versículo numa lista de tarefas que compra salvação. O profeta chama o povo da aliança à coerência com aquilo que Deus já revelou. Na pregação cristã, conecte a aplicação ao caráter de Deus e ao evangelho, sem dizer que boas obras compram graça. A vida transformada responde à misericórdia do Senhor; não tenta negociar com Ele."
+    },
+    {
+      "type": "p",
+      "text": "Estude o capítulo inteiro e marque quem fala, qual pergunta é feita e que resposta o profeta apresenta. Compare traduções, consulte fontes confiáveis e explique os termos no contexto. Formule a ideia central: Deus não pode ser comprado por cerimônias; seu povo é chamado a viver com justiça, misericórdia e humildade. Depois teste os exemplos: eles esclarecem o texto ou apenas repetem sua opinião?"
+    },
+    {
+      "type": "h2",
+      "text": "Guia passo a passo para preparar o sermão"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Leia a unidade inteira",
+          "text": "Estude Miqueias 6 no contexto e identifique a pergunta, a resposta e as denúncias do profeta."
+        },
+        {
+          "title": "Explique os três chamados",
+          "text": "Defina justiça, misericórdia e humildade a partir do texto, sem reduzi-los a slogans."
+        },
+        {
+          "title": "Escolha aplicações cuidadosas",
+          "text": "Pense em práticas da igreja e evite expor pessoas ou fazer acusações sem evidência."
+        },
+        {
+          "title": "Conclua com uma resposta",
+          "text": "Convide ao exame, à oração e à reparação possível, lembrando que boas obras não compram graça."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Aplicação pastoral responsável"
+    },
+    {
+      "type": "p",
+      "text": "Na aplicação congregacional, escolha situações próximas e verificáveis: transparência no uso de recursos, escuta de conflitos, cuidado com quem está vulnerável e prestação de contas. Essas perguntas não devem virar tribunal durante o culto. Use-as como convite ao exame e a passos de reparação conduzidos com cuidado. Uma igreja pode começar revendo uma prática concreta e ouvindo as pessoas afetadas."
+    },
+    {
+      "type": "p",
+      "text": "Evite ilustrações que identifiquem vítimas sem consentimento. Não transforme sofrimento alheio em recurso retórico. Se mencionar fatos atuais, diferencie opinião de dado e não atribua crime sem comprovação. A credibilidade do púlpito depende de verdade tanto quanto de fervor. O sermão sobre justiça também precisa demonstrar justiça no modo como comunica."
+    },
+    {
+      "type": "h2",
+      "text": "Modelo completo de esboço de pregação"
+    },
+    {
+      "type": "p",
+      "text": "Esboço: Tema — O que Deus pede do seu povo? Texto — Miqueias 6.6–8. Propósito — mostrar que culto e vida ética não podem ser separados. Introdução — apresente a pergunta sobre ofertas e explique por que não se trata de barganha. Ponto 1, vv. 6–7: não se compra a aprovação do Senhor com ritos grandiosos; examine motivações. Ponto 2, v. 8: pratique a justiça; reveja processos injustos com transparência. Ponto 3, v. 8: ame misericórdia e ande humildemente; una compaixão e responsabilidade. Conclusão — oração e compromisso comunitário, sem prometer mérito diante de Deus."
+    },
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre Miqueias 6:8"
+    },
+    {
+      "type": "p",
+      "text": "FAQ: Miqueias 6.8 substitui a adoração? Não; confronta ritos usados para compensar injustiça. O que significa andar humildemente? Viver diante de Deus com dependência, sem arrogância e sem negar dignidade. Como pregar justiça sem fazer palanque? Explique o contexto, use exemplos responsáveis e aplique princípios à comunidade sem promover candidato. Boas obras compram salvação? Não; são resposta à graça, não preço para obtê-la."
+    },
+    {
+      "type": "quote",
+      "text": "O culto que agrada a Deus não termina no templo; aparece na maneira como tratamos o próximo.",
+      "ref": "Síntese pastoral"
+    },
+    {
+      "type": "h2",
+      "text": "Oração final"
+    },
+    {
+      "type": "quote",
+      "text": "Senhor, ensina-nos a praticar justiça sem orgulho, amar misericórdia sem omitir a verdade e caminhar humildemente contigo. Corrige nossos hábitos, dá coragem para reparar o que ferimos e sabedoria para cuidar de quem precisa. Que nossa adoração produza vida coerente com teu caráter. Amém.",
+      "ref": "Oração pastoral"
+    }
+  ]
+},
 ];
