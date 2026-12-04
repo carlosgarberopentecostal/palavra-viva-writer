@@ -1140,4 +1140,136 @@ export const newPosts: Post[] = [
     }
   ]
 },
+{
+  "slug": "pregacao-fruto-do-espirito-galatas-5",
+  "title": "Fruto do Espírito na pregação: sermão em Gálatas 5",
+  "description": "Prepare uma pregação em Gálatas 5 sobre o fruto do Espírito, seu contexto, caráter cristão e aplicação para a vida da igreja.",
+  "category": "Pregação",
+  "verse": "Gálatas 5.16–26",
+  "readMinutes": 16,
+  "date": "2026-12-04",
+  "question": "Qual aspecto do fruto do Espírito sua igreja precisa cultivar com mais atenção?",
+  "coverImage": "/images/pregacao-fruto-do-espirito-galatas-5.svg",
+  "coverAlt": "Caderno de estudo aberto em Gálatas 5, com ramos frutíferos iluminados pelo sol da manhã.",
+  "quickAnswer": "Para pregar sobre o fruto do Espírito, leia Gálatas 5 no contexto da liberdade cristã, observe o contraste entre as obras da carne e o fruto produzido pelo Espírito e aplique cada virtude à vida comunitária. Evite tratar a lista como técnica de autoaperfeiçoamento: Paulo descreve uma vida moldada pelo Espírito e orientada pelo amor.",
+  "seoTitle": "Fruto do Espírito em Gálatas 5: sermão e aplicação",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Uma lista conhecida pode tornar-se tão familiar que a igreja deixa de escutar o argumento que a envolve. Em Gálatas 5, Paulo não oferece nove itens para decorar e marcar como metas individuais. Ele ensina uma comunidade a viver a liberdade recebida em Cristo sem usar essa liberdade para ferir o próximo. Quem começa no versículo 22 sem ler o capítulo corre o risco de transformar o fruto do Espírito em um quadro de comportamento separado do evangelho."
+    },
+    {
+      "type": "quote",
+      "text": "Mas o fruto do Espírito é: amor, gozo, paz, longanimidade, benignidade, bondade, fé, mansidão, temperança.",
+      "ref": "Gálatas 5.22–23, ARC"
+    },
+    {
+      "type": "h2",
+      "text": "Leia o contexto antes de explicar o fruto"
+    },
+    {
+      "type": "p",
+      "text": "A carta responde a uma crise sobre identidade, liberdade e confiança na obra de Cristo. Paulo confronta a tentativa de fazer da observância externa a base da aceitação diante de Deus. Depois adverte que a liberdade não deve servir de ocasião à carne e resume a vida comunitária no chamado ao amor. Essa moldura muda a aplicação: não perguntamos apenas como alguém melhora seu temperamento, mas que tipo de comunidade nasce quando o Espírito orienta relações concretas."
+    },
+    {
+      "type": "p",
+      "text": "O contraste entre obras da carne e fruto do Espírito inclui consequências sociais. Na lista das obras aparecem rivalidades, ira, contendas, divisões e invejas, práticas que corroem a comunhão. O fruto, em contraste, descreve virtudes que tornam possível servir, corrigir, perdoar e perseverar. O pregador deve resistir à tentação de rotular pessoas como carnais ou espirituais por uma impressão isolada. Paulo chama a igreja ao exame e ao arrependimento, não a uma competição de santidade."
+    },
+    {
+      "type": "h2",
+      "text": "O que cada virtude comunica à igreja"
+    },
+    {
+      "type": "p",
+      "text": "Amor, alegria e paz não são slogans. O amor procura o bem do próximo; a alegria cristã se ancora em Deus sem obrigar alguém a sorrir durante o sofrimento; a paz está relacionada à reconciliação e à inteireza. A longanimidade é paciência que suporta demora e dificuldade sem abandonar o bem. A benignidade expressa disposição bondosa, e a bondade se traduz em ações coerentes. Em cada caso, a exposição deve partir do sentido do texto e do fluxo da carta."
+    },
+    {
+      "type": "p",
+      "text": "Fidelidade, mansidão e domínio próprio também merecem aplicação cuidadosa. Algumas traduções usam “fé”, outras “fidelidade”; examine a versão adotada e explique o termo no contexto. Mansidão não é covardia, silêncio diante de abuso ou incapacidade de discordar. É força submetida a Deus, que permite corrigir sem humilhar. Domínio próprio indica que impulsos não governam a vida. Essas virtudes não são medalhas pessoais: são sinais de uma caminhada que beneficia a igreja e dá testemunho de Cristo."
+    },
+    {
+      "type": "h2",
+      "text": "Graça, transformação e responsabilidade"
+    },
+    {
+      "type": "p",
+      "text": "O fruto do Espírito não é um mérito que compra o favor de Deus. A graça é o chão da transformação, e a transformação não elimina a responsabilidade cotidiana. Dependência do Espírito e obediência caminham juntas: oramos, aprendemos, pedimos perdão, buscamos conselho e escolhemos práticas que servem ao próximo. Evite terminar em “seja uma pessoa melhor” sem anunciar a ação de Deus. Uma mensagem pentecostal saudável chama à vida no Espírito, à centralidade de Cristo e à comunhão que edifica."
+    },
+    {
+      "type": "h2",
+      "text": "Guia passo a passo para preparar a mensagem"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Leia a unidade completa",
+          "text": "Estude Gálatas 5.13–26, observando liberdade, amor, carne, Espírito e comunhão."
+        },
+        {
+          "title": "Defina a ideia central",
+          "text": "Escreva em uma frase como a vida no Espírito serve ao próximo e confira se o esboço segue essa linha."
+        },
+        {
+          "title": "Prepare aplicações comunitárias",
+          "text": "Use situações relacionais cotidianas sem expor pessoas nem confundir mansidão com tolerância ao abuso."
+        },
+        {
+          "title": "Revise o tom",
+          "text": "Retire comparações e acusações. Faça a conclusão apontar para a graça, a dependência de Deus e passos concretos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Aplicações sem moralismo"
+    },
+    {
+      "type": "p",
+      "text": "Para preparar o sermão, leia Gálatas 5.13–26 em voz alta e anote as transições. Identifique o chamado a servir em amor, o conflito descrito nos versículos 16–21 e o fruto apresentado nos versículos seguintes. Consulte o contexto da carta e uma boa ferramenta de estudo, distinguindo observação, interpretação e aplicação. Formule a ideia central em uma frase, como: “A liberdade cristã se torna serviço amoroso quando o Espírito forma nosso caráter”. Depois verifique se cada ponto do esboço realmente serve a essa afirmação."
+    },
+    {
+      "type": "p",
+      "text": "Traga exemplos próximos da vida da congregação: conversa difícil entre irmãos, disputa por reconhecimento, modo de responder a críticas, compromisso com uma tarefa comum e cuidado com quem está fraco. Não use exemplos para expor pessoas identificáveis. Ajude o ouvinte a enxergar um passo possível, como pedir perdão, ouvir antes de responder, procurar reconciliação ou estabelecer limite saudável. Se houver abuso ou ameaça, não confunda mansidão com permanecer em perigo; priorize proteção e acompanhamento apropriado."
+    },
+    {
+      "type": "p",
+      "text": "A aplicação não precisa atribuir cada virtude a um único perfil. Alguém calado também pode agir com inveja, e alguém extrovertido pode aprender domínio próprio. O texto não autoriza uma tipologia de personalidades. Convide cada pessoa a examinar sua própria caminhada diante de Deus e, ao mesmo tempo, mostre que o fruto aparece na convivência. Isso dá ao sermão um tom comunitário, em vez de transformar o púlpito em diagnóstico dos outros."
+    },
+    {
+      "type": "h2",
+      "text": "Modelo completo de esboço de pregação"
+    },
+    {
+      "type": "p",
+      "text": "Uma conclusão fiel pode propor três respostas: dependência em oração, reparação de relações e compromisso com uma prática de serviço. Dê tempo para que a igreja considere o que ouviu. Se fizer apelo, explique com clareza que não se está comprando favor divino nem prometendo mudança instantânea. A resposta é um passo de discipulado: reconhecer a necessidade, buscar o Espírito e caminhar com apoio da comunidade. O pregador não produz o fruto por pressão retórica; ele anuncia a Palavra e chama a uma vida coerente."
+    },
+    {
+      "type": "p",
+      "text": "Modelo de esboço: Tema — Uma comunidade conduzida pelo Espírito. Texto — Gálatas 5.13–26. Propósito — mostrar que a liberdade em Cristo se expressa em amor e que o Espírito forma um caráter que abençoa a comunidade. Introdução — contraste entre liberdade usada para servir e liberdade usada para satisfazer o ego. Ponto 1, vv. 13–15: servir uns aos outros em amor; explique o resumo da lei e o risco de “morder e devorar”. Ponto 2, vv. 16–21: reconhecer práticas que destroem a comunhão; explique o conflito e chame à responsabilidade sem acusação pessoal. Ponto 3, vv. 22–26: viver o fruto que o Espírito produz; percorra as virtudes e proponha ações comunitárias. Conclusão — oração de dependência, arrependimento e reconciliação."
+    },
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre o fruto do Espírito"
+    },
+    {
+      "type": "p",
+      "text": "FAQ — Por que Paulo usa “fruto” no singular? A imagem aponta para um retrato integrado de caráter, embora a pontuação varie entre traduções. Como pregar sem moralismo? Apresente primeiro a graça e o contexto da liberdade; depois convide a práticas que expressem amor. O fruto cresce de uma vez? A passagem não fixa um cronograma universal; trate crescimento como caminhada de discipulado. Fruto e dons são iguais? Não: Gálatas 5 trata de virtudes do caráter, enquanto outras passagens abordam dons para serviço e edificação. Não use dons como substitutos de caráter."
+    },
+    {
+      "type": "quote",
+      "text": "O fruto do Espírito não enfeita apenas o pregador; muda a maneira como a igreja trata o próximo.",
+      "ref": "Síntese pastoral de Gálatas 5"
+    },
+    {
+      "type": "h2",
+      "text": "Oração final"
+    },
+    {
+      "type": "quote",
+      "text": "Espírito Santo, conduz-nos na verdade de Cristo. Forma em nós amor, paciência, mansidão e domínio próprio. Ajuda nossa igreja a servir em liberdade, abandonar divisões e tratar cada pessoa com dignidade. Mostra-nos onde precisamos pedir perdão e dá-nos coragem para praticar o bem. Que nossa vida comunitária aponte para Jesus. Amém.",
+      "ref": "Oração pastoral"
+    }
+  ]
+},
 ];
