@@ -984,7 +984,7 @@ export const newPosts: Post[] = [
       }
     ]
   }
-{
+,{
   "slug": "como-pregar-salmo-13-lamento-biblico",
   "title": "Como pregar o Salmo 13 sem apressar a dor",
   "description": "Aprenda a pregar o Salmo 13 com fidelidade, acolhendo o lamento, a espera e a confiança sem oferecer respostas fáceis.",
