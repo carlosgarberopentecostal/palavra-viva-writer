@@ -1540,4 +1540,132 @@ export const newPosts: Post[] = [
     }
   ]
 },
+{
+  "slug": "pregacao-1-reis-19-elias-cansado-cuidado-pastoral",
+  "title": "Elias cansado: como pregar 1 Reis 19 com cuidado pastoral",
+  "description": "Prepare uma pregação em 1 Reis 19 sobre o cuidado de Deus com Elias, sem simplificar o esgotamento ou substituir apoio responsável.",
+  "category": "Pregação",
+  "verse": "1 Reis 19.1–18",
+  "readMinutes": 15,
+  "date": "2026-12-04",
+  "question": "Que práticas ajudam sua igreja a cuidar de quem serve no ministério?",
+  "coverImage": "/images/pregacao-1-reis-19-elias-cansado-cuidado-pastoral.svg",
+  "coverAlt": "Bíblia aberta em 1 Reis 19 perto de uma árvore no deserto, com luz da manhã e jarro de água.",
+  "quickAnswer": "Para pregar 1 Reis 19, leia a narrativa após o Carmelo e acompanhe o medo de Elias, o descanso e alimento que recebe, o encontro com Deus e a nova orientação. Evite diagnosticar o profeta ou dizer que toda exaustão se resolve com uma oração; destaque cuidado integral e apoio comunitário responsável.",
+  "seoTitle": "1 Reis 19: como pregar sobre Elias cansado",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pregadores às vezes chegam ao púlpito depois de semanas de cansaço, mas sentem que precisam esconder qualquer limite. A história de Elias em 1 Reis 19 oferece uma narrativa pastoral cuidadosa. Depois de um momento público intenso, o profeta foge, sente medo, pede para morrer e se percebe sozinho. Deus o encontra no caminho, cuida de suas necessidades e o conduz a uma nova etapa. O texto não ensina que toda exaustão se resolve com uma refeição; ensina a olhar com atenção para a pessoa inteira."
+    },
+    {
+      "type": "quote",
+      "text": "Levanta-te e come, porque mui comprido te será o caminho.",
+      "ref": "1 Reis 19.7, ARC"
+    },
+    {
+      "type": "h2",
+      "text": "Leia a história de Elias no seu contexto"
+    },
+    {
+      "type": "p",
+      "text": "O capítulo precisa ser lido depois do confronto no Carmelo, mas não como um espetáculo de triunfo seguido de repreensão simples. Elias recebe uma ameaça e foge. O relato apresenta medo e esgotamento sem transformar o profeta em vilão. Não sabemos todos os fatores de sua condição, portanto o pregador deve evitar diagnóstico moderno ou explicação psicológica definitiva. A narrativa bíblica dá elementos suficientes para falar de fragilidade, cuidado e continuidade da missão."
+    },
+    {
+      "type": "p",
+      "text": "Elias se afasta, senta-se sob uma árvore e expressa sua dor. Um anjo o toca, oferece alimento e água e permite que descanse. O cuidado de Deus na passagem inclui dimensões corporais e espirituais. É significativo que a conversa não começa com uma bronca, mas com uma pergunta, provisão e descanso. O sermão pode enfatizar que o Senhor conhece a fragilidade humana, sem sugerir que a fé torna alguém imune ao cansaço."
+    },
+    {
+      "type": "h2",
+      "text": "Cuidado de Deus com a pessoa inteira"
+    },
+    {
+      "type": "p",
+      "text": "Depois de recuperar forças, Elias caminha até Horebe. A narrativa menciona vento forte, terremoto e fogo, e então uma voz mansa e delicada. Não transforme essa cena em regra universal de que Deus só fala de uma maneira ou de que experiências pentecostais precisam ser silenciosas. A passagem está dentro de uma história específica e merece ser explicada nesse contexto. A lição pastoral está em Deus se revelar e falar com o profeta, não em impor um único estilo de culto."
+    },
+    {
+      "type": "p",
+      "text": "Quando Elias afirma que ficou sozinho, Deus o escuta e depois amplia sua perspectiva, revelando que há outros fiéis e dando instruções para a próxima etapa. A correção da percepção do profeta não apaga o sofrimento que ele acabara de expressar. Esse detalhe é importante: alguém pode precisar de acolhimento e também de uma visão mais ampla. No aconselhamento, não use a verdade para interromper a escuta; permita que consolo e orientação caminhem em ordem."
+    },
+    {
+      "type": "h2",
+      "text": "Como falar de cansaço com responsabilidade"
+    },
+    {
+      "type": "p",
+      "text": "Pregadores podem aprender a reconhecer limites sem transformar a passagem em desculpa para abandonar responsabilidades. Descanso, divisão de tarefas, acompanhamento por liderança confiável e busca de ajuda apropriada podem ser passos sábios. Se o cansaço persistir ou afetar a segurança e o funcionamento diário, encoraje a pessoa a procurar suporte profissional. O púlpito não diagnostica nem substitui atendimento de saúde. O cuidado espiritual responsável sabe quando encaminhar."
+    },
+    {
+      "type": "p",
+      "text": "Para preparar a mensagem, leia 1 Reis 19.1–18 e acompanhe a sequência: ameaça, fuga, oração, sono, alimento, caminhada, encontro e nova orientação. Observe a pergunta de Deus e a resposta de Elias. Leia o capítulo anterior para compreender a pressão recente e os capítulos seguintes para localizar a continuidade da narrativa. Evite fazer de cada detalhe uma alegoria; identifique o ponto que o texto apresenta sobre Deus, o profeta e a missão."
+    },
+    {
+      "type": "h2",
+      "text": "Guia passo a passo para preparar a pregação"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "title": "Leia a sequência narrativa",
+          "text": "Acompanhe ameaça, fuga, descanso, alimento, encontro e nova orientação em 1 Reis 19.1–18."
+        },
+        {
+          "title": "Não invente diagnósticos",
+          "text": "Descreva o que a narrativa diz e evite afirmar uma causa clínica que o texto não informa."
+        },
+        {
+          "title": "Planeje aplicações seguras",
+          "text": "Inclua descanso, apoio, divisão de tarefas e procura de ajuda adequada quando necessário."
+        },
+        {
+          "title": "Cuide da privacidade",
+          "text": "Evite expor líderes ou pressionar ouvintes a compartilhar detalhes pessoais durante o culto."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Aplicação para líderes e congregações"
+    },
+    {
+      "type": "p",
+      "text": "Uma aplicação sensível distingue cansaço comum, exaustão prolongada e situações de crise. Não rotule o pregador como fraco porque precisa de pausa. Também não romantize o esgotamento como prova de unção. Lideranças podem criar escalas sustentáveis, períodos de descanso, duplas de apoio, revisão de compromissos e conversas sem culpa. A igreja que valoriza a Palavra precisa também cuidar das pessoas que a anunciam."
+    },
+    {
+      "type": "p",
+      "text": "Quando for contar exemplos, proteja a privacidade. Não exponha publicamente um líder em sofrimento nem use o caso de alguém para gerar emoção. Pergunte antes de compartilhar experiências pessoais. Durante o apelo, ofereça caminhos discretos para conversar e explique quem está disponível. A congregação pode orar sem obrigar alguém a revelar detalhes. A sensibilidade pastoral não reduz a força do sermão; dá credibilidade ao cuidado anunciado."
+    },
+    {
+      "type": "h2",
+      "text": "Modelo completo de esboço de pregação"
+    },
+    {
+      "type": "p",
+      "text": "Modelo de esboço: Tema — Deus cuida do servo cansado e o conduz adiante. Texto — 1 Reis 19.1–18. Propósito — mostrar o cuidado de Deus com a fragilidade e incentivar uma resposta comunitária responsável. Introdução — lembre que momentos intensos não impedem a chegada do medo. Ponto 1, vv. 1–4: reconheça a fragilidade sem condenação apressada. Ponto 2, vv. 5–8: observe o cuidado que oferece descanso e alimento. Ponto 3, vv. 9–18: Deus ouve, amplia a perspectiva e orienta a continuidade. Conclusão — convide a buscar apoio, organizar descanso e confiar na presença do Senhor."
+    },
+    {
+      "type": "h2",
+      "text": "Perguntas frequentes sobre 1 Reis 19"
+    },
+    {
+      "type": "p",
+      "text": "FAQ: O que 1 Reis 19 ensina sobre Elias? Mostra o profeta com medo, cansado e convencido de estar sozinho; Deus o encontra, o sustenta e o orienta. O texto prova que todo esgotamento é espiritual? Não; a narrativa não fornece diagnóstico universal. Como pregar sobre cansaço sem estigmatizar? Fale da fragilidade com respeito, proponha cuidado prático e evite chamar a pessoa de fraca. O descanso substitui a oração? Não; no relato, provisão, descanso, encontro com Deus e direção fazem parte de uma história integrada."
+    },
+    {
+      "type": "quote",
+      "text": "Cuidar do servo não diminui a missão; ajuda a sustentá-la com responsabilidade.",
+      "ref": "Síntese pastoral de 1 Reis 19"
+    },
+    {
+      "type": "h2",
+      "text": "Oração final"
+    },
+    {
+      "type": "quote",
+      "text": "Deus de misericórdia, vê quem está cansado e dá à tua igreja sabedoria para cuidar sem julgar. Ensina-nos a descansar, pedir ajuda e repartir responsabilidades. Conduz cada pessoa à orientação certa e renova nossa esperança para o próximo passo. Guarda-nos de promessas fáceis e ajuda-nos a servir com amor e limites saudáveis. Amém.",
+      "ref": "Oração pastoral"
+    }
+  ]
+},
 ];
