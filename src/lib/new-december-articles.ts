@@ -997,7 +997,27 @@ export const newPosts: Post[] = [
   "coverAlt": "Bíblia aberta no Salmo 13 ao lado de uma janela de chuva, luz suave e espaço de oração silenciosa.",
   "quickAnswer": "Para pregar o Salmo 13, acompanhe o movimento do próprio texto: a pergunta insistente do salmista, seu pedido por atenção e a lembrança da fidelidade de Deus. Não transforme sofrimento em culpa nem prometa solução imediata. Mostre que a fé bíblica pode falar com honestidade enquanto espera, ora e continua confiando no Senhor.",
   "seoTitle": "Como pregar o Salmo 13: lamento e esperança bíblica",
-  "blocks": [
+  "focusKeyword": "como pregar o Salmo 13",
+    "secondaryKeywords": ["sermão sobre lamento bíblico","Salmo 13 explicação","pregação sobre sofrimento","oração em tempos difíceis","esperança cristã na espera"],
+    "faqItems": [
+      {
+        "question": "O Salmo 13 é uma oração de dúvida?",
+        "answer": "Ele contém perguntas sinceras dirigidas a Deus e termina em confiança. O sermão deve manter as duas partes, sem apagar a angústia nem transformar a conclusão em fórmula."
+      },
+      {
+        "question": "Como pregar o Salmo 13 sem prometer solução imediata?",
+        "answer": "Fale da misericórdia, da oração e do cuidado comunitário. Não anuncie datas ou resultados que o texto não garante."
+      },
+      {
+        "question": "É errado perguntar “até quando” a Deus?",
+        "answer": "O salmo preserva essa pergunta como oração bíblica. O pregador pode ensiná-la com reverência e dependência."
+      },
+      {
+        "question": "Qual é a mensagem principal do Salmo 13?",
+        "answer": "A pessoa aflita pode levar sua dor a Deus, pedir socorro e recordar sua misericórdia enquanto espera."
+      }
+    ],
+    "blocks": [
     {
       "type": "p",
       "text": "Há períodos em que a oração mais honesta começa com uma pergunta: “Até quando?”. Quem sofre nem sempre consegue transformar a experiência em uma frase bonita de esperança. Se o pregador corre para uma conclusão alegre antes de ouvir o texto, pode fazer o ouvinte sentir que sua dor não tem lugar na igreja. O Salmo 13 ensina outra coisa: a fé pode falar com Deus a partir da aflição, pedir socorro e recordar a misericórdia sem fingir que a espera já terminou."
@@ -1027,6 +1047,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Leia o movimento inteiro da passagem"
     },
+      {
+        "type": "image",
+        "src": "/images/como-pregar-salmo-13-lamento-biblico-internal-1.svg",
+        "alt": "Mãos em oração ao lado de uma Bíblia aberta e caderno em uma manhã chuvosa.",
+        "caption": "A oração honesta também encontra espaço nas Escrituras.",
+        "prompt": "Editorial illustration, hands resting beside an open Bible and a blank prayer journal near a rain-streaked window; warm dawn light begins to enter, calm respectful mood, muted evergreen and parchment palette, no visible words, 16:9."
+      },
     {
       "type": "p",
       "text": "A primeira parte expõe a sensação de demora. A segunda se volta ao pedido: “Atenta para mim”, “responde-me” e “alumia os meus olhos”. A terceira recorda a benignidade de Deus e expressa confiança. Observe verbos, repetições e conjunções. Leia o salmo em voz alta, compare uma tradução contemporânea com a Almeida adotada pela igreja e anote onde o tom muda. A exegese começa com atenção ao que está na página."
@@ -1043,6 +1070,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Uma abordagem pastoral que não culpa quem sofre"
     },
+      {
+        "type": "image",
+        "src": "/images/como-pregar-salmo-13-lamento-biblico-internal-2.svg",
+        "alt": "Trilha após a chuva com luz surgindo no horizonte.",
+        "caption": "A esperança bíblica sustenta a caminhada durante a espera.",
+        "prompt": "Editorial landscape illustration of a quiet footpath through mist after rain, clouds opening to a narrow sunrise, restrained hopeful mood, deep green and pale gold palette, no people or text, 16:9."
+      },
     {
       "type": "p",
       "text": "Evite dizer que a tristeza prova ausência de fé, que a pessoa sofre por ter falhado em orar ou que precisa apenas declarar uma vitória. Essas afirmações não vêm do Salmo 13 e podem ferir quem já está vulnerável. A passagem permite nomear a angústia dentro de uma relação de confiança. O pregador pode convidar à oração e, ao mesmo tempo, reconhecer que algumas situações pedem acompanhamento pastoral, apoio familiar, cuidado médico ou ajuda profissional."
@@ -1059,6 +1093,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Guia passo a passo para preparar a mensagem"
     },
+      {
+        "type": "image",
+        "src": "/images/como-pregar-salmo-13-lamento-biblico-internal-3.svg",
+        "alt": "Duas pessoas da igreja oferecem companhia silenciosa e acolhimento.",
+        "caption": "Ouvir com compaixão também é uma forma de cuidado cristão.",
+        "prompt": "Respectful editorial illustration of two church members sitting side by side on a wooden bench, one offering quiet presence, soft sanctuary light, no text, 16:9."
+      },
     {
       "type": "steps",
       "items": [
@@ -1229,7 +1270,27 @@ export const newPosts: Post[] = [
   "coverAlt": "Caderno de estudo aberto em Gálatas 5, com ramos frutíferos iluminados pelo sol da manhã.",
   "quickAnswer": "Para pregar sobre o fruto do Espírito, leia Gálatas 5 no contexto da liberdade cristã, observe o contraste entre as obras da carne e o fruto produzido pelo Espírito e aplique cada virtude à vida comunitária. Evite tratar a lista como técnica de autoaperfeiçoamento: Paulo descreve uma vida moldada pelo Espírito e orientada pelo amor.",
   "seoTitle": "Fruto do Espírito em Gálatas 5: sermão e aplicação",
-  "blocks": [
+  "focusKeyword": "fruto do Espírito em Gálatas 5",
+    "secondaryKeywords": ["sermão sobre fruto do Espírito","Gálatas 5 explicação","caráter cristão","vida no Espírito","pregação pentecostal sobre amor"],
+    "faqItems": [
+      {
+        "question": "Por que Paulo usa “fruto” no singular?",
+        "answer": "A imagem aponta para um retrato integrado de caráter, embora a pontuação varie entre traduções."
+      },
+      {
+        "question": "Como pregar sem moralismo?",
+        "answer": "Apresente a graça e o contexto da liberdade; depois convide a práticas que expressem amor."
+      },
+      {
+        "question": "O fruto cresce de uma vez?",
+        "answer": "A passagem não fixa um cronograma universal; trate o crescimento como caminhada de discipulado."
+      },
+      {
+        "question": "Fruto e dons são iguais?",
+        "answer": "Não. Gálatas 5 trata de virtudes do caráter, enquanto outras passagens abordam dons para serviço e edificação."
+      }
+    ],
+    "blocks": [
     {
       "type": "p",
       "text": "Uma lista conhecida pode tornar-se tão familiar que a igreja deixa de escutar o argumento que a envolve. Em Gálatas 5, Paulo não oferece nove itens para decorar e marcar como metas individuais. Ele ensina uma comunidade a viver a liberdade recebida em Cristo sem usar essa liberdade para ferir o próximo. Quem começa no versículo 22 sem ler o capítulo corre o risco de transformar o fruto do Espírito em um quadro de comportamento separado do evangelho."
@@ -1243,6 +1304,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Leia o contexto antes de explicar o fruto"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-fruto-do-espirito-galatas-5-internal-1.svg",
+        "alt": "Videira com frutos ao lado de uma Bíblia aberta.",
+        "caption": "O caráter cristão cresce na dependência do Espírito.",
+        "prompt": "Editorial botanical illustration of a living vine branching around an open Bible, several distinct fruits and leaves, natural morning light, warm green and terracotta palette, no writing, 16:9."
+      },
     {
       "type": "p",
       "text": "A carta responde a uma crise sobre identidade, liberdade e confiança na obra de Cristo. Paulo confronta a tentativa de fazer da observância externa a base da aceitação diante de Deus. Depois adverte que a liberdade não deve servir de ocasião à carne e resume a vida comunitária no chamado ao amor. Essa moldura muda a aplicação: não perguntamos apenas como alguém melhora seu temperamento, mas que tipo de comunidade nasce quando o Espírito orienta relações concretas."
@@ -1255,6 +1323,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "O que cada virtude comunica à igreja"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-fruto-do-espirito-galatas-5-internal-2.svg",
+        "alt": "Voluntários servem juntos em uma refeição comunitária.",
+        "caption": "O fruto do Espírito se torna visível no serviço ao próximo.",
+        "prompt": "Editorial church illustration of volunteers preparing a simple shared meal, passing bowls with care, diverse adults, welcoming light, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Amor, alegria e paz não são slogans. O amor procura o bem do próximo; a alegria cristã se ancora em Deus sem obrigar alguém a sorrir durante o sofrimento; a paz está relacionada à reconciliação e à inteireza. A longanimidade é paciência que suporta demora e dificuldade sem abandonar o bem. A benignidade expressa disposição bondosa, e a bondade se traduz em ações coerentes. Em cada caso, a exposição deve partir do sentido do texto e do fluxo da carta."
@@ -1300,6 +1375,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Aplicações sem moralismo"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-fruto-do-espirito-galatas-5-internal-3.svg",
+        "alt": "Grupo de estudo bíblico pratica escuta e paciência.",
+        "caption": "Amor e mansidão moldam a convivência da igreja.",
+        "prompt": "Editorial illustration of a small church study circle listening attentively, one person speaking and others showing patience, warm natural light, no readable text, 16:9."
+      },
     {
       "type": "p",
       "text": "Para preparar o sermão, leia Gálatas 5.13–26 em voz alta e anote as transições. Identifique o chamado a servir em amor, o conflito descrito nos versículos 16–21 e o fruto apresentado nos versículos seguintes. Consulte o contexto da carta e uma boa ferramenta de estudo, distinguindo observação, interpretação e aplicação. Formule a ideia central em uma frase, como: “A liberdade cristã se torna serviço amoroso quando o Espírito forma nosso caráter”. Depois verifique se cada ponto do esboço realmente serve a essa afirmação."
@@ -1437,7 +1519,27 @@ export const newPosts: Post[] = [
   "coverAlt": "Casal orienta um pregador jovem durante estudo bíblico em uma sala acolhedora.",
   "quickAnswer": "Atos 18.24–28 mostra Apolo, eloquente e conhecedor das Escrituras, recebendo instrução mais precisa de Priscila e Áquila em particular. A passagem ensina que dons não eliminam a necessidade de aprender e que a correção cristã pode ser clara, bíblica e respeitosa, com o propósito de fortalecer o serviço.",
   "seoTitle": "Corrigir com mansidão: lições de Atos 18",
-  "blocks": [
+  "focusKeyword": "como corrigir com mansidão segundo Atos 18",
+    "secondaryKeywords": ["Apolo em Atos 18","correção bíblica","mentoria para pregadores","ensino cristão com mansidão","formação ministerial"],
+    "faqItems": [
+      {
+        "question": "Apolo estava totalmente errado?",
+        "answer": "O texto diz que ensinava com fervor, mas precisava de instrução mais exata sobre o caminho de Deus; não dá detalhes além disso."
+      },
+      {
+        "question": "Priscila e Áquila corrigiram Apolo publicamente?",
+        "answer": "Lucas registra que o chamaram à parte, indicando uma conversa reservada naquela situação."
+      },
+      {
+        "question": "Como corrigir um pregador?",
+        "answer": "Com clareza bíblica, respeito e foco na edificação; questões graves devem ser tratadas com a liderança apropriada."
+      },
+      {
+        "question": "O que a passagem ensina sobre mentoria?",
+        "answer": "A igreja pode reconhecer dons, complementar o entendimento e apoiar o serviço do irmão."
+      }
+    ],
+    "blocks": [
     {
       "type": "p",
       "text": "Apolo conhecia as Escrituras e falava com fervor, mas seu entendimento ainda precisava ser completado. Em Atos 18, Priscila e Áquila o ouvem, acolhem-no e lhe explicam com mais exatidão o caminho de Deus. O episódio oferece ao pregador um retrato raro de ensino e aprendizagem: alguém dotado de capacidade aceita crescer, e um casal corrige sem transformar a conversa em espetáculo público."
@@ -1451,6 +1553,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "O cenário de Atos 18 e o crescimento de Apolo"
     },
+      {
+        "type": "image",
+        "src": "/images/como-corrigir-com-mansidao-atos-18-internal-1.svg",
+        "alt": "Bíblia e anotações em uma mesa de estudo acolhedora.",
+        "caption": "A instrução cuidadosa começa com atenção ao texto.",
+        "prompt": "Editorial still life of open Bible, study notes, and an ancient scroll on a wooden table in a first-century inspired room, gentle window light, no legible writing, 16:9."
+      },
     {
       "type": "p",
       "text": "O texto não descreve um debate para decidir quem merece o púlpito. Apolo já ensinava com coragem na sinagoga, e sua disposição para aprender se torna parte da narrativa. Priscila e Áquila não o ridicularizam; chamam-no à parte e conversam com ele. O detalhe orienta nossa prática ministerial: a correção pode ser firme e precisa, mas deve proteger a dignidade de quem está aprendendo."
@@ -1475,6 +1584,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "O que significa corrigir com mansidão"
     },
+      {
+        "type": "image",
+        "src": "/images/como-corrigir-com-mansidao-atos-18-internal-2.svg",
+        "alt": "Dois pregadores conversam em particular com a Bíblia aberta.",
+        "caption": "A verdade pode ser ensinada com dignidade e respeito.",
+        "prompt": "Editorial illustration of two early church teachers speaking privately across a table, open scroll between them, attentive expressions, warm olive and parchment palette, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Corrigir com mansidão não significa esconder o que está errado. A expressão “com mais exatidão” indica que a conversa tinha conteúdo. Uma correção pastoral precisa nomear a questão, apresentar as Escrituras, ouvir a resposta e indicar um próximo passo. Mansidão aparece no modo como a verdade é comunicada: sem humilhação, sarcasmo, ameaça ou prazer em vencer. O objetivo é a edificação, não o prestígio do corretor."
@@ -1512,6 +1628,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Práticas de mentoria para pregadores"
     },
+      {
+        "type": "image",
+        "src": "/images/como-corrigir-com-mansidao-atos-18-internal-3.svg",
+        "alt": "Grupo cristão compartilha o estudo das Escrituras em comunidade.",
+        "caption": "A igreja cresce quando aprende e ensina em conjunto.",
+        "prompt": "Editorial scene of a small diverse group studying Scripture together, sharing a scroll and listening, simple first-century room, soft golden light, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Uma aplicação útil para pregadores é estabelecer vínculos de formação confiáveis. Procure alguém maduro que possa ouvir uma mensagem, perguntar sobre a interpretação do texto e dar retorno específico. Em vez de perguntar apenas “ficou bom?”, pergunte: “Minha ideia central vem da passagem?”, “Fui claro?”, “A aplicação respeita as pessoas?” e “O que posso retirar?”. A humildade não reduz a autoridade bíblica; ela torna o ensino responsável."
@@ -1653,7 +1776,27 @@ export const newPosts: Post[] = [
   "coverAlt": "Bíblia aberta em Miqueias 6 ao lado de uma balança e mãos estendidas em cuidado.",
   "quickAnswer": "Para pregar Miqueias 6:8, explique a pergunta sobre ofertas nos versículos anteriores e mostre que Deus chama seu povo a praticar a justiça, amar a misericórdia e andar humildemente com Ele. Aplique o texto à vida comunitária sem reduzi-lo a slogan nem sugerir que boas obras compram a graça.",
   "seoTitle": "Miqueias 6:8: pregação sobre justiça e misericórdia",
-  "blocks": [
+  "focusKeyword": "pregação sobre Miqueias 6:8",
+    "secondaryKeywords": ["sermão sobre justiça e misericórdia","Miqueias 6 explicação","andar humildemente com Deus","pregação profética bíblica","ética cristã e adoração"],
+    "faqItems": [
+      {
+        "question": "Miqueias 6:8 substitui a adoração?",
+        "answer": "Não. O texto confronta ritos usados para compensar injustiça e chama à coerência entre culto e vida."
+      },
+      {
+        "question": "O que significa andar humildemente com Deus?",
+        "answer": "Viver diante de Deus com dependência e sem arrogância, sem negar dignidade ou justiça."
+      },
+      {
+        "question": "Como pregar justiça sem fazer discurso partidário?",
+        "answer": "Explique o contexto bíblico, use exemplos responsáveis e aplique princípios à comunidade sem promover candidato."
+      },
+      {
+        "question": "Boas obras compram salvação?",
+        "answer": "Não. Na pregação cristã, a prática ética é resposta à graça, não preço para obtê-la."
+      }
+    ],
+    "blocks": [
     {
       "type": "p",
       "text": "Miqueias 6.8 costuma ser citado como uma frase sobre justiça, mas o versículo responde a uma pergunta sobre como o povo se apresentaria diante de Deus. O profeta confronta uma religiosidade que imagina compensar a infidelidade com ofertas cada vez maiores. A resposta conduz a uma vida inteira diante do Senhor: praticar a justiça, amar a misericórdia e andar humildemente com Deus."
@@ -1667,6 +1810,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Leia o versículo dentro do argumento profético"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-miqueias-6-8-justica-misericordia-humildade-internal-1.svg",
+        "alt": "Balança equilibrada ao lado de um pergaminho bíblico.",
+        "caption": "A justiça bíblica começa com retidão diante de Deus e do próximo.",
+        "prompt": "Editorial still life with a balanced simple brass scale beside an open prophetic scroll, calm daylight, olive green and muted gold palette, no readable text, 16:9."
+      },
     {
       "type": "p",
       "text": "O contexto de Miqueias inclui denúncia de exploração, corrupção e violência. O profeta não separa culto de vida pública nem devoção do tratamento dado ao próximo. Leia a unidade que antecede o versículo, observe a pergunta e a resposta e localize as acusações do livro. Não use o texto como lema partidário: deixe a passagem confrontar a comunidade diante de Deus."
@@ -1679,6 +1829,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Justiça e misericórdia na vida da igreja"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-miqueias-6-8-justica-misericordia-humildade-internal-2.svg",
+        "alt": "Pão e água compartilhados com cuidado e dignidade.",
+        "caption": "Misericórdia se expressa em ações cuidadosas e concretas.",
+        "prompt": "Respectful editorial illustration of hands sharing bread and water with a seated neighbor, equal eye level and dignified composition, warm soft light, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Praticar a justiça envolve agir com retidão e não explorar o vulnerável. Faça a ponte com prudência: o princípio bíblico permanece, mas a aplicação precisa ser explicada. Pergunte como a igreja trata trabalhadores, famílias pobres, pessoas sem voz e membros em conflito. Convide a examinar práticas concretas sem expor histórias privadas nem usar pessoas como ilustrações involuntárias."
@@ -1732,6 +1889,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Aplicação pastoral responsável"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-miqueias-6-8-justica-misericordia-humildade-internal-3.svg",
+        "alt": "Comunidade caminha junta por uma trilha iluminada pela manhã.",
+        "caption": "Andar humildemente com Deus envolve uma vida inteira.",
+        "prompt": "Editorial landscape scene of several people walking a modest path together, footprints visible, humble greenery and morning light, reflective atmosphere, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Na aplicação congregacional, escolha situações próximas e verificáveis: transparência no uso de recursos, escuta de conflitos, cuidado com quem está vulnerável e prestação de contas. Essas perguntas não devem virar tribunal durante o culto. Use-as como convite ao exame e a passos de reparação conduzidos com cuidado. Uma igreja pode começar revendo uma prática concreta e ouvindo as pessoas afetadas."
@@ -1869,7 +2033,27 @@ export const newPosts: Post[] = [
   "coverAlt": "Bíblia aberta em 1 Reis 19 perto de uma árvore no deserto, com luz da manhã e jarro de água.",
   "quickAnswer": "Para pregar 1 Reis 19, leia a narrativa após o Carmelo e acompanhe o medo de Elias, o descanso e alimento que recebe, o encontro com Deus e a nova orientação. Evite diagnosticar o profeta ou dizer que toda exaustão se resolve com uma oração; destaque cuidado integral e apoio comunitário responsável.",
   "seoTitle": "1 Reis 19: como pregar sobre Elias cansado",
-  "blocks": [
+  "focusKeyword": "pregação sobre Elias cansado em 1 Reis 19",
+    "secondaryKeywords": ["sermão em 1 Reis 19","Elias no deserto","cuidado pastoral com pregadores","descanso e ministério cristão","pregação sobre esgotamento"],
+    "faqItems": [
+      {
+        "question": "O que 1 Reis 19 ensina sobre Elias?",
+        "answer": "Mostra o profeta com medo e cansado; Deus o encontra, sustenta e orienta."
+      },
+      {
+        "question": "O texto prova que todo esgotamento é espiritual?",
+        "answer": "Não. A narrativa não oferece um diagnóstico universal nem substitui avaliação profissional."
+      },
+      {
+        "question": "Como falar de cansaço sem estigmatizar?",
+        "answer": "Trate a fragilidade com respeito, proponha cuidado prático e evite chamar a pessoa de fraca."
+      },
+      {
+        "question": "O descanso substitui a oração?",
+        "answer": "Não. No relato, provisão, descanso, encontro com Deus e direção compõem uma história integrada."
+      }
+    ],
+    "blocks": [
     {
       "type": "p",
       "text": "Pregadores às vezes chegam ao púlpito depois de semanas de cansaço, mas sentem que precisam esconder qualquer limite. A história de Elias em 1 Reis 19 oferece uma narrativa pastoral cuidadosa. Depois de um momento público intenso, o profeta foge, sente medo, pede para morrer e se percebe sozinho. Deus o encontra no caminho, cuida de suas necessidades e o conduz a uma nova etapa. O texto não ensina que toda exaustão se resolve com uma refeição; ensina a olhar com atenção para a pessoa inteira."
@@ -1883,6 +2067,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Leia a história de Elias no seu contexto"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-1-reis-19-elias-cansado-cuidado-pastoral-internal-1.svg",
+        "alt": "Viajante descansa sob uma árvore em paisagem desértica.",
+        "caption": "A narrativa bíblica não esconde a fragilidade do profeta.",
+        "prompt": "Respectful biblical editorial illustration of a tired traveler resting beneath a desert tree, distant hills and soft early light, no dramatic distress, earth and sage tones, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "O capítulo precisa ser lido depois do confronto no Carmelo, mas não como um espetáculo de triunfo seguido de repreensão simples. Elias recebe uma ameaça e foge. O relato apresenta medo e esgotamento sem transformar o profeta em vilão. Não sabemos todos os fatores de sua condição, portanto o pregador deve evitar diagnóstico moderno ou explicação psicológica definitiva. A narrativa bíblica dá elementos suficientes para falar de fragilidade, cuidado e continuidade da missão."
@@ -1895,6 +2086,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Cuidado de Deus com a pessoa inteira"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-1-reis-19-elias-cansado-cuidado-pastoral-internal-2.svg",
+        "alt": "Pão, água e uma manta preparados para o descanso.",
+        "caption": "O cuidado pode começar com presença e necessidades básicas.",
+        "prompt": "Editorial still life of a small loaf, clay water jar and folded blanket in the shade of a desert tree, early morning light, warm natural palette, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Depois de recuperar forças, Elias caminha até Horebe. A narrativa menciona vento forte, terremoto e fogo, e então uma voz mansa e delicada. Não transforme essa cena em regra universal de que Deus só fala de uma maneira ou de que experiências pentecostais precisam ser silenciosas. A passagem está dentro de uma história específica e merece ser explicada nesse contexto. A lição pastoral está em Deus se revelar e falar com o profeta, não em impor um único estilo de culto."
@@ -1944,6 +2142,13 @@ export const newPosts: Post[] = [
       "type": "h2",
       "text": "Aplicação para líderes e congregações"
     },
+      {
+        "type": "image",
+        "src": "/images/pregacao-1-reis-19-elias-cansado-cuidado-pastoral-internal-3.svg",
+        "alt": "Liderança pastoral escuta um obreiro com atenção e cuidado.",
+        "caption": "A missão também pede uma comunidade disposta a acompanhar.",
+        "prompt": "Editorial church care illustration of a pastor listening attentively to a tired ministry worker across a small table, open Bible nearby, calm supportive posture, no text, 16:9."
+      },
     {
       "type": "p",
       "text": "Uma aplicação sensível distingue cansaço comum, exaustão prolongada e situações de crise. Não rotule o pregador como fraco porque precisa de pausa. Também não romantize o esgotamento como prova de unção. Lideranças podem criar escalas sustentáveis, períodos de descanso, duplas de apoio, revisão de compromissos e conversas sem culpa. A igreja que valoriza a Palavra precisa também cuidar das pessoas que a anunciam."
