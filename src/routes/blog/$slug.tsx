@@ -35,6 +35,7 @@ export const Route = createFileRoute("/blog/$slug")({
       dateModified: loaderData.date,
       mainEntityOfPage: canonical,
       inLanguage: "pt-BR",
+      keywords: loaderData.focusKeyword ? [loaderData.focusKeyword, ...(loaderData.secondaryKeywords ?? [])] : undefined,
       author: { "@type": "Organization", name: "Chama Viva" },
       publisher: { "@type": "Organization", name: "Chama Viva" },
     };
@@ -43,6 +44,7 @@ export const Route = createFileRoute("/blog/$slug")({
       meta: [
         { title: `${loaderData.seoTitle ?? loaderData.title} — Chama Viva` },
         { name: "description", content: loaderData.description },
+        ...(loaderData.focusKeyword ? [{ name: "keywords", content: [loaderData.focusKeyword, ...(loaderData.secondaryKeywords ?? [])].join(", ") }] : []),
         { property: "og:title", content: loaderData.seoTitle ?? loaderData.title },
         { property: "og:description", content: loaderData.description },
         { property: "og:type", content: "article" },
@@ -52,7 +54,16 @@ export const Route = createFileRoute("/blog/$slug")({
         ...(image ? [{ property: "og:image", content: image }, { name: "twitter:image", content: image }] : []),
       ],
       links: [{ rel: "canonical", href: canonical }],
-      scripts: [{ type: "application/ld+json", children: JSON.stringify(articleData) }],
+      scripts: [
+        { type: "application/ld+json", children: JSON.stringify(articleData) },
+        ...(loaderData.faqItems?.length ? [{ type: "application/ld+json", children: JSON.stringify({
+          "@context": "https://schema.org", "@type": "FAQPage",
+          mainEntity: loaderData.faqItems.map(({ question, answer }) => ({
+            "@type": "Question", name: question,
+            acceptedAnswer: { "@type": "Answer", text: answer },
+          })),
+        }) }] : []),
+      ],
     };
   },
   component: PostPage,
@@ -74,6 +85,13 @@ function Content({ block }: { block: Block }) {
   switch (block.type) {
     case "h2":
       return <h2 id={headingId(block.text)} className="mt-12 scroll-mt-24 text-left font-serif text-2xl md:text-3xl">{block.text}</h2>;
+    case "image":
+      return (
+        <figure className="my-8">
+          <img src={block.src} alt={block.alt} loading="lazy" className="h-auto w-full rounded-xl" />
+          <figcaption className="mt-2 text-center text-sm text-muted-foreground">{block.caption}</figcaption>
+        </figure>
+      );
     case "quote":
       return (
         <blockquote className="my-8 border-l-4 border-primary bg-secondary px-6 py-5 text-left font-serif text-xl italic">
