@@ -6,4 +6,4 @@
 - [x] Register the new batch and add only the five new sitemap entries.
 - [x] Verify word counts, metadata limits, FAQs, links, image uniqueness, and existing-post preservation.
 - [x] Run focused tests, typecheck, and browser checks for all five articles.
-- [ ] Commit the changes and request publication after the security check.
+- [x] Commit the changes and request publication after the security check.
