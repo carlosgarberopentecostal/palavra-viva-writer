@@ -13,12 +13,14 @@ export type Post = {
   description: string;
   category: string;
   verse: string;
-  readMinutes: number;
+  readMinutes?: number;
   date: string;
   blocks: Block[];
   question: string;
   coverImage?: string;
   coverAlt?: string;
+  coverPrompt?: string;
+  body?: string;
   quickAnswer?: string;
   seoTitle?: string;
   focusKeyword?: string;

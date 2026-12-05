@@ -177,6 +177,31 @@ const courseCtaCopy: Record<string, { top: { heading: string; body: string; labe
     middle: { heading: "Formação ajuda a aprender, mas não decide sua vocação", body: "Compare o conteúdo do curso com seus objetivos, orçamento e orientação pastoral.", label: "Conferir o conteúdo" },
     end: { heading: "Faça sua escolha no seu tempo", body: "Confira formato, acesso, suporte e condições atuais antes de comprar.", label: "Ver informações oficiais" },
   },
+  "como-pregar-2-timoteo-4-pregacao-fiel": {
+    top: { heading: "Aprofunde sua preparação para ensinar com paciência", body: "Consulte o Curso Manual Completo Pregador Vocacionado e avalie se seus conteúdos apoiam o estudo e a comunicação da Palavra.", label: "Examinar o conteúdo do curso", disclosure: "Transparência: este é um link de afiliado e uma compra pode gerar comissão ao responsável pelo conteúdo. O curso é um recurso de estudo, não garantia de unção, crescimento espiritual ou resultado ministerial." },
+    middle: { heading: "Formação para revisar método e tom pastoral", body: "Compare os módulos com sua necessidade de explicar o texto, corrigir com mansidão e perseverar no ensino.", label: "Consultar módulos e formato" },
+    end: { heading: "Escolha seu próximo recurso com liberdade", body: "Confira currículo, preço, acesso e condições atuais na Hotmart antes de decidir; nenhuma formação substitui a Bíblia ou a igreja local.", label: "Ver informações oficiais" },
+  },
+  "como-pregar-jonas-4-compaixao-de-deus": {
+    top: { heading: "Continue estudando com contexto e sensibilidade pastoral", body: "Veja se o Curso Manual Completo Pregador Vocacionado oferece uma trilha útil para organizar sua preparação bíblica.", label: "Conhecer a proposta de estudo", disclosure: "Aviso de afiliado: uma compra por este link pode gerar comissão ao autor. A formação não garante transformação espiritual, chamado ou resultado no ministério; confira as condições na Hotmart." },
+    middle: { heading: "Compare o curso com seu plano de aprendizado", body: "Analise conteúdo, formato e acessibilidade como recursos possíveis para estudar narrativas e aplicações pastorais.", label: "Avaliar a formação" },
+    end: { heading: "Decida sem associar estudo a promessas espirituais", body: "Consulte os detalhes oficiais e escolha com calma se o material complementa sua leitura bíblica e orientação pastoral.", label: "Conferir detalhes atuais" },
+  },
+  "pregacao-salmo-126-esperanca-apos-perdas": {
+    top: { heading: "Um recurso para organizar sua preparação bíblica", body: "Consulte o Curso Manual Completo Pregador Vocacionado e veja se a proposta ajuda no estudo e na estrutura de mensagens pastorais.", label: "Ver conteúdo e formato", disclosure: "Este artigo contém link de afiliado e pode gerar comissão ao responsável. O curso não garante cura, restauração ou qualquer resultado espiritual; verifique preço e condições na Hotmart." },
+    middle: { heading: "Formação complementar, sem atalhos", body: "Compare os temas do curso com seu objetivo de estudar contexto, salmos e aplicações responsáveis.", label: "Examinar os módulos" },
+    end: { heading: "Avalie com calma e informação", body: "Leia currículo, acesso e condições oficiais antes de decidir se essa opção combina com seu momento.", label: "Consultar a Hotmart" },
+  },
+  "como-pregar-atos-27-esperanca-na-crise": {
+    top: { heading: "Desenvolva seu estudo de narrativas bíblicas", body: "Conheça o Curso Manual Completo Pregador Vocacionado e avalie se seus conteúdos apoiam sua preparação para ensinar com clareza.", label: "Analisar a proposta", disclosure: "Nota de transparência: o link é afiliado e pode gerar comissão ao autor. A compra não garante liderança, unção ou resultado espiritual; consulte os termos atuais na Hotmart." },
+    middle: { heading: "Compare recursos para sua rotina de estudo", body: "Veja módulos, formato e suporte como possíveis auxílios para estudar contexto, estrutura e aplicação.", label: "Conferir o programa" },
+    end: { heading: "Faça uma escolha informada", body: "Confira preço, acesso e condições na página oficial antes de comprar, sem pressão ou promessa de desfecho espiritual.", label: "Ver condições oficiais" },
+  },
+  "sermao-sobre-mefibosete-2-samuel-9": {
+    top: { heading: "Aprofunde sua formação para servir com cuidado", body: "Avalie se o Curso Manual Completo Pregador Vocacionado oferece conteúdos úteis para sua preparação bíblica e comunicação.", label: "Examinar o curso", disclosure: "Este é um link de afiliado; uma compra pode gerar comissão ao responsável. O curso não garante chamado, inclusão ou resultado espiritual. Confira currículo e condições na Hotmart." },
+    middle: { heading: "Uma opção de estudo para comparar", body: "Analise o programa à luz das suas necessidades e dos critérios de contexto, dignidade e aplicação apresentados aqui.", label: "Revisar conteúdo e acesso" },
+    end: { heading: "Decida no seu tempo", body: "Consulte os dados atualizados na página oficial e escolha livremente se a formação serve ao seu objetivo.", label: "Ver detalhes na Hotmart" },
+  },
 };
 const defaultCta = {
   top: { heading: "Formação complementar para continuar aprendendo", body: "Consulte o programa e avalie se a formação atende ao seu momento de estudo.", label: "Ver detalhes", disclosure: "Este artigo contém link de afiliado e pode gerar comissão ao autor." },
@@ -208,6 +233,11 @@ const shareCopyBySlug: Record<string, { heading: string; description: string; re
   "como-pregar-em-velorio-cristao-consolo-biblico": {"heading":"Guarde este apoio pastoral","description":"Compartilhe com líderes que desejam acompanhar famílias enlutadas com sensibilidade.","relatedHeading":"Leia outros guias para pregadores"},
   "pregacao-culto-de-oracao-perseveranca-biblica": {"heading":"Compartilhe uma reflexão para a reunião de oração","description":"Envie este material à equipe que prepara cultos de oração e intercessão.","relatedHeading":"Mais caminhos de estudo e preparação"},
   "como-planejar-serie-de-pregacoes-sem-repetir-temas": {"heading":"Compartilhe este método de planejamento","description":"Envie a quem organiza calendários de mensagens e quer dar continuidade ao estudo bíblico.","relatedHeading":"Explore outros ângulos da pregação"},
+  "como-pregar-2-timoteo-4-pregacao-fiel": { heading: "Compartilhe um chamado à fidelidade com mansidão", description: "Envie este estudo a quem deseja ensinar a Palavra sem buscar aplauso nem ferir os ouvintes.", relatedHeading: "Continue estudando a fidelidade no ministério" },
+  "como-pregar-jonas-4-compaixao-de-deus": { heading: "Abra uma conversa sobre graça e ressentimento", description: "Compartilhe com alguém que queira estudar a compaixão divina sem negar justiça ou dor.", relatedHeading: "Outras mensagens sobre o coração de quem serve" },
+  "pregacao-salmo-126-esperanca-apos-perdas": { heading: "Ofereça esperança sem apressar o luto", description: "Envie este guia a quem prepara uma mensagem para pessoas que celebram e ainda choram.", relatedHeading: "Continue pela esperança e pelo cuidado pastoral" },
+  "como-pregar-atos-27-esperanca-na-crise": { heading: "Compartilhe esperança que também age", description: "Envie este estudo a líderes que desejam unir oração, cuidado prático e cooperação em crises.", relatedHeading: "Explore outras narrativas de testemunho cristão" },
+  "sermao-sobre-mefibosete-2-samuel-9": { heading: "Leve esta conversa à sua comunidade", description: "Compartilhe o estudo com quem trabalha por hospitalidade, acessibilidade e pertencimento na igreja.", relatedHeading: "Continue refletindo sobre aliança e cuidado" },
 };
 function PostPage() {
   const post = Route.useLoaderData();
@@ -227,7 +257,7 @@ function PostPage() {
         {post.coverImage && (
           <figure className="mx-auto mt-8 max-w-3xl">
             <img src={post.coverImage} alt={post.coverAlt ?? ""} width="1200" height="675" fetchPriority="high" className="aspect-video w-full rounded-2xl object-cover" />
-            <figcaption className="mt-2 text-sm text-muted-foreground">{post.coverAlt}</figcaption>
+            <figcaption className={`mt-2 text-sm text-muted-foreground ${post.coverPrompt ? "text-center" : ""}`}>{post.coverAlt}</figcaption>
           </figure>
         )}
       </header>
