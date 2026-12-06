@@ -95,7 +95,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-missionaria-romanos10-caminho.svg",
         "alt": "Sandálias ao lado de um mapa aberto e uma Bíblia apontam para o caminho de quem anuncia a mensagem.",
-        "caption": "Sandálias ao lado de um mapa aberto e uma Bíblia apontam para o caminho de quem anuncia a mensagem.",
+        "caption": "Ore, aprenda e siga os caminhos do evangelho com compromisso.",
         "prompt": "Crie uma ilustração editorial horizontal em tons oliva e âmbar: sandálias gastas, mapa dobrado e Bíblia fechada sobre mesa de madeira; luz lateral, sem texto e sem logotipo."
       },
       {
@@ -167,7 +167,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-missionaria-romanos10-porta.svg",
         "alt": "Uma porta de casa se abre para receber mensageiros que chegam à comunidade.",
-        "caption": "Uma porta de casa se abre para receber mensageiros que chegam à comunidade.",
+        "caption": "A mensagem chega mais longe quando é anunciada com respeito e hospitalidade.",
         "prompt": "Ilustração 16:9 em pintura editorial: porta simples aberta, duas pessoas recebendo um visitante com hospitalidade, cenário rural brasileiro discreto, tons verdes e dourados, sem letras."
       },
       {
@@ -222,7 +222,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-missionaria-romanos10-assembleia.svg",
         "alt": "Uma congregação ora em conjunto antes de enviar uma equipe para servir em outra região.",
-        "caption": "Uma congregação ora em conjunto antes de enviar uma equipe para servir em outra região.",
+        "caption": "O envio missionário nasce da oração e do apoio de toda a igreja.",
         "prompt": "Cena editorial horizontal: comunidade reunida em oração ao redor de uma mesa com mapa e Bíblia, rostos diversos, atmosfera respeitosa, tons oliva e âmbar, sem texto."
       },
       {
@@ -257,7 +257,8 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "center",
         "text": "Senhor Jesus, obrigado porque recebemos a boa-nova pela graça. Dá à tua igreja amor por quem ainda não ouviu, discernimento para enviar com responsabilidade e fidelidade para anunciar sem distorcer o evangelho. Sustenta quem serve longe e perto, ensina-nos a cooperar com alegria e guarda-nos da manipulação. Que o Espírito Santo conduza nossas palavras e nossas ações para que Cristo seja conhecido. Amém."
       }
-    ]
+    ],
+    "coverCaption": "A missão avança quando a igreja envia e sustenta o anúncio fiel do evangelho."
   },
   {
     "slug": "como-pregar-casamento-cristao-joao-2",
@@ -352,7 +353,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-casamento-joao2-mesa.svg",
         "alt": "Uma mesa preparada para a celebração lembra a hospitalidade presente no relato de Caná.",
-        "caption": "Uma mesa preparada para a celebração lembra a hospitalidade presente no relato de Caná.",
+        "caption": "A presença de Jesus dá sentido à celebração e acompanha o caminho cotidiano.",
         "prompt": "Ilustração editorial horizontal: mesa de madeira com pão, taças e jarro de barro em ambiente de festa simples, paleta oliva e mel, luz suave, sem texto."
       },
       {
@@ -428,7 +429,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-casamento-joao2-alianca.svg",
         "alt": "Duas mãos seguram alianças ao lado de uma Bíblia aberta, sem idealizar a vida conjugal.",
-        "caption": "Duas mãos seguram alianças ao lado de uma Bíblia aberta, sem idealizar a vida conjugal.",
+        "caption": "Que o compromisso seja cuidado com diálogo, respeito e graça.",
         "prompt": "Cena editorial em 16:9: mãos adultas e diversas colocando alianças ao lado de uma Bíblia aberta, fundo de igreja acolhedora, tons verdes e âmbar, sem palavras."
       },
       {
@@ -487,7 +488,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-casamento-joao2-cuidado.svg",
         "alt": "Familiares e amigos ajudam a organizar o espaço da cerimônia, mostrando compromisso comunitário.",
-        "caption": "Familiares e amigos ajudam a organizar o espaço da cerimônia, mostrando compromisso comunitário.",
+        "caption": "Amigos e igreja podem apoiar o casal muito depois do dia da cerimônia.",
         "prompt": "Ilustração pictórica horizontal: amigos ajustam cadeiras e recebem convidados em uma celebração, ambiente simples e caloroso, tons terrosos, sem texto."
       },
       {
@@ -522,7 +523,8 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "center",
         "text": "Senhor Jesus, agradecemos porque és digno de estar no centro da vida e da celebração. Abençoa este casal com fidelidade, verdade, paciência e alegria. Dá sabedoria para enfrentar as estações difíceis, coragem para buscar ajuda quando necessário e uma comunidade que saiba apoiar com respeito. Que a tua graça seja testemunhada no cotidiano. Amém."
       }
-    ]
+    ],
+    "coverCaption": "Celebre a aliança com Cristo no centro e a comunidade por perto."
   },
   {
     "slug": "sermao-consagracao-obreiros-1pedro-5",
@@ -617,7 +619,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/consagracao-obreiros-1pedro5-toalha.svg",
         "alt": "Uma toalha dobrada e uma bacia vazia simbolizam serviço sem busca de prestígio.",
-        "caption": "Uma toalha dobrada e uma bacia vazia simbolizam serviço sem busca de prestígio.",
+        "caption": "Servir começa por estar disponível para cuidar sem buscar prestígio.",
         "prompt": "Cena editorial horizontal com bacia e toalha sobre banco simples, igreja ao fundo, luz âmbar e tons oliva, sem pessoas reconhecíveis e sem texto."
       },
       {
@@ -689,7 +691,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/consagracao-obreiros-1pedro5-rebanho.svg",
         "alt": "Um cuidador caminha ao lado do rebanho, sem se colocar acima dele.",
-        "caption": "Um cuidador caminha ao lado do rebanho, sem se colocar acima dele.",
+        "caption": "O bom pastor caminha junto do rebanho e protege sua dignidade.",
         "prompt": "Ilustração pictórica 16:9 de pessoa caminhando ao lado de ovelhas em trilha tranquila, atitude de cuidado, tons verdes e terrosos, sem letras."
       },
       {
@@ -748,7 +750,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/consagracao-obreiros-1pedro5-oracao.svg",
         "alt": "A congregação ora por novos obreiros com imposição de mãos em ambiente acolhedor.",
-        "caption": "A congregação ora por novos obreiros com imposição de mãos em ambiente acolhedor.",
+        "caption": "Ore por quem serve e mantenha o cuidado ativo depois da consagração.",
         "prompt": "Cena editorial horizontal de mãos de várias idades em oração ao redor de uma pessoa, sem rostos destacados, luz suave, paleta oliva e dourada, sem palavras."
       },
       {
@@ -799,7 +801,8 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "center",
         "text": "Senhor Jesus, Supremo Pastor, guarda tua igreja e forma em nós um coração de serviço. Dá aos obreiros humildade, integridade, discernimento e coragem para prestar contas. Ensina a congregação a apoiar, cooperar e proteger as pessoas confiadas ao seu cuidado. Que nenhum título ocupe o lugar de Cristo e que todo serviço reflita teu amor. Amém."
       }
-    ]
+    ],
+    "coverCaption": "O ministério cristão floresce no cuidado humilde e na prestação de contas."
   },
   {
     "slug": "como-fazer-sermao-tematico-sem-tirar-texto-contexto",
@@ -894,7 +897,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/sermao-tematico-biblico-perguntas.svg",
         "alt": "Caderno com perguntas de estudo ao lado de uma Bíblia aberta representa a investigação do tema.",
-        "caption": "Caderno com perguntas de estudo ao lado de uma Bíblia aberta representa a investigação do tema.",
+        "caption": "Perguntas honestas ajudam o pregador a ouvir o texto antes de responder.",
         "prompt": "Cena editorial horizontal de caderno sem escrita legível, caneta e Bíblia aberta, luz quente, paleta oliva e creme, sem texto."
       },
       {
@@ -970,7 +973,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/sermao-tematico-biblico-contexto.svg",
         "alt": "Uma linha do tempo e um mapa simples ajudam a visualizar o contexto de diferentes passagens.",
-        "caption": "Uma linha do tempo e um mapa simples ajudam a visualizar o contexto de diferentes passagens.",
+        "caption": "O contexto coloca cada passagem no lugar certo dentro da mensagem.",
         "prompt": "Ilustração 16:9 de mapa e linha do tempo desenhados sem palavras ao lado de páginas bíblicas, tons verdes e âmbar, editorial, sem letras legíveis."
       },
       {
@@ -1033,7 +1036,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/sermao-tematico-biblico-conferencia.svg",
         "alt": "O pregador compara referências em duas traduções antes de fechar o esboço.",
-        "caption": "O pregador compara referências em duas traduções antes de fechar o esboço.",
+        "caption": "Compare traduções e referências antes de fechar o esboço.",
         "prompt": "Cena editorial horizontal mostrando mãos comparando duas Bíblias abertas e anotações, ambiente sereno, paleta oliva e dourada, sem texto discernível."
       },
       {
@@ -1084,7 +1087,8 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "center",
         "text": "Deus da verdade, ensina-nos a ouvir tua Palavra antes de falar em teu nome. Corrige nossas ideias quando não correspondem às Escrituras, dá diligência ao estudo e amor ao teu povo. Que o Espírito Santo nos conduza com humildade, clareza e coragem, para que Cristo seja anunciado sem distorção. Amém."
       }
-    ]
+    ],
+    "coverCaption": "Uma tese fiel nasce da leitura cuidadosa, não de versículos escolhidos para confirmá-la."
   },
   {
     "slug": "pregacao-para-novos-convertidos-atos-2",
@@ -1179,7 +1183,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-novos-convertidos-atos2-ensino.svg",
         "alt": "Uma pessoa acompanha outra na leitura da Bíblia, representando ensino paciente e relacional.",
-        "caption": "Uma pessoa acompanha outra na leitura da Bíblia, representando ensino paciente e relacional.",
+        "caption": "Leia a Bíblia com alguém e transforme dúvida em aprendizado.",
         "prompt": "Cena editorial horizontal de duas pessoas lendo uma Bíblia em mesa simples, mãos apontando para a página sem texto legível, luz acolhedora, tons oliva e dourados."
       },
       {
@@ -1251,7 +1255,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-novos-convertidos-atos2-comunhao.svg",
         "alt": "Pessoas de diferentes gerações compartilham uma refeição em uma comunidade cristã.",
-        "caption": "Pessoas de diferentes gerações compartilham uma refeição em uma comunidade cristã.",
+        "caption": "Partilhar a mesa também pode expressar comunhão, acolhimento e cuidado.",
         "prompt": "Ilustração pictórica 16:9 de mesa comunitária com pessoas diversas repartindo pão e escutando umas às outras, ambiente simples e alegre, sem texto."
       },
       {
@@ -1310,7 +1314,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "image",
         "src": "/images/pregacao-novos-convertidos-atos2-oracao.svg",
         "alt": "Um pequeno grupo ora em círculo em casa, com espaço para quem está começando na fé.",
-        "caption": "Um pequeno grupo ora em círculo em casa, com espaço para quem está começando na fé.",
+        "caption": "A igreja ora junto e oferece espaço para cada pessoa crescer.",
         "prompt": "Cena editorial horizontal de grupo pequeno em sala acolhedora, pessoas em círculo, Bíblia ao centro, postura natural, cores oliva e âmbar, sem letras."
       },
       {
@@ -1361,6 +1365,7 @@ export const pentecostalBatchTwo: Post[] = [
         "type": "center",
         "text": "Pai, obrigado porque nos chamas pela graça e nos colocas em uma família de fé. Dá à tua igreja paciência para ensinar, humildade para ouvir perguntas e amor para caminhar com quem está começando. Que o Espírito Santo forme discípulos firmes em Cristo, perseverantes na Palavra, na comunhão e na oração. Amém."
       }
-    ]
+    ],
+    "coverCaption": "O discipulado ganha raízes quando a fé é aprendida e vivida em comunidade."
   }
 ];

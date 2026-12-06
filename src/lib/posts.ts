@@ -21,6 +21,7 @@ export type Post = {
   question: string;
   coverImage?: string;
   coverAlt?: string;
+  coverCaption?: string;
   coverPrompt?: string;
   body?: string;
   quickAnswer?: string;

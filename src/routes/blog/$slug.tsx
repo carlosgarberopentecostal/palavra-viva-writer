@@ -281,7 +281,7 @@ function PostPage() {
         {post.coverImage && (
           <figure className="mx-auto mt-8 max-w-3xl">
             <img src={post.coverImage} alt={post.coverAlt ?? ""} width="1200" height="675" fetchPriority="high" className="aspect-video w-full rounded-2xl object-cover" />
-            <figcaption className={`mt-2 text-sm text-muted-foreground ${post.coverPrompt ? "text-center" : ""}`}>{post.coverAlt}</figcaption>
+            <figcaption className={`mt-2 text-sm text-muted-foreground ${post.coverPrompt ? "text-center" : ""}`}>{post.coverCaption ?? post.coverAlt}</figcaption>
           </figure>
         )}
       </header>
