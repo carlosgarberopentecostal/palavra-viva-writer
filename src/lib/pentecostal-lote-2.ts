@@ -11,7 +11,7 @@ export const pentecostalBatchTwo: Post[] = [
     "readMinutes": 13,
     "date": "2026-12-06",
     "question": "Que parte da missão da igreja sua comunidade precisa compreender melhor: anunciar, enviar, sustentar ou acolher?",
-    "coverImage": "/images/pregacao-missionaria-romanos10-capa.svg",
+    "coverImage": "/images/pregacao-missionaria-romanos10-capa.webp",
     "coverAlt": "Uma estrada atravessa um mapa ilustrado e conduz a um pequeno povoado ao amanhecer, representando o anúncio do evangelho.",
     "coverPrompt": "Ilustração editorial 16:9 em estética pictórica quente e sóbria, paleta verde-oliva, âmbar e creme, estrada antiga passando por um mapa em relevo e chegando a uma comunidade distante; luz de amanhecer, clima de esperança e serviço, composição sem letras, sem logotipos e sem símbolos denominacionais.",
     "quickAnswer": "Uma pregação missionária bíblica mostra que o evangelho é anunciado para que pessoas ouçam, creiam e invoquem o Senhor. Em Romanos 10.8–17, Paulo liga a salvação pela fé à proclamação e ao envio. O sermão deve explicar essa sequência, chamar a igreja à participação concreta e evitar culpa, triunfalismo ou promessas que o texto não faz.",
@@ -93,7 +93,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-missionaria-romanos10-caminho.svg",
+        "src": "/images/pregacao-missionaria-romanos10-caminho.webp",
         "alt": "Sandálias ao lado de um mapa aberto e uma Bíblia apontam para o caminho de quem anuncia a mensagem.",
         "caption": "Ore, aprenda e siga os caminhos do evangelho com compromisso.",
         "prompt": "Crie uma ilustração editorial horizontal em tons oliva e âmbar: sandálias gastas, mapa dobrado e Bíblia fechada sobre mesa de madeira; luz lateral, sem texto e sem logotipo."
@@ -165,7 +165,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-missionaria-romanos10-porta.svg",
+        "src": "/images/pregacao-missionaria-romanos10-porta.webp",
         "alt": "Uma porta de casa se abre para receber mensageiros que chegam à comunidade.",
         "caption": "A mensagem chega mais longe quando é anunciada com respeito e hospitalidade.",
         "prompt": "Ilustração 16:9 em pintura editorial: porta simples aberta, duas pessoas recebendo um visitante com hospitalidade, cenário rural brasileiro discreto, tons verdes e dourados, sem letras."
@@ -220,7 +220,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-missionaria-romanos10-assembleia.svg",
+        "src": "/images/pregacao-missionaria-romanos10-assembleia.webp",
         "alt": "Uma congregação ora em conjunto antes de enviar uma equipe para servir em outra região.",
         "caption": "O envio missionário nasce da oração e do apoio de toda a igreja.",
         "prompt": "Cena editorial horizontal: comunidade reunida em oração ao redor de uma mesa com mapa e Bíblia, rostos diversos, atmosfera respeitosa, tons oliva e âmbar, sem texto."
@@ -269,7 +269,7 @@ export const pentecostalBatchTwo: Post[] = [
     "readMinutes": 12,
     "date": "2026-12-06",
     "question": "Que verdade do evangelho pode ser lembrada ao casal sem transformar a cerimônia em promessa de vida sem dificuldades?",
-    "coverImage": "/images/pregacao-casamento-joao2-capa.svg",
+    "coverImage": "/images/pregacao-casamento-joao2-capa.webp",
     "coverAlt": "Uma mesa de casamento simples com jarros de pedra e luz dourada simboliza a celebração de Caná.",
     "coverPrompt": "Arte editorial 16:9 em pintura realista suave, tons creme, verde-oliva e âmbar, salão antigo de Caná com mesa simples, jarros de pedra e luz entrando por arco, clima de celebração serena, sem letras, sem logotipo e sem representar Jesus de modo identificável.",
     "quickAnswer": "Para pregar em um casamento cristão, escolha uma passagem curta, explique-a em seu contexto e conecte a verdade bíblica ao compromisso do casal com linguagem acolhedora para convidados de diferentes experiências. João 2.1–11 permite falar da presença de Jesus e do sinal em Caná sem prometer que o casamento estará livre de crises.",
@@ -351,7 +351,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-casamento-joao2-mesa.svg",
+        "src": "/images/pregacao-casamento-joao2-mesa.webp",
         "alt": "Uma mesa preparada para a celebração lembra a hospitalidade presente no relato de Caná.",
         "caption": "A presença de Jesus dá sentido à celebração e acompanha o caminho cotidiano.",
         "prompt": "Ilustração editorial horizontal: mesa de madeira com pão, taças e jarro de barro em ambiente de festa simples, paleta oliva e mel, luz suave, sem texto."
@@ -427,7 +427,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-casamento-joao2-alianca.svg",
+        "src": "/images/pregacao-casamento-joao2-alianca.webp",
         "alt": "Duas mãos seguram alianças ao lado de uma Bíblia aberta, sem idealizar a vida conjugal.",
         "caption": "Que o compromisso seja cuidado com diálogo, respeito e graça.",
         "prompt": "Cena editorial em 16:9: mãos adultas e diversas colocando alianças ao lado de uma Bíblia aberta, fundo de igreja acolhedora, tons verdes e âmbar, sem palavras."
@@ -486,7 +486,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-casamento-joao2-cuidado.svg",
+        "src": "/images/pregacao-casamento-joao2-cuidado.webp",
         "alt": "Familiares e amigos ajudam a organizar o espaço da cerimônia, mostrando compromisso comunitário.",
         "caption": "Amigos e igreja podem apoiar o casal muito depois do dia da cerimônia.",
         "prompt": "Ilustração pictórica horizontal: amigos ajustam cadeiras e recebem convidados em uma celebração, ambiente simples e caloroso, tons terrosos, sem texto."
@@ -535,7 +535,7 @@ export const pentecostalBatchTwo: Post[] = [
     "readMinutes": 12,
     "date": "2026-12-06",
     "question": "Como sua igreja pode acompanhar os obreiros depois da cerimônia de consagração?",
-    "coverImage": "/images/consagracao-obreiros-1pedro5-capa.svg",
+    "coverImage": "/images/consagracao-obreiros-1pedro5-capa.webp",
     "coverAlt": "Um pastor segura um cajado ao lado de um pequeno rebanho, em paisagem de colinas ao entardecer.",
     "coverPrompt": "Ilustração editorial 16:9, paisagem pastoral de colinas, líder cristão em postura humilde entre pessoas e ovelhas, cajado simples apoiado no chão, paleta verde-oliva e âmbar, luz baixa, composição contemplativa, sem letras, sem logotipo e sem coroa.",
     "quickAnswer": "Um sermão para consagração de obreiros deve apresentar o serviço como cuidado humilde do rebanho, e não como status. Em 1 Pedro 5.1–4, Pedro orienta líderes a servir voluntariamente, sem ganância nem domínio, dando exemplo. A cerimônia deve incluir compromisso, oração e acompanhamento continuado pela igreja.",
@@ -617,7 +617,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/consagracao-obreiros-1pedro5-toalha.svg",
+        "src": "/images/consagracao-obreiros-1pedro5-toalha.webp",
         "alt": "Uma toalha dobrada e uma bacia vazia simbolizam serviço sem busca de prestígio.",
         "caption": "Servir começa por estar disponível para cuidar sem buscar prestígio.",
         "prompt": "Cena editorial horizontal com bacia e toalha sobre banco simples, igreja ao fundo, luz âmbar e tons oliva, sem pessoas reconhecíveis e sem texto."
@@ -689,7 +689,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/consagracao-obreiros-1pedro5-rebanho.svg",
+        "src": "/images/consagracao-obreiros-1pedro5-rebanho.webp",
         "alt": "Um cuidador caminha ao lado do rebanho, sem se colocar acima dele.",
         "caption": "O bom pastor caminha junto do rebanho e protege sua dignidade.",
         "prompt": "Ilustração pictórica 16:9 de pessoa caminhando ao lado de ovelhas em trilha tranquila, atitude de cuidado, tons verdes e terrosos, sem letras."
@@ -748,7 +748,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/consagracao-obreiros-1pedro5-oracao.svg",
+        "src": "/images/consagracao-obreiros-1pedro5-oracao.webp",
         "alt": "A congregação ora por novos obreiros com imposição de mãos em ambiente acolhedor.",
         "caption": "Ore por quem serve e mantenha o cuidado ativo depois da consagração.",
         "prompt": "Cena editorial horizontal de mãos de várias idades em oração ao redor de uma pessoa, sem rostos destacados, luz suave, paleta oliva e dourada, sem palavras."
@@ -813,7 +813,7 @@ export const pentecostalBatchTwo: Post[] = [
     "readMinutes": 12,
     "date": "2026-12-06",
     "question": "Que tema você gostaria de pregar, mas precisa pesquisar melhor antes de escolher os textos?",
-    "coverImage": "/images/sermao-tematico-biblico-capa.svg",
+    "coverImage": "/images/sermao-tematico-biblico-capa.webp",
     "coverAlt": "Bíblia aberta com marcadores de cores diferentes sobre uma mesa de estudo, sem frases impressas.",
     "coverPrompt": "Ilustração editorial 16:9 com Bíblia aberta, marcadores discretos de cores diferentes e caderno sem escrita legível, lâmpada âmbar e fundo verde-oliva, estética pictórica acolhedora, luz lateral, sem letras, sem logotipo.",
     "quickAnswer": "Um sermão temático bíblico parte de uma pergunta ou assunto, reúne textos que realmente tratam dele e explica cada passagem em seu contexto. Em Atos 20.26–32, Paulo destaca a responsabilidade de anunciar todo o conselho de Deus. O pregador deve formular uma tese, verificar as referências e deixar a Escritura corrigir sua ideia inicial.",
@@ -895,7 +895,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/sermao-tematico-biblico-perguntas.svg",
+        "src": "/images/sermao-tematico-biblico-perguntas.webp",
         "alt": "Caderno com perguntas de estudo ao lado de uma Bíblia aberta representa a investigação do tema.",
         "caption": "Perguntas honestas ajudam o pregador a ouvir o texto antes de responder.",
         "prompt": "Cena editorial horizontal de caderno sem escrita legível, caneta e Bíblia aberta, luz quente, paleta oliva e creme, sem texto."
@@ -971,7 +971,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/sermao-tematico-biblico-contexto.svg",
+        "src": "/images/sermao-tematico-biblico-contexto.webp",
         "alt": "Uma linha do tempo e um mapa simples ajudam a visualizar o contexto de diferentes passagens.",
         "caption": "O contexto coloca cada passagem no lugar certo dentro da mensagem.",
         "prompt": "Ilustração 16:9 de mapa e linha do tempo desenhados sem palavras ao lado de páginas bíblicas, tons verdes e âmbar, editorial, sem letras legíveis."
@@ -1034,7 +1034,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/sermao-tematico-biblico-conferencia.svg",
+        "src": "/images/sermao-tematico-biblico-conferencia.webp",
         "alt": "O pregador compara referências em duas traduções antes de fechar o esboço.",
         "caption": "Compare traduções e referências antes de fechar o esboço.",
         "prompt": "Cena editorial horizontal mostrando mãos comparando duas Bíblias abertas e anotações, ambiente sereno, paleta oliva e dourada, sem texto discernível."
@@ -1099,7 +1099,7 @@ export const pentecostalBatchTwo: Post[] = [
     "readMinutes": 12,
     "date": "2026-12-06",
     "question": "Qual fundamento da fé precisa ser explicado com mais clareza aos novos convertidos da sua igreja?",
-    "coverImage": "/images/pregacao-novos-convertidos-atos2-capa.svg",
+    "coverImage": "/images/pregacao-novos-convertidos-atos2-capa.webp",
     "coverAlt": "Uma pequena comunidade sentada ao redor de uma mesa partilha pão e conversa com uma Bíblia aberta ao centro.",
     "coverPrompt": "Ilustração editorial 16:9, comunidade cristã de idades e tons de pele diversos reunida em torno de uma mesa simples com pão, copos e Bíblia aberta, luz natural de fim de tarde, paleta oliva, âmbar e creme, sem letras e sem logotipos.",
     "quickAnswer": "Uma pregação para novos convertidos deve explicar o evangelho com clareza, apresentar práticas essenciais da vida cristã e convidar a pessoa a caminhar em comunidade. Atos 2.41–47 mostra novos discípulos perseverando no ensino, comunhão, partir do pão e orações. A mensagem precisa conduzir ao discipulado, não deixar o recém-convertido sozinho após uma decisão.",
@@ -1181,7 +1181,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-novos-convertidos-atos2-ensino.svg",
+        "src": "/images/pregacao-novos-convertidos-atos2-ensino.webp",
         "alt": "Uma pessoa acompanha outra na leitura da Bíblia, representando ensino paciente e relacional.",
         "caption": "Leia a Bíblia com alguém e transforme dúvida em aprendizado.",
         "prompt": "Cena editorial horizontal de duas pessoas lendo uma Bíblia em mesa simples, mãos apontando para a página sem texto legível, luz acolhedora, tons oliva e dourados."
@@ -1253,7 +1253,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-novos-convertidos-atos2-comunhao.svg",
+        "src": "/images/pregacao-novos-convertidos-atos2-comunhao.webp",
         "alt": "Pessoas de diferentes gerações compartilham uma refeição em uma comunidade cristã.",
         "caption": "Partilhar a mesa também pode expressar comunhão, acolhimento e cuidado.",
         "prompt": "Ilustração pictórica 16:9 de mesa comunitária com pessoas diversas repartindo pão e escutando umas às outras, ambiente simples e alegre, sem texto."
@@ -1312,7 +1312,7 @@ export const pentecostalBatchTwo: Post[] = [
       },
       {
         "type": "image",
-        "src": "/images/pregacao-novos-convertidos-atos2-oracao.svg",
+        "src": "/images/pregacao-novos-convertidos-atos2-oracao.webp",
         "alt": "Um pequeno grupo ora em círculo em casa, com espaço para quem está começando na fé.",
         "caption": "A igreja ora junto e oferece espaço para cada pessoa crescer.",
         "prompt": "Cena editorial horizontal de grupo pequeno em sala acolhedora, pessoas em círculo, Bíblia ao centro, postura natural, cores oliva e âmbar, sem letras."
