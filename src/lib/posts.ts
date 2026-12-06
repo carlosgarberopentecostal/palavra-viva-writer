@@ -5,7 +5,9 @@ export type Block =
   | { type: "h2"; text: string }
   | { type: "quote"; text: string; ref: string }
   | { type: "steps"; items: { title: string; text: string }[] }
-  | { type: "image"; src: string; alt: string; caption: string; prompt: string };
+  | { type: "image"; src: string; alt: string; caption: string; prompt: string }
+  | { type: "center"; text: string }
+  | { type: "table"; caption: string; headers: string[]; rows: string[][] };
 
 export type Post = {
   slug: string;

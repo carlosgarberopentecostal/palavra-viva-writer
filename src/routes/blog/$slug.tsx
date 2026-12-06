@@ -99,6 +99,30 @@ function Content({ block }: { block: Block }) {
           <cite className="mt-2 block text-sm not-italic font-sans font-semibold text-primary">{block.ref}</cite>
         </blockquote>
       );
+    case "center":
+      return (
+        <div align="center" className="my-8 rounded-xl bg-secondary px-6 py-5 text-center">
+          <p className="font-serif text-lg leading-relaxed">{block.text}</p>
+        </div>
+      );
+    case "table":
+      return (
+        <div className="my-8 overflow-x-auto rounded-xl border" role="region" aria-label={block.caption} tabIndex={0}>
+          <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+            <caption className="px-4 py-3 text-center font-semibold">{block.caption}</caption>
+            <thead className="bg-secondary">
+              <tr>{block.headers.map((header) => <th key={header} scope="col" className="border px-4 py-3 font-semibold">{header}</th>)}</tr>
+            </thead>
+            <tbody>
+              {block.rows.map((row, rowIndex) => (
+                <tr key={rowIndex} className="odd:bg-background even:bg-secondary/40">
+                  {row.map((cell, cellIndex) => <td key={cellIndex} className="border px-4 py-3 align-top leading-relaxed">{cell}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
     case "steps":
       return (
         <section className="my-10 rounded-2xl bg-secondary p-6 text-left md:p-8" aria-label="Guia prático">

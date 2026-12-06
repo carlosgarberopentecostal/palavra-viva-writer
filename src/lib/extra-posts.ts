@@ -3,6 +3,7 @@ import { newPosts } from "./new-december-articles";
 import { batchTwoPosts } from "./december-batch-two";
 import { lote1PentecostalPosts } from "./pentecostal-lote-1";
 import { batchThreePosts } from "./december-batch-three";
+import { pentecostalBatchTwo } from "./pentecostal-lote-2";
 
 export const extraPosts: Post[] = [
   {
@@ -1059,4 +1060,5 @@ export const extraPosts: Post[] = [
   ...batchTwoPosts,
   ...lote1PentecostalPosts,
   ...batchThreePosts,
+  ...pentecostalBatchTwo,
 ];
