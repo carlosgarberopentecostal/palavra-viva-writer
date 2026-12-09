@@ -10,6 +10,11 @@ const newCourseSlugs = new Set([
   "como-usar-referencias-cruzadas-na-biblia",
   "como-comparar-traducoes-da-biblia",
   "como-criar-rotina-de-estudo-biblico",
+  "como-estudar-poesia-biblica-salmo-121",
+  "antigo-e-novo-testamento-aliancas-hebreus-8",
+  "como-ler-genealogias-biblicas-mateus-1",
+  "como-estudar-cartas-biblicas-filemom",
+  "como-interpretar-simbolos-profeticos-daniel-7",
 ]);
 
 const headingId = (value: string) =>
@@ -154,6 +159,31 @@ function Content({ block }: { block: Block }) {
 }
 
 const courseCtaCopy: Record<string, { top: { heading: string; body: string; label: string; disclosure: string }; middle: { heading: string; body: string; label: string }; end: { heading: string; body: string; label: string } }> = {
+  "como-estudar-poesia-biblica-salmo-121": {
+    top: { heading: "Quer estudar a Bíblia com mais direção?", body: "Conheça o curso online Conheça Sua Bíblia de Capa a Capa e avalie se uma trilha de aulas em vídeo, organizada de Gênesis a Apocalipse, combina com seu jeito de aprender.", label: "Conhecer o curso bíblico", disclosure: "Este é um link de afiliado. Se você comprar por ele, o responsável por este conteúdo pode receber comissão. Confira as informações e condições atuais na Hotmart." },
+    middle: { heading: "Transforme curiosidade em estudo organizado", body: "Se deseja continuar além deste guia sobre poesia, veja a proposta do curso e compare-a com seus objetivos. A leitura pessoal e o contexto de cada passagem continuam essenciais.", label: "Ver a proposta do curso" },
+    end: { heading: "Escolha seu próximo passo de leitura", body: "Consulte os detalhes atualizados na página oficial e decida com calma se o curso atende ao que você quer estudar.", label: "Consultar na Hotmart" },
+  },
+  "antigo-e-novo-testamento-aliancas-hebreus-8": {
+    top: { heading: "Aprofunde sua leitura da história bíblica", body: "Conheça o curso online Conheça Sua Bíblia de Capa a Capa e avalie se uma trilha em vídeo, organizada de Gênesis a Apocalipse, corresponde ao seu plano de estudo.", label: "Conhecer o curso bíblico", disclosure: "Este CTA usa link de afiliado. Uma compra por ele pode gerar comissão ao responsável pelo conteúdo. Verifique a oferta e as condições vigentes na Hotmart." },
+    middle: { heading: "Continue conectando os livros bíblicos", body: "Uma trilha organizada pode ser um recurso complementar. Confira o conteúdo e decida se ele combina com a forma como você deseja estudar as Escrituras.", label: "Examinar a oferta atual" },
+    end: { heading: "Compare a proposta com seus objetivos", body: "Leia as informações atuais na página oficial antes de decidir. O curso é uma opção comercial, não uma exigência para compreender a Bíblia.", label: "Avaliar o curso na Hotmart" },
+  },
+  "como-ler-genealogias-biblicas-mateus-1": {
+    top: { heading: "Uma trilha para acompanhar a Bíblia inteira", body: "Se quer compreender como as passagens se conectam ao longo dos livros, conheça a apresentação do curso online Conheça Sua Bíblia de Capa a Capa.", label: "Ver o curso bíblico", disclosure: "Transparência: este artigo contém link de afiliado. Uma compra pelo link pode gerar comissão ao responsável pelo conteúdo. Confira detalhes atuais na Hotmart." },
+    middle: { heading: "Siga estudando para além de Mateus 1", body: "Considere se a trilha em vídeo do curso corresponde aos livros e às perguntas que você deseja estudar. Confira o conteúdo na página oficial.", label: "Conhecer a proposta" },
+    end: { heading: "Seu próximo recurso depende do seu objetivo", body: "Consulte o formato e as condições atualizadas e avalie com calma se o curso é adequado para você.", label: "Consultar a oferta" },
+  },
+  "como-estudar-cartas-biblicas-filemom": {
+    top: { heading: "Quer uma trilha mais ampla de estudo bíblico?", body: "Conheça o curso online Conheça Sua Bíblia de Capa a Capa e examine se o formato em vídeo e a proposta de estudo bíblico dialogam com sua rotina.", label: "Conhecer o curso", disclosure: "Este link é de afiliado: uma compra pode gerar comissão ao responsável por este artigo. Os detalhes comerciais devem ser conferidos na página atual da Hotmart." },
+    middle: { heading: "Continue lendo os livros em contexto", body: "O curso pode ser avaliado como recurso complementar para organizar o estudo; ele não substitui a leitura direta, a reflexão e o diálogo comunitário.", label: "Ver detalhes atuais" },
+    end: { heading: "Avalie antes de se inscrever", body: "Confira conteúdo, formato e condições na página oficial. Decida apenas depois de comparar a oferta com seus objetivos.", label: "Consultar na Hotmart" },
+  },
+  "como-interpretar-simbolos-profeticos-daniel-7": {
+    top: { heading: "Estude a Bíblia com uma sequência organizada", body: "Conheça o curso online Conheça Sua Bíblia de Capa a Capa e veja se a proposta de aulas em vídeo, de Gênesis a Apocalipse, combina com o aprofundamento que procura.", label: "Conhecer o curso bíblico", disclosure: "Aviso de transparência: o link é afiliado e pode gerar comissão ao responsável por este conteúdo. Consulte informações e condições atuais na Hotmart." },
+    middle: { heading: "Continue pesquisando com atenção ao contexto", body: "Confira se o curso oferece a abordagem de estudo que você busca. Avalie a proposta como uma opção comercial complementar, sem promessa de resultado automático.", label: "Examinar a proposta" },
+    end: { heading: "Decida com informação atualizada", body: "Acesse a página oficial para verificar o conteúdo e as condições vigentes e decida se o curso atende aos seus planos.", label: "Ver oferta na Hotmart" },
+  },
   "como-preparar-sermao-biblico-passo-a-passo": {
     top: { heading: "Formação para aprofundar a preparação bíblica", body: "Consulte o programa do Curso Manual Completo Pregador Vocacionado e veja se os módulos dialogam com seu plano de estudo.", label: "Consultar programa e conteúdo", disclosure: "Aviso: este artigo contém link de afiliado. Uma compra pode gerar comissão ao responsável pelo conteúdo. Confira as condições vigentes na Hotmart." },
     middle: { heading: "Leve o estudo para uma trilha organizada", body: "Compare o conteúdo do manual com as perguntas que surgiram durante sua leitura bíblica.", label: "Examinar a formação" },
