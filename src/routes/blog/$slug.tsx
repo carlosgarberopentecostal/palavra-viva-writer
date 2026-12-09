@@ -3,6 +3,14 @@ import { getPost, formatDate, posts, type Block } from "../../lib/posts";
 
 const siteOrigin = "https://palavra-viva-writer.lovable.app";
 const courseUrl = "https://go.hotmart.com/M107871308V";
+const newCourseUrl = "https://go.hotmart.com/U81311998F";
+const newCourseSlugs = new Set([
+  "como-ler-a-biblia-de-genesis-a-apocalipse",
+  "como-entender-contexto-de-um-livro-biblico",
+  "como-usar-referencias-cruzadas-na-biblia",
+  "como-comparar-traducoes-da-biblia",
+  "como-criar-rotina-de-estudo-biblico",
+]);
 
 const headingId = (value: string) =>
   value
@@ -226,6 +234,31 @@ const courseCtaCopy: Record<string, { top: { heading: string; body: string; labe
     middle: { heading: "Uma opção de estudo para comparar", body: "Analise o programa à luz das suas necessidades e dos critérios de contexto, dignidade e aplicação apresentados aqui.", label: "Revisar conteúdo e acesso" },
     end: { heading: "Decida no seu tempo", body: "Consulte os dados atualizados na página oficial e escolha livremente se a formação serve ao seu objetivo.", label: "Ver detalhes na Hotmart" },
   },
+  "como-ler-a-biblia-de-genesis-a-apocalipse": {
+    top: { heading: "Conheça uma trilha de estudo bíblico", body: "Veja a proposta atual do curso Conheça a Bíblia de Capa a Capa e avalie se ela combina com seu objetivo de percorrer as Escrituras.", label: "Consultar a oferta atual", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições diretamente na página oficial." },
+    middle: { heading: "Um recurso possível para organizar sua leitura", body: "Compare a estrutura do curso com o ritmo e o plano de leitura apresentados neste guia.", label: "Ver detalhes do curso" },
+    end: { heading: "Decida com informação e liberdade", body: "Consulte a oferta vigente e confira preço, formato e termos antes de decidir. O curso não substitui a leitura pessoal da Bíblia.", label: "Avaliar na Hotmart" },
+  },
+  "como-entender-contexto-de-um-livro-biblico": {
+    top: { heading: "Explore uma trilha para conhecer a Bíblia", body: "Consulte a proposta do curso Conheça a Bíblia de Capa a Capa e veja se ela atende suas metas de estudo.", label: "Conhecer a proposta", disclosure: "Transparência: o link é afiliado e pode gerar comissão. Confirme todos os dados comerciais na página atual." },
+    middle: { heading: "Compare a oferta com seu método de estudo", body: "Avalie se a sequência oferecida corresponde às perguntas que você quer investigar ao estudar os livros bíblicos.", label: "Conferir a oferta" },
+    end: { heading: "Confira as informações vigentes", body: "Leia a descrição e os termos oficiais antes de comprar. A indicação é comercial e não promete resultados espirituais.", label: "Ver a página oficial" },
+  },
+  "como-usar-referencias-cruzadas-na-biblia": {
+    top: { heading: "Uma opção para ampliar seu panorama bíblico", body: "Veja a oferta atual do curso Conheça a Bíblia de Capa a Capa e avalie se faz sentido para seu plano de aprendizado.", label: "Examinar o curso", disclosure: "Este é um link de afiliado e pode gerar comissão ao blog se houver compra. Confira a oferta e as condições atuais." },
+    middle: { heading: "Organize seus próximos passos de estudo", body: "Compare a trilha comercial com os recursos e perguntas que este guia apresenta.", label: "Consultar conteúdo e condições" },
+    end: { heading: "Decida após consultar os termos", body: "Verifique preço, formato e demais detalhes na página atual. O curso é um recurso possível, não uma garantia de compreensão automática.", label: "Avaliar a oferta" },
+  },
+  "como-comparar-traducoes-da-biblia": {
+    top: { heading: "Continue seu percurso de estudo bíblico", body: "Conheça a proposta atual do curso e confira se ela se encaixa no seu objetivo de compreender os livros da Bíblia.", label: "Ver a proposta atual", disclosure: "Aviso de afiliado: a compra por este link pode gerar comissão ao responsável. Consulte os detalhes diretamente na página oficial." },
+    middle: { heading: "Avalie a trilha junto com seus recursos", body: "Considere se uma sequência organizada complementa a leitura e a comparação de traduções que você já faz.", label: "Conferir a oferta" },
+    end: { heading: "Escolha com calma", body: "Confira preço, conteúdo e termos vigentes antes de decidir. A oferta não substitui sua leitura bíblica pessoal.", label: "Consultar a Hotmart" },
+  },
+  "como-criar-rotina-de-estudo-biblico": {
+    top: { heading: "Conheça uma opção de estudo estruturado", body: "Consulte o curso Conheça a Bíblia de Capa a Capa e avalie se a proposta combina com seu ritmo e suas metas.", label: "Consultar a oferta", disclosure: "Este artigo tem link de afiliado e pode gerar comissão ao blog. Os dados comerciais devem ser conferidos na página vigente." },
+    middle: { heading: "Um curso pode complementar sua rotina", body: "Compare a proposta atual com o roteiro simples deste artigo; escolha apenas se o formato e as condições fizerem sentido.", label: "Ver detalhes atuais" },
+    end: { heading: "Confira tudo antes de se inscrever", body: "Leia a oferta oficial, confirme preço e regras e decida sem pressão. Nenhum curso garante resultado espiritual automático.", label: "Avaliar na página oficial" },
+  },
 };
 const defaultCta = {
   top: { heading: "Formação complementar para continuar aprendendo", body: "Consulte o programa e avalie se a formação atende ao seu momento de estudo.", label: "Ver detalhes", disclosure: "Este artigo contém link de afiliado e pode gerar comissão ao autor." },
@@ -234,11 +267,12 @@ const defaultCta = {
 };
 function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slug: string }) {
   const copy = (courseCtaCopy[slug] ?? defaultCta)[location];
+  const affiliateUrl = newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
       <p className="font-serif text-xl">{copy.heading}</p>
       <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed">{copy.body}</p>
-      <a href={courseUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
+      <a href={affiliateUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
         {copy.label}
       </a>
       {location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
