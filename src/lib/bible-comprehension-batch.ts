@@ -11,7 +11,7 @@ const drafts = [
   {
     "slug": "como-estudar-poesia-biblica-salmo-121",
     "title": "Como estudar poesia bíblica: entenda o Salmo 121",
-    "seoTitle": "Poesia bíblica: como estudar o Salmo 121",
+    "seoTitle": "Como estudar poesia bíblica: Salmo 121",
     "description": "Aprenda a reconhecer paralelismo, imagens e movimentos da poesia bíblica ao estudar o Salmo 121 com atenção ao contexto.",
     "focusKeyword": "como estudar poesia bíblica",
     "secondaryKeywords": [
@@ -159,7 +159,7 @@ const drafts = [
   {
     "slug": "como-ler-genealogias-biblicas-mateus-1",
     "title": "Como ler genealogias bíblicas e entender Mateus 1",
-    "seoTitle": "Genealogias bíblicas: como entender Mateus 1",
+    "seoTitle": "Como ler genealogias bíblicas: Mateus 1",
     "description": "Descubra por que Mateus começa com uma genealogia e como ler nomes, estrutura e contexto sem tratar a lista como um registro moderno.",
     "focusKeyword": "como ler genealogias bíblicas",
     "secondaryKeywords": [
@@ -307,7 +307,7 @@ const drafts = [
   {
     "slug": "como-interpretar-simbolos-profeticos-daniel-7",
     "title": "Como interpretar símbolos proféticos em Daniel 7",
-    "seoTitle": "Símbolos proféticos em Daniel 7: como interpretar",
+    "seoTitle": "Como interpretar símbolos proféticos: Daniel 7",
     "description": "Leia Daniel 7 com atenção ao gênero apocalíptico, ao contexto e à interpretação oferecida pelo próprio capítulo, sem transformar símbolos em palpites.",
     "focusKeyword": "como interpretar símbolos proféticos",
     "secondaryKeywords": [
