@@ -446,7 +446,29 @@ function markdownToBlocks(markdown: string): Post["blocks"] {
   return blocks;
 }
 
-export const bibleComprehensionPosts: Post[] = drafts.map(({ body, ...post }) => ({
-  ...post,
-  blocks: markdownToBlocks(body),
-}));
+export const bibleComprehensionPosts: Post[] = drafts.map(({ body, ...post }) => {
+  const blocks = markdownToBlocks(body);
+  const imageBlocks = post.imageSuggestions.slice(1, 4).map((image, index) => ({
+    type: "image" as const,
+    src: `/images/${post.slug}-internal-${index + 1}.svg`,
+    alt: image.alt,
+    caption: image.caption,
+    prompt: image.prompt,
+  }));
+  const insertionPoints = [
+    Math.floor(blocks.length * 0.25),
+    Math.floor(blocks.length * 0.5),
+    Math.floor(blocks.length * 0.75),
+  ];
+  const withImages = [...blocks];
+  insertionPoints
+    .map((point, index) => ({ point, image: imageBlocks[index] }))
+    .sort((a, b) => b.point - a.point)
+    .forEach(({ point, image }) => withImages.splice(point, 0, image));
+
+  return {
+    ...post,
+    coverImage: `/images/${post.slug}.svg`,
+    blocks: withImages,
+  };
+});
