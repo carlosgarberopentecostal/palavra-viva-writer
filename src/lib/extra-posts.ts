@@ -1,4 +1,5 @@
 import type { Post } from "./posts";
+import { preachingBatchPosts } from "./preaching-batch";
 import { newPosts } from "./new-december-articles";
 import { batchTwoPosts } from "./december-batch-two";
 import { lote1PentecostalPosts } from "./pentecostal-lote-1";
@@ -9,6 +10,7 @@ import { bibleStudyBatch } from "./bible-study-batch";
 import { bibleComprehensionPosts } from "./bible-comprehension-batch";
 
 export const extraPosts: Post[] = [
+  ...preachingBatchPosts,
   {
     "slug": "como-preparar-pregacao-evangelistica-apelo-biblico",
     "title": "Como preparar uma pregação evangelística com apelo bíblico e acolhedor",
