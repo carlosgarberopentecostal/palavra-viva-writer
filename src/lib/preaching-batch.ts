@@ -10,6 +10,10 @@ export const preachingBatchPosts: Post[] = [
     "readMinutes": 10,
     "date": "2026-12-10",
     "question": "Que aspecto de Efésios 6:10–20 você gostaria de estudar ou aplicar com mais cuidado?",
+    "coverImage": "/images/esboco-pregacao-armadura-de-deus-efesios-6-10-20.png",
+    "coverAlt": "Bíblia aberta ao lado de peças simbólicas da armadura de Deus em uma igreja iluminada pelo sol da manhã.",
+    "coverCaption": "A firmeza cristã começa na força do Senhor e se expressa em verdade, fé e oração.",
+    "coverPrompt": "Capa horizontal 16:9 de estilo editorial realista e acolhedor; Bíblia aberta e peças simbólicas da armadura de Deus sobre mesa de madeira em igreja, luz dourada natural, tons creme, oliva e verde-escuro, sem texto.",
     "blocks": [
       {
         "type": "h2",
@@ -275,6 +279,10 @@ export const preachingBatchPosts: Post[] = [
     "readMinutes": 10,
     "date": "2026-12-10",
     "question": "Que aspecto de Marcos 10:17–31 você gostaria de estudar ou aplicar com mais cuidado?",
+    "coverImage": "/images/pregacao-jovem-rico-marcos-10.png",
+    "coverAlt": "Dois homens conversam junto a um caminho de pedra, em cena editorial inspirada no encontro de Jesus com o jovem rico.",
+    "coverCaption": "Marcos 10 convida o leitor a refletir sobre discipulado, apego e a resposta ao chamado de Jesus.",
+    "coverPrompt": "Capa horizontal 16:9 em estilo editorial realista com luz quente e tons terrosos; dois homens conversam junto a caminho de pedra, um jovem de vestes melhores segura pequena bolsa, composição bíblica respeitosa, sem texto.",
     "blocks": [
       {
         "type": "h2",
@@ -540,6 +548,10 @@ export const preachingBatchPosts: Post[] = [
     "readMinutes": 10,
     "date": "2026-12-10",
     "question": "Que aspecto de Daniel 6 você gostaria de estudar ou aplicar com mais cuidado?",
+    "coverImage": "/images/esboco-pregacao-daniel-cova-leoes-daniel-6.png",
+    "coverAlt": "Daniel ora em uma cova de pedra enquanto leões descansam ao fundo, em cena serena inspirada em Daniel 6.",
+    "coverCaption": "Daniel 6 apresenta fidelidade e oração sem transformar a narrativa em promessa automática de livramento.",
+    "coverPrompt": "Capa horizontal 16:9, cena editorial bíblica realista e respeitosa; homem mais velho ora serenamente em cova de pedra ao amanhecer, leões descansam longe ao fundo, luz âmbar, tons creme e oliva, sem ação violenta e sem texto.",
     "blocks": [
       {
         "type": "h2",
@@ -805,6 +817,10 @@ export const preachingBatchPosts: Post[] = [
     "readMinutes": 10,
     "date": "2026-12-10",
     "question": "Que aspecto de Gênesis 11:1–9 você gostaria de estudar ou aplicar com mais cuidado?",
+    "coverImage": "/images/pregacao-torre-de-babel-genesis-11-1-9.png",
+    "coverAlt": "Torre de tijolos inacabada ergue-se sobre uma planície com pequenos grupos de trabalhadores, inspirada em Gênesis 11.",
+    "coverCaption": "A narrativa da Torre de Babel fala de ambição coletiva, dispersão e limites humanos.",
+    "coverPrompt": "Capa horizontal 16:9 em estilo editorial realista; grande torre antiga de tijolos de barro inacabada numa planície, pequenos grupos carregam cestos ao longe, luz quente, tons areia, argila e oliva, sem maquinaria moderna, sem texto.",
     "blocks": [
       {
         "type": "h2",
@@ -1074,6 +1090,10 @@ export const preachingBatchPosts: Post[] = [
     "readMinutes": 10,
     "date": "2026-12-10",
     "question": "Que aspecto de Eclesiastes 3:1–15 você gostaria de estudar ou aplicar com mais cuidado?",
+    "coverImage": "/images/esboco-pregacao-tempo-eclesiastes-3.png",
+    "coverAlt": "Bíblia aberta, sementes, ramo podado e feixe de espigas sobre mesa junto a uma janela com luz suave.",
+    "coverCaption": "Eclesiastes 3 contempla os tempos e limites da vida diante de Deus.",
+    "coverPrompt": "Capa horizontal 16:9, natureza-morta editorial realista junto à janela; Bíblia aberta sem escrita legível, sementes, feixe de espigas e ramo podado em mesa de madeira, árvore com folhas novas e algumas outonais ao fundo, luz suave e paleta verde-terrosa, sem texto.",
     "blocks": [
       {
         "type": "h2",
