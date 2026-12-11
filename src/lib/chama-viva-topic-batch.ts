@@ -4,13 +4,13 @@ export const chamaVivaTopicBatch: Post[] = [
   {
     "slug": "esboco-pregacao-sobre-fe-hebreus-11",
     "title": "Esboço de pregação sobre fé: confiar em Deus sem transformar fé em fórmula",
-    "description": "Um esboço de pregação sobre fé em Hebreus 11:1–6 pode mostrar que a fé bíblica é confiança perseverante em Deus, expressa em busca e obediência, e não uma",
+    "description": "Um esboço de pregação sobre fé em Hebreus 11:1–6 mostra que a fé bíblica é confiança perseverante em Deus, não uma fórmula para controlar resultados. Expli",
     "category": "Pregação",
     "verse": "Hebreus 11:1-6",
     "readMinutes": 13,
     "date": "2026-12-11",
     "question": "Que aplicação de Hebreus 11:1–6 mais desafia você nesta semana?",
-    "quickAnswer": "Um esboço de pregação sobre fé em Hebreus 11:1–6 pode mostrar que a fé bíblica é confiança perseverante em Deus, expressa em busca e obediência, e não uma técnica para garantir que todo desejo se cumpra. Explique o contexto da carta, desenvolva a confiança no que Deus revelou, a memória do testemunho dos antigos e a busca de Deus, e conclua convidando a igreja a perseverar com os olhos em Cristo.",
+    "quickAnswer": "Um esboço de pregação sobre fé em Hebreus 11:1–6 mostra que a fé bíblica é confiança perseverante em Deus, não uma fórmula para controlar resultados. Explique o contexto de Hebreus, mostre como a fé se expressa em busca e obediência e conclua chamando a igreja a perseverar olhando para Jesus.",
     "seoTitle": "Esboço de pregação sobre fé: confiar em Deus sem transformar",
     "focusKeyword": "esboço de pregação sobre fé",
     "secondaryKeywords": [],
@@ -39,7 +39,7 @@ export const chamaVivaTopicBatch: Post[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Um esboço de pregação sobre fé em Hebreus 11:1–6 pode mostrar que a fé bíblica é confiança perseverante em Deus, expressa em busca e obediência, e não uma técnica para garantir que todo desejo se cumpra. Explique o contexto da carta, desenvolva a confiança no que Deus revelou, a memória do testemunho dos antigos e a busca de Deus, e conclua convidando a igreja a perseverar com os olhos em Cristo."
+        "text": "Um esboço de pregação sobre fé em Hebreus 11:1–6 mostra que a fé bíblica é confiança perseverante em Deus, não uma fórmula para controlar resultados. Explique o contexto de Hebreus, mostre como a fé se expressa em busca e obediência e conclua chamando a igreja a perseverar olhando para Jesus."
       },
       {
         "type": "p",
@@ -47,7 +47,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "O desafio de quem vai pregar sobre esboço de pregação sobre fé"
+        "text": "O desafio ao preparar esboço de pregação sobre fé"
       },
       {
         "type": "p",
@@ -75,7 +75,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Esboço completo de pregação"
+        "text": "Esboço completo: esboço de pregação sobre fé"
       },
       {
         "type": "p",
@@ -131,7 +131,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Como desenvolver a mensagem com clareza"
+        "text": "Como desenvolver esboço de pregação sobre fé com clareza"
       },
       {
         "type": "p",
@@ -147,7 +147,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Aplicações pastorais para a semana"
+        "text": "Aplicações pastorais no contexto de esboço de pregação sobre fé"
       },
       {
         "type": "p",
@@ -217,7 +217,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Perguntas frequentes"
+        "text": "Perguntas frequentes sobre esboço de pregação sobre fé"
       },
       {
         "type": "h2",
@@ -248,13 +248,13 @@ export const chamaVivaTopicBatch: Post[] = [
   {
     "slug": "esboco-pregacao-ansiedade-mateus-6",
     "title": "Esboço de pregação sobre ansiedade: a confiança no cuidado do Pai",
-    "description": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 deve explicar que Jesus chama os discípulos a confiar no cuidado do Pai e a buscar primeiro o Reino",
+    "description": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 mostra que Jesus chama os discípulos a confiar no cuidado do Pai e buscar primeiro o Reino. Expliqu",
     "category": "Pregação",
     "verse": "Mateus 6:25-34",
     "readMinutes": 13,
     "date": "2026-12-11",
     "question": "Que aplicação de Mateus 6:25–34 mais desafia você nesta semana?",
-    "quickAnswer": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 deve explicar que Jesus chama os discípulos a confiar no cuidado do Pai e a buscar primeiro o Reino, sem transformar essa palavra em culpa para quem enfrenta sofrimento emocional. Apresente o contexto do Sermão do Monte, desenvolva o olhar para a criação, a prioridade do Reino e a responsabilidade de viver um dia de cada vez; conclua com oração, apoio comunitário e passos responsáveis.",
+    "quickAnswer": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 mostra que Jesus chama os discípulos a confiar no cuidado do Pai e buscar primeiro o Reino. Explique as imagens das aves e flores, aplique o ensino sem culpar quem sofre e convide a viver um dia de cada vez, buscando apoio quando necessário.",
     "seoTitle": "Esboço de pregação sobre ansiedade: a confiança no cuidado d",
     "focusKeyword": "esboço de pregação sobre ansiedade",
     "secondaryKeywords": [],
@@ -283,7 +283,7 @@ export const chamaVivaTopicBatch: Post[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 deve explicar que Jesus chama os discípulos a confiar no cuidado do Pai e a buscar primeiro o Reino, sem transformar essa palavra em culpa para quem enfrenta sofrimento emocional. Apresente o contexto do Sermão do Monte, desenvolva o olhar para a criação, a prioridade do Reino e a responsabilidade de viver um dia de cada vez; conclua com oração, apoio comunitário e passos responsáveis."
+        "text": "Um esboço de pregação sobre ansiedade em Mateus 6:25–34 mostra que Jesus chama os discípulos a confiar no cuidado do Pai e buscar primeiro o Reino. Explique as imagens das aves e flores, aplique o ensino sem culpar quem sofre e convide a viver um dia de cada vez, buscando apoio quando necessário."
       },
       {
         "type": "p",
@@ -291,7 +291,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "O desafio de quem vai pregar sobre esboço de pregação sobre ansiedade"
+        "text": "O desafio ao preparar esboço de pregação sobre ansiedade"
       },
       {
         "type": "p",
@@ -319,7 +319,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Esboço completo de pregação"
+        "text": "Esboço completo: esboço de pregação sobre ansiedade"
       },
       {
         "type": "p",
@@ -375,7 +375,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Como desenvolver a mensagem com clareza"
+        "text": "Como desenvolver esboço de pregação sobre ansiedade com clareza"
       },
       {
         "type": "p",
@@ -391,7 +391,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Aplicações pastorais para a semana"
+        "text": "Aplicações pastorais no contexto de esboço de pregação sobre ansiedade"
       },
       {
         "type": "p",
@@ -460,7 +460,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Perguntas frequentes"
+        "text": "Perguntas frequentes sobre esboço de pregação sobre ansiedade"
       },
       {
         "type": "h2",
@@ -491,13 +491,13 @@ export const chamaVivaTopicBatch: Post[] = [
   {
     "slug": "esboco-pregacao-gratidao-lucas-17",
     "title": "Esboço de pregação sobre gratidão: lembrar, voltar e testemunhar",
-    "description": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 pode mostrar que o encontro com Jesus leva uma pessoa curada a voltar, glorificar a Deus e agradecer",
+    "description": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 acompanha os dez homens que pedem misericórdia e o samaritano que volta para agradecer. Explique o c",
     "category": "Pregação",
     "verse": "Lucas 17:11-19",
     "readMinutes": 13,
     "date": "2026-12-11",
     "question": "Que aplicação de Lucas 17:11–19 mais desafia você nesta semana?",
-    "quickAnswer": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 pode mostrar que o encontro com Jesus leva uma pessoa curada a voltar, glorificar a Deus e agradecer. Explique o contexto da viagem de Jesus e da posição social dos leprosos, acompanhe o pedido de misericórdia, a obediência ao caminho indicado e o retorno do samaritano. Conclua convidando a igreja a reconhecer a graça recebida e a expressar gratidão em adoração e serviço, sem sugerir que agradecer compra bênçãos.",
+    "quickAnswer": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 acompanha os dez homens que pedem misericórdia e o samaritano que volta para agradecer. Explique o contexto social da cena, destaque a ação de Jesus e convide a igreja a reconhecer a graça sem tratar gratidão como moeda de troca.",
     "seoTitle": "Esboço de pregação sobre gratidão: lembrar, voltar e testemu",
     "focusKeyword": "esboço de pregação sobre gratidão",
     "secondaryKeywords": [],
@@ -526,7 +526,7 @@ export const chamaVivaTopicBatch: Post[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 pode mostrar que o encontro com Jesus leva uma pessoa curada a voltar, glorificar a Deus e agradecer. Explique o contexto da viagem de Jesus e da posição social dos leprosos, acompanhe o pedido de misericórdia, a obediência ao caminho indicado e o retorno do samaritano. Conclua convidando a igreja a reconhecer a graça recebida e a expressar gratidão em adoração e serviço, sem sugerir que agradecer compra bênçãos."
+        "text": "Um esboço de pregação sobre gratidão em Lucas 17:11–19 acompanha os dez homens que pedem misericórdia e o samaritano que volta para agradecer. Explique o contexto social da cena, destaque a ação de Jesus e convide a igreja a reconhecer a graça sem tratar gratidão como moeda de troca."
       },
       {
         "type": "p",
@@ -534,7 +534,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "O desafio de quem vai pregar sobre esboço de pregação sobre gratidão"
+        "text": "O desafio ao preparar esboço de pregação sobre gratidão"
       },
       {
         "type": "p",
@@ -562,7 +562,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Esboço completo de pregação"
+        "text": "Esboço completo: esboço de pregação sobre gratidão"
       },
       {
         "type": "p",
@@ -618,7 +618,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Como desenvolver a mensagem com clareza"
+        "text": "Como desenvolver esboço de pregação sobre gratidão com clareza"
       },
       {
         "type": "p",
@@ -634,7 +634,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Aplicações pastorais para a semana"
+        "text": "Aplicações pastorais no contexto de esboço de pregação sobre gratidão"
       },
       {
         "type": "p",
@@ -703,7 +703,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Perguntas frequentes"
+        "text": "Perguntas frequentes sobre esboço de pregação sobre gratidão"
       },
       {
         "type": "h2",
@@ -734,13 +734,13 @@ export const chamaVivaTopicBatch: Post[] = [
   {
     "slug": "esboco-pregacao-generosidade-2-corintios-9",
     "title": "Esboço de pregação sobre generosidade: contribuir com alegria e propósito",
-    "description": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 deve explicar a coleta organizada por Paulo para socorrer cristãos necessitados e destacar a",
+    "description": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 explica a coleta de Paulo para socorrer cristãos necessitados. Mostre que a contribuição dev",
     "category": "Pregação",
     "verse": "2 Coríntios 9:6-11",
     "readMinutes": 13,
     "date": "2026-12-11",
     "question": "Que aplicação de 2 Coríntios 9:6–11 mais desafia você nesta semana?",
-    "quickAnswer": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 deve explicar a coleta organizada por Paulo para socorrer cristãos necessitados e destacar a contribuição voluntária, proporcional e alegre. Apresente o contexto dos capítulos 8–9, desenvolva a decisão do coração, a suficiência concedida por Deus para boas obras e o fruto que resulta em gratidão. Conclua chamando a uma generosidade responsável, sem pressão, promessa de enriquecimento ou uso do texto para constranger pessoas.",
+    "quickAnswer": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 explica a coleta de Paulo para socorrer cristãos necessitados. Mostre que a contribuição deve ser voluntária, alegre e responsável, e que o texto relaciona a provisão de Deus às boas obras, não a uma promessa de enriquecimento.",
     "seoTitle": "Esboço de pregação sobre generosidade: contribuir com alegri",
     "focusKeyword": "esboço de pregação sobre generosidade",
     "secondaryKeywords": [],
@@ -769,7 +769,7 @@ export const chamaVivaTopicBatch: Post[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 deve explicar a coleta organizada por Paulo para socorrer cristãos necessitados e destacar a contribuição voluntária, proporcional e alegre. Apresente o contexto dos capítulos 8–9, desenvolva a decisão do coração, a suficiência concedida por Deus para boas obras e o fruto que resulta em gratidão. Conclua chamando a uma generosidade responsável, sem pressão, promessa de enriquecimento ou uso do texto para constranger pessoas."
+        "text": "Um esboço de pregação sobre generosidade em 2 Coríntios 9:6–11 explica a coleta de Paulo para socorrer cristãos necessitados. Mostre que a contribuição deve ser voluntária, alegre e responsável, e que o texto relaciona a provisão de Deus às boas obras, não a uma promessa de enriquecimento."
       },
       {
         "type": "p",
@@ -777,7 +777,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "O desafio de quem vai pregar sobre esboço de pregação sobre generosidade"
+        "text": "O desafio ao preparar esboço de pregação sobre generosidade"
       },
       {
         "type": "p",
@@ -805,7 +805,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Esboço completo de pregação"
+        "text": "Esboço completo: esboço de pregação sobre generosidade"
       },
       {
         "type": "p",
@@ -861,7 +861,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Como desenvolver a mensagem com clareza"
+        "text": "Como desenvolver esboço de pregação sobre generosidade com clareza"
       },
       {
         "type": "p",
@@ -877,7 +877,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Aplicações pastorais para a semana"
+        "text": "Aplicações pastorais no contexto de esboço de pregação sobre generosidade"
       },
       {
         "type": "p",
@@ -947,7 +947,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Perguntas frequentes"
+        "text": "Perguntas frequentes sobre esboço de pregação sobre generosidade"
       },
       {
         "type": "h2",
@@ -978,13 +978,13 @@ export const chamaVivaTopicBatch: Post[] = [
   {
     "slug": "esboco-pregacao-sabedoria-proverbios-3",
     "title": "Esboço de pregação sobre sabedoria: confiar no Senhor nas decisões",
-    "description": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 pode ensinar que a vida sábia guarda a instrução, pratica lealdade e busca direção do Senhor em v",
+    "description": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 mostra que confiar no Senhor envolve guardar a instrução, praticar lealdade e afastar-se do mal.",
     "category": "Pregação",
     "verse": "Provérbios 3:1-8",
     "readMinutes": 13,
     "date": "2026-12-11",
     "question": "Que aplicação de Provérbios 3:1–8 mais desafia você nesta semana?",
-    "quickAnswer": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 pode ensinar que a vida sábia guarda a instrução, pratica lealdade e busca direção do Senhor em vez de confiar apenas no próprio entendimento. Explique o formato de conselho sapiencial do livro, desenvolva a instrução recebida, a confiança em Deus e a humildade que se afasta do mal. Conclua mostrando que confiar não dispensa reflexão, conselho e responsabilidade; orienta essas práticas diante de Deus.",
+    "quickAnswer": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 mostra que confiar no Senhor envolve guardar a instrução, praticar lealdade e afastar-se do mal. Explique o gênero de sabedoria do livro, aplique o texto às decisões diárias e mostre que fé não dispensa reflexão nem conselho responsável.",
     "seoTitle": "Esboço de pregação sobre sabedoria: confiar no Senhor nas de",
     "focusKeyword": "esboço de pregação sobre sabedoria",
     "secondaryKeywords": [],
@@ -1013,7 +1013,7 @@ export const chamaVivaTopicBatch: Post[] = [
     "blocks": [
       {
         "type": "p",
-        "text": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 pode ensinar que a vida sábia guarda a instrução, pratica lealdade e busca direção do Senhor em vez de confiar apenas no próprio entendimento. Explique o formato de conselho sapiencial do livro, desenvolva a instrução recebida, a confiança em Deus e a humildade que se afasta do mal. Conclua mostrando que confiar não dispensa reflexão, conselho e responsabilidade; orienta essas práticas diante de Deus."
+        "text": "Um esboço de pregação sobre sabedoria em Provérbios 3:1–8 mostra que confiar no Senhor envolve guardar a instrução, praticar lealdade e afastar-se do mal. Explique o gênero de sabedoria do livro, aplique o texto às decisões diárias e mostre que fé não dispensa reflexão nem conselho responsável."
       },
       {
         "type": "p",
@@ -1021,7 +1021,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "O desafio de quem vai pregar sobre esboço de pregação sobre sabedoria"
+        "text": "O desafio ao preparar esboço de pregação sobre sabedoria"
       },
       {
         "type": "p",
@@ -1049,7 +1049,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Esboço completo de pregação"
+        "text": "Esboço completo: esboço de pregação sobre sabedoria"
       },
       {
         "type": "p",
@@ -1105,7 +1105,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Como desenvolver a mensagem com clareza"
+        "text": "Como desenvolver esboço de pregação sobre sabedoria com clareza"
       },
       {
         "type": "p",
@@ -1121,7 +1121,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Aplicações pastorais para a semana"
+        "text": "Aplicações pastorais no contexto de esboço de pregação sobre sabedoria"
       },
       {
         "type": "p",
@@ -1207,7 +1207,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "h2",
-        "text": "Perguntas frequentes"
+        "text": "Perguntas frequentes sobre esboço de pregação sobre sabedoria"
       },
       {
         "type": "h2",
