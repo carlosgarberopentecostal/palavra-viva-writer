@@ -2,6 +2,7 @@ import { extraPosts } from "./extra-posts";
 
 export type Block =
   | { type: "p"; text: string }
+  | { type: "link"; text: string; url: string }
   | { type: "h2"; text: string }
   | { type: "quote"; text: string; ref: string }
   | { type: "steps"; items: { title: string; text: string }[] }
