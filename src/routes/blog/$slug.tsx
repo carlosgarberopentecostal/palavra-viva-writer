@@ -98,6 +98,8 @@ function Content({ block }: { block: Block }) {
   switch (block.type) {
     case "h2":
       return <h2 id={headingId(block.text)} className="mt-12 scroll-mt-24 text-left font-serif text-2xl md:text-3xl">{block.text}</h2>;
+    case "link":
+      return <p className="mt-5 text-left text-lg leading-relaxed"><a href={block.url} className="font-semibold text-primary underline underline-offset-4">{block.text}</a></p>;
     case "image":
       return (
         <figure className="my-8">
