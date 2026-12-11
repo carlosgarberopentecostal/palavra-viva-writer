@@ -8,6 +8,7 @@ import { pentecostalBatchTwo } from "./pentecostal-lote-2";
 import { batchFourPosts } from "./december-batch-four";
 import { bibleStudyBatch } from "./bible-study-batch";
 import { bibleComprehensionPosts } from "./bible-comprehension-batch";
+import { chamaVivaTopicBatch } from "./chama-viva-topic-batch";
 
 export const extraPosts: Post[] = [
   ...preachingBatchPosts,
@@ -1069,4 +1070,5 @@ export const extraPosts: Post[] = [
   ...batchFourPosts,
   ...bibleStudyBatch,
   ...bibleComprehensionPosts,
+  ...chamaVivaTopicBatch,
 ];
