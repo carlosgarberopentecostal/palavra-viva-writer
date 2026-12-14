@@ -155,7 +155,7 @@ export const chamaVivaBiblePosts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Apocalipse 21–22 descreve novos céus e nova terra e a habitação de Deus com seu povo. Sem essa trajetória, Gênesis 1 pode virar apenas uma frase sobre origens; sem Gênesis, a esperança final perde o cenário de criação que Deus pretende renovar. Ler a Bíblia inteira não elimina perguntas difíceis, mas ajuda a perceber que os livros dialogam numa história maior. Para avançar, leia também [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse-sem-se-perder) e [como entender o contexto de um livro bíblico](/blog/como-entender-contexto-de-um-livro-biblico)."
+        "text": "Apocalipse 21–22 descreve novos céus e nova terra e a habitação de Deus com seu povo. Sem essa trajetória, Gênesis 1 pode virar apenas uma frase sobre origens; sem Gênesis, a esperança final perde o cenário de criação que Deus pretende renovar. Ler a Bíblia inteira não elimina perguntas difíceis, mas ajuda a perceber que os livros dialogam numa história maior. Para avançar, leia também [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse) e [como entender o contexto de um livro bíblico](/blog/como-entender-contexto-de-um-livro-biblico)."
       },
       {
         "type": "link",
@@ -493,7 +493,7 @@ export const chamaVivaBiblePosts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Lucas 15 também se conecta à viagem de Jesus rumo a Jerusalém e ao conjunto do Evangelho, que culmina em sua morte e ressurreição. Ler o capítulo inteiro impede que o filho mais novo seja o único foco: há uma busca, uma celebração e um irmão convidado. Continue com [como pregar parábolas de Jesus sem forçar alegorias](/blog/como-pregar-parabolas-de-jesus-sem-forcar-alegorias), [a mulher samaritana em João 4](/blog/pregacao-sobre-mulher-samaritana-joao-4) e o guia [de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse-sem-se-perder)."
+        "text": "Lucas 15 também se conecta à viagem de Jesus rumo a Jerusalém e ao conjunto do Evangelho, que culmina em sua morte e ressurreição. Ler o capítulo inteiro impede que o filho mais novo seja o único foco: há uma busca, uma celebração e um irmão convidado. Continue com [como pregar parábolas de Jesus sem forçar alegorias](/blog/como-pregar-parabolas-de-jesus-sem-forcar-alegorias), [a mulher samaritana em João 4](/blog/pregacao-sobre-mulher-samaritana-joao-4) e o guia [de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse)."
       },
       {
         "type": "h2",
@@ -663,7 +663,7 @@ export const chamaVivaBiblePosts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Se lemos Romanos 8 sozinho, podemos confundir esperança com triunfo imediato. O restante da Bíblia mostra que a fé convive com lamento, perseguição e espera. Para ampliar o panorama, leia [como entender as alianças entre Antigo e Novo Testamento](/blog/antigo-e-novo-testamento-aliancas-hebreus-8), [o fruto do Espírito em Gálatas 5](/blog/pregacao-fruto-do-espirito-galatas-5) e [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse-sem-se-perder)."
+        "text": "Se lemos Romanos 8 sozinho, podemos confundir esperança com triunfo imediato. O restante da Bíblia mostra que a fé convive com lamento, perseguição e espera. Para ampliar o panorama, leia [como entender as alianças entre Antigo e Novo Testamento](/blog/antigo-e-novo-testamento-aliancas-hebreus-8), [o fruto do Espírito em Gálatas 5](/blog/pregacao-fruto-do-espirito-galatas-5) e [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse)."
       },
       {
         "type": "h2",
@@ -826,7 +826,7 @@ export const chamaVivaBiblePosts: Post[] = [
       },
       {
         "type": "p",
-        "text": "Apocalipse 21 fecha esse arco com a criação renovada e Deus habitando com seu povo. Ler apenas a promessa das lágrimas enxugadas pode deixar de fora as imagens e alianças que dão corpo à esperança. Ler a Bíblia inteira não resolve cada mistério, mas mostra de onde a visão vem e para onde aponta. Continue com [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse-sem-se-perder) e [Antigo e Novo Testamento: as alianças](/blog/antigo-e-novo-testamento-aliancas-hebreus-8)."
+        "text": "Apocalipse 21 fecha esse arco com a criação renovada e Deus habitando com seu povo. Ler apenas a promessa das lágrimas enxugadas pode deixar de fora as imagens e alianças que dão corpo à esperança. Ler a Bíblia inteira não resolve cada mistério, mas mostra de onde a visão vem e para onde aponta. Continue com [como ler a Bíblia de Gênesis a Apocalipse](/blog/como-ler-a-biblia-de-genesis-a-apocalipse) e [Antigo e Novo Testamento: as alianças](/blog/antigo-e-novo-testamento-aliancas-hebreus-8)."
       },
       {
         "type": "h2",
