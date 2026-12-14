@@ -15,11 +15,11 @@ const newCourseSlugs = new Set([
   "como-ler-genealogias-biblicas-mateus-1",
   "como-estudar-cartas-biblicas-filemom",
   "como-interpretar-simbolos-profeticos-daniel-7",
-  "esboco-pregacao-sobre-fe-hebreus-11",
-  "esboco-pregacao-ansiedade-mateus-6",
-  "esboco-pregacao-gratidao-lucas-17",
-  "esboco-pregacao-generosidade-2-corintios-9",
-  "esboco-pregacao-sabedoria-proverbios-3",
+  "pregacao-sobre-oracao-de-ana-1-samuel-1",
+  "pregacao-sobre-mulher-samaritana-joao-4",
+  "esboco-pregacao-jesus-lava-os-pes-joao-13",
+  "sermao-sobre-amor-1-corintios-13",
+  "esboco-pregacao-sal-e-luz-mateus-5",
 ]);
 
 const headingId = (value: string) =>
@@ -296,30 +296,30 @@ const courseCtaCopy: Record<string, { top: { heading: string; body: string; labe
     middle: { heading: "Um curso pode complementar sua rotina", body: "Compare a proposta atual com o roteiro simples deste artigo; escolha apenas se o formato e as condições fizerem sentido.", label: "Ver detalhes atuais" },
     end: { heading: "Confira tudo antes de se inscrever", body: "Leia a oferta oficial, confirme preço e regras e decida sem pressão. Nenhum curso garante resultado espiritual automático.", label: "Avaliar na página oficial" },
   },
-  "esboco-pregacao-sobre-fe-hebreus-11": {
-    top: { heading: "Uma trilha para conhecer a Bíblia inteira", body: "Se você quer ampliar seu estudo além de Hebreus 11, conheça a proposta do curso Bíblia de Capa a Capa e veja se ela combina com seus objetivos.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Consulte conteúdo e condições atuais na página oficial." },
-    middle: { heading: "Continue explorando as Escrituras", body: "Uma visão panorâmica dos livros bíblicos pode complementar este estudo sobre fé. Compare a proposta do curso com a forma como você gosta de aprender.", label: "Ver a proposta do curso" },
-    end: { heading: "Escolha seu próximo passo de estudo", body: "Confira formato, conteúdo e condições atuais e decida com calma se o curso Bíblia de Capa a Capa atende ao que você procura.", label: "Consultar o curso bíblico" },
+  "pregacao-sobre-oracao-de-ana-1-samuel-1": {
+    top: { heading: "Conheça uma trilha para estudar a Bíblia inteira", body: "Se você deseja continuar seu estudo depois de 1 Samuel 1, conheça a proposta do curso Bíblia de Capa a Capa e avalie se ela combina com seu plano de leitura.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
+    middle: { heading: "Continue explorando as Escrituras", body: "Uma visão panorâmica dos livros bíblicos pode complementar este estudo sobre Ana. Compare a proposta do curso com a forma como você gosta de aprender.", label: "Ver a proposta do curso" },
+    end: { heading: "Avalie seu próximo recurso de estudo", body: "Confira formato, conteúdo e condições atuais do curso Bíblia de Capa a Capa e decida com calma.", label: "Consultar o curso bíblico" },
   },
-  "esboco-pregacao-ansiedade-mateus-6": {
-    top: { heading: "Continue seu estudo bíblico com uma trilha ampla", body: "Além deste estudo de Mateus 6, você pode conhecer a proposta do curso Bíblia de Capa a Capa e avaliar se uma visão dos livros bíblicos combina com seu plano.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Consulte conteúdo e condições atuais na página oficial." },
-    middle: { heading: "Um recurso complementar para estudar a Bíblia", body: "Veja se o curso oferece um formato de estudo que faça sentido para você. Ele é uma opção complementar e não substitui leitura atenta do texto bíblico.", label: "Examinar a proposta" },
-    end: { heading: "Avalie a oferta com calma", body: "Confira informações, formato e condições atuais do curso Bíblia de Capa a Capa antes de decidir.", label: "Ver detalhes do curso" },
+  "pregacao-sobre-mulher-samaritana-joao-4": {
+    top: { heading: "Amplie seu percurso de estudo bíblico", body: "Depois de estudar João 4, conheça a proposta do curso Bíblia de Capa a Capa e avalie se uma trilha pelos livros bíblicos atende ao que você procura.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
+    middle: { heading: "Uma opção complementar para conhecer as Escrituras", body: "Veja se o formato do curso combina com seus objetivos de estudo. Ele é um recurso comercial complementar e não substitui a leitura direta da Bíblia.", label: "Examinar a proposta" },
+    end: { heading: "Confira os detalhes antes de decidir", body: "Consulte conteúdo, formato e condições atuais do curso Bíblia de Capa a Capa na página oficial.", label: "Ver detalhes do curso" },
   },
-  "esboco-pregacao-gratidao-lucas-17": {
-    top: { heading: "Conheça uma trilha de estudo de Gênesis a Apocalipse", body: "Se deseja continuar aprendendo depois de Lucas 17, veja a proposta do curso Bíblia de Capa a Capa e avalie se ela atende aos seus objetivos.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Consulte conteúdo e condições atuais na página oficial." },
-    middle: { heading: "Amplie seu percurso pelas Escrituras", body: "O curso pode ser um recurso complementar para conhecer os livros bíblicos. Compare a proposta com seu ritmo e seus interesses de estudo.", label: "Ver a proposta atual" },
-    end: { heading: "Decida com informação atualizada", body: "Consulte o conteúdo, o formato e as condições atuais do curso Bíblia de Capa a Capa na página oficial.", label: "Consultar na Hotmart" },
+  "esboco-pregacao-jesus-lava-os-pes-joao-13": {
+    top: { heading: "Uma trilha para continuar estudando a Bíblia", body: "Para seguir aprendendo depois de João 13, conheça o curso Bíblia de Capa a Capa e veja se a proposta corresponde ao seu modo de estudar.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
+    middle: { heading: "Estude outros livros e passagens", body: "Compare a proposta do curso com seus objetivos de leitura e considere-o como complemento ao estudo contextual das Escrituras.", label: "Ver a proposta atual" },
+    end: { heading: "Escolha com informação atualizada", body: "Confira as informações e condições atuais do curso Bíblia de Capa a Capa antes de decidir.", label: "Consultar o curso bíblico" },
   },
-  "esboco-pregacao-generosidade-2-corintios-9": {
-    top: { heading: "Um caminho para estudar a Bíblia como um todo", body: "Para seguir estudando depois de 2 Coríntios 9, conheça a proposta do curso Bíblia de Capa a Capa e avalie se a trilha corresponde ao que você busca.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Consulte conteúdo e condições atuais na página oficial." },
-    middle: { heading: "Continue aprendendo com contexto", body: "Uma visão dos diferentes livros bíblicos pode complementar seu estudo. Examine a oferta e veja se o formato combina com sua rotina.", label: "Examinar a oferta" },
-    end: { heading: "Confira os detalhes antes de escolher", body: "Veja conteúdo, formato e condições atuais do curso Bíblia de Capa a Capa e decida sem pressa.", label: "Ver detalhes do curso" },
+  "sermao-sobre-amor-1-corintios-13": {
+    top: { heading: "Conheça uma opção para percorrer a Bíblia", body: "Se deseja ampliar seu estudo depois de 1 Coríntios 13, consulte a proposta do curso Bíblia de Capa a Capa e avalie se ela se encaixa nos seus objetivos.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
+    middle: { heading: "Continue seu estudo com uma visão ampla", body: "Uma trilha organizada pode servir como recurso complementar. Veja o conteúdo oferecido e compare-o com seu plano pessoal de leitura bíblica.", label: "Examinar o curso" },
+    end: { heading: "Confira a oferta vigente", body: "Verifique formato, conteúdo e condições atuais do curso Bíblia de Capa a Capa antes de escolher.", label: "Ver detalhes do curso" },
   },
-  "esboco-pregacao-sabedoria-proverbios-3": {
-    top: { heading: "Explore uma trilha para conhecer as Escrituras", body: "Depois de estudar Provérbios 3, conheça o curso Bíblia de Capa a Capa e avalie se uma visão ampla dos livros bíblicos ajuda nos seus próximos passos.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Consulte conteúdo e condições atuais na página oficial." },
-    middle: { heading: "Um recurso possível para seu estudo", body: "Confira a proposta do curso como complemento à leitura direta da Bíblia e compare o formato com seus objetivos.", label: "Ver a proposta do curso" },
-    end: { heading: "Escolha com liberdade e informação", body: "Consulte os detalhes e as condições atuais do curso Bíblia de Capa a Capa antes de decidir.", label: "Consultar o curso bíblico" },
+  "esboco-pregacao-sal-e-luz-mateus-5": {
+    top: { heading: "Continue seu percurso de estudo bíblico", body: "Depois de estudar Mateus 5:13–16, conheça a proposta do curso Bíblia de Capa a Capa e avalie se uma trilha por toda a Bíblia combina com seus objetivos.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
+    middle: { heading: "Um recurso complementar para sua leitura", body: "Confira se a estrutura do curso ajuda no percurso de estudo que você deseja fazer. Compare a oferta com seus interesses e sua rotina.", label: "Ver a proposta do curso" },
+    end: { heading: "Decida com calma e informação", body: "Consulte conteúdo, formato e condições atuais do curso Bíblia de Capa a Capa na página oficial.", label: "Consultar o curso bíblico" },
   },
 };
 const defaultCta = {
