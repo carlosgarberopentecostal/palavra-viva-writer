@@ -14,4 +14,14 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("loads the Bible-study article route and its existing data", async () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    const matches = router.matchRoutes("/blog/estudo-biblico-livro-de-rute-rute-1");
+    expect(matches.at(-1)?.routeId).toBe("/blog/$slug");
+    const { getPost } = await import("@/lib/posts");
+    const post = getPost("estudo-biblico-livro-de-rute-rute-1");
+    expect(post?.slug).toBe("estudo-biblico-livro-de-rute-rute-1");
+    expect(post?.blocks.length).toBeGreaterThan(0);
+  });
 });

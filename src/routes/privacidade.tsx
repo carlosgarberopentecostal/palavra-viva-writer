@@ -7,6 +7,8 @@ export const Route = createFileRoute("/privacidade")({
       { name: "description", content: "Saiba como o Chama Viva trata informações de navegação, cookies, links externos e anúncios, e como atualizar suas preferências." },
       { property: "og:title", content: "Política de Privacidade — Chama Viva" },
       { property: "og:description", content: "Informações sobre navegação, cookies, links externos e publicidade." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Privacidade,

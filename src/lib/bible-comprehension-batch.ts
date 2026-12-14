@@ -410,10 +410,11 @@ function markdownToBlocks(markdown: string): Post["blocks"] {
       const rows = lines
         .filter(line => !/^\|\s*:?-{2,}/.test(line))
         .map(line => line.replace(/^\|/, "").replace(/\|$/, "").split("|").map(cell => cell.trim().replace(/\*\*/g, "")));
-      if (rows.length > 1) blocks.push({
+      const headers = rows[0];
+      if (headers && rows.length > 1) blocks.push({
         type: "table",
         caption: "Quadro de estudo bíblico",
-        headers: rows[0],
+        headers,
         rows: rows.slice(1),
       });
       continue;
@@ -424,7 +425,9 @@ function markdownToBlocks(markdown: string): Post["blocks"] {
         items: lines.map(line => {
           const item = line.replace(/^\d+\.\s*/, "");
           const match = item.match(/^\*\*([^*]+)\*\*\s*(.*)$/);
-          return match ? { title: match[1].replace(/[.:]$/, ""), text: match[2].replace(/\*\*/g, "") } : { title: item.slice(0, 70).replace(/\*\*/g, ""), text: item.replace(/\*\*/g, "") };
+          const title = match?.[1];
+          const text = match?.[2];
+          return title !== undefined && text !== undefined ? { title: title.replace(/[.:]$/, ""), text: text.replace(/\*\*/g, "") } : { title: item.slice(0, 70).replace(/\*\*/g, ""), text: item.replace(/\*\*/g, "") };
         }),
       });
       continue;
@@ -464,7 +467,9 @@ export const bibleComprehensionPosts: Post[] = drafts.map(({ body, ...post }) =>
   insertionPoints
     .map((point, index) => ({ point, image: imageBlocks[index] }))
     .sort((a, b) => b.point - a.point)
-    .forEach(({ point, image }) => withImages.splice(point, 0, image));
+    .forEach(({ point, image }) => {
+      if (image) withImages.splice(point, 0, image);
+    });
 
   return {
     ...post,

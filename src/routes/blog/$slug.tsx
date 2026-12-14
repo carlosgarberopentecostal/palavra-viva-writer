@@ -126,7 +126,7 @@ function Content({ block }: { block: Block }) {
       );
     case "center":
       return (
-        <div align="center" className="my-8 rounded-xl bg-secondary px-6 py-5 text-center">
+        <div className="my-8 rounded-xl bg-secondary px-6 py-5 text-center">
           <p className="font-serif text-lg leading-relaxed">{block.text}</p>
         </div>
       );
@@ -326,7 +326,6 @@ const courseCtaCopy: Record<string, { top: { heading: string; body: string; labe
     middle: { heading: "Um recurso complementar para sua leitura", body: "Confira se a estrutura do curso ajuda no percurso de estudo que você deseja fazer. Compare a oferta com seus interesses e sua rotina.", label: "Ver a proposta do curso" },
     end: { heading: "Decida com calma e informação", body: "Consulte conteúdo, formato e condições atuais do curso Bíblia de Capa a Capa na página oficial.", label: "Consultar o curso bíblico" },
   },
-};
   "estudo-biblico-livro-de-rute-rute-1": {
     top: { heading: "Continue seu estudo das Escrituras", body: "Conheça a proposta do curso Bíblia de Capa a Capa e avalie se ela combina com seus objetivos de leitura.", label: "Conhecer o curso bíblico", disclosure: "Este artigo contém link de afiliado; uma compra pode gerar comissão ao responsável. Confira conteúdo e condições atuais na página oficial." },
     middle: { heading: "Um recurso complementar para estudar a Bíblia", body: "Compare a proposta atual com seu plano de leitura e consulte os detalhes oficiais antes de decidir.", label: "Ver a proposta" },
@@ -352,6 +351,8 @@ const courseCtaCopy: Record<string, { top: { heading: string; body: string; labe
     middle: { heading: "Um recurso complementar para estudar a Bíblia", body: "Compare a proposta atual com seu plano de leitura e consulte os detalhes oficiais antes de decidir.", label: "Ver a proposta" },
     end: { heading: "Confira as informações atuais", body: "Consulte formato e condições vigentes na página oficial e decida com calma.", label: "Consultar o curso" },
   },
+};
+
 const defaultCta = {
   top: { heading: "Formação complementar para continuar aprendendo", body: "Consulte o programa e avalie se a formação atende ao seu momento de estudo.", label: "Ver detalhes", disclosure: "Este artigo contém link de afiliado e pode gerar comissão ao autor." },
   middle: { heading: "Continue desenvolvendo seu aprendizado", body: "Confira os detalhes atualizados na página oficial antes de decidir.", label: "Conhecer a formação" },

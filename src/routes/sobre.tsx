@@ -7,6 +7,8 @@ export const Route = createFileRoute("/sobre")({
       { name: "description", content: "Conheça a proposta, o público e os critérios editoriais do Chama Viva, um blog cristão pentecostal dedicado ao estudo bíblico e à pregação." },
       { property: "og:title", content: "Sobre o Chama Viva" },
       { property: "og:description", content: "Nossa proposta e nossos critérios editoriais." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Sobre,
