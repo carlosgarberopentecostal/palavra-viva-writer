@@ -119,6 +119,32 @@ export const Route = createFileRoute("/blog/$slug")({
 });
 
 function Content({ block }: { block: Block }) {
+  if (block.type === "p" && block.text.includes("Resumo em cinco linhas:")) {
+    const [intro, summaryWithLabel] = block.text.split("Resumo em cinco linhas:");
+    const lines = summaryWithLabel.trim().split(/(?<=\\.)\\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ])/u);
+    return (
+      <>
+        {intro.trim() && <p className="mt-5 text-left text-lg leading-relaxed whitespace-pre-line">{intro.trim()}</p>}
+        <section className="my-8 rounded-xl bg-secondary p-6" aria-label="Resumo final em cinco linhas">
+          <h2 className="font-serif text-xl">Resumo em cinco linhas</h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5">
+            {lines.map((line, index) => <li key={index} className="leading-relaxed">{line}</li>)}
+          </ol>
+        </section>
+      </>
+    );
+  }
+  if (block.type === "p") {
+    const parts = block.text.split(/(\\[[^\\]]+\\]\\([^)]+\\))/g);
+    return (
+      <p className="mt-5 text-left text-lg leading-relaxed">
+        {parts.map((part, index) => {
+          const match = part.match(/^\\[([^\\]]+)\\]\\(([^)]+)\\)$/);
+          return match ? <a key={index} href={match[2]} className="font-semibold text-primary underline underline-offset-4">{match[1]}</a> : part;
+        })}
+      </p>
+    );
+  }
   switch (block.type) {
     case "h2":
       return <h2 id={headingId(block.text)} className="mt-12 scroll-mt-24 text-left font-serif text-2xl md:text-3xl">{block.text}</h2>;
@@ -418,7 +444,7 @@ function PostPage() {
         <p className="text-sm font-semibold uppercase tracking-wider text-primary">{post.category} · {post.verse}</p>
         <h1 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">{post.title}</h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">{post.description}</p>
-        <p className="mt-4 text-sm text-muted-foreground">{formatDate(post.date)} · {post.readMinutes} min de leitura</p>
+        <p className="mt-4 text-sm text-muted-foreground">{post.author ? `Por ${post.author} · ` : ""}{formatDate(post.date)} · {post.readMinutes} min de leitura</p>
         {post.coverImage && (
           <figure className="mx-auto mt-8 max-w-3xl">
             <img src={post.coverImage} alt={post.coverAlt ?? ""} width="1200" height="675" fetchPriority="high" className="aspect-video w-full rounded-2xl object-cover" />
@@ -483,7 +509,7 @@ function PostPage() {
       </nav>
 
       {relatedPosts.length > 0 && (
-        <nav className="my-12 rounded-2xl bg-secondary p-6" aria-label="Artigos relacionados sobre pregação">
+        <nav className="my-12 rounded-2xl bg-secondary p-6" aria-label="Artigos relacionados">
           <h2 className="text-center font-serif text-2xl">{socialCopy.relatedHeading}</h2>
           <ul className="mt-4 space-y-3">
             {relatedPosts.map((related) => (
