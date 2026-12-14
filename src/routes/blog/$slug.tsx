@@ -121,7 +121,7 @@ export const Route = createFileRoute("/blog/$slug")({
 function Content({ block }: { block: Block }) {
   if (block.type === "p" && block.text.includes("Resumo em cinco linhas:")) {
     const [intro, summaryWithLabel] = block.text.split("Resumo em cinco linhas:");
-    const lines = summaryWithLabel.trim().split(/(?<=\\.)\\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ])/u);
+    const lines = summaryWithLabel.trim().split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ])/u);
     return (
       <>
         {intro.trim() && <p className="mt-5 text-left text-lg leading-relaxed whitespace-pre-line">{intro.trim()}</p>}
@@ -135,11 +135,11 @@ function Content({ block }: { block: Block }) {
     );
   }
   if (block.type === "p") {
-    const parts = block.text.split(/(\\[[^\\]]+\\]\\([^)]+\\))/g);
+    const parts = block.text.split(/(\[[^\]]+\]\([^)]+\))/g);
     return (
       <p className="mt-5 text-left text-lg leading-relaxed">
         {parts.map((part, index) => {
-          const match = part.match(/^\\[([^\\]]+)\\]\\(([^)]+)\\)$/);
+          const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
           return match ? <a key={index} href={match[2]} className="font-semibold text-primary underline underline-offset-4">{match[1]}</a> : part;
         })}
       </p>
