@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getPost, formatDate, posts, type Block } from "../../lib/posts";
 
-const siteOrigin = "https://palavra-viva-writer.lovable.app";
+const siteOrigin = "https://www.bibliavivaglobal.com";
 const courseUrl = "https://go.hotmart.com/M107871308V";
 const newCourseUrl = "https://go.hotmart.com/U81311998F";
 const newCourseSlugs = new Set([
@@ -25,7 +25,21 @@ const newCourseSlugs = new Set([
   "estudo-biblico-joao-15-videira-verdadeira",
   "estudo-biblico-atos-4-oracao-e-ousadia",
   "estudo-biblico-salmo-73-fe-em-meio-a-injustica",
+  "genesis-1-criacao-estudo-biblico",
+  "exodo-20-dez-mandamentos-explicado",
+  "lucas-15-filho-prodigo-explicado",
+  "romanos-8-espirito-vida-biblia",
+  "apocalipse-21-novos-ceus-nova-terra",
 ]);
+
+
+const chamaVivaCtaSlugs = new Set(["genesis-1-criacao-estudo-biblico","exodo-20-dez-mandamentos-explicado","lucas-15-filho-prodigo-explicado","romanos-8-espirito-vida-biblia","apocalipse-21-novos-ceus-nova-terra"]);
+const chamaVivaAffiliateDisclosure = "Confira preço e condições na página oficial. O Chama Viva pode receber comissão sem custo adicional para você.";
+const chamaVivaCta = {
+  top: { heading: "Conheça a Bíblia inteira", body: "Quer parar de ler a Bíblia em pedaços soltos e entender a história inteira, de Gênesis a Apocalipse? Conheça o caminho completo:", label: "QUERO CONHECER A BÍBLIA DE CAPA A CAPA" },
+  middle: { heading: "Entenda a história além deste tema", body: "Esse tema é só uma parte de uma história muito maior. Quem conhece a Bíblia de capa a capa enxerga o que os outros não veem:", label: "VER COMO FUNCIONA" },
+  end: { heading: "Continue sua leitura com direção", body: "Não deixe sua leitura parar no meio de novo. Comece hoje a conhecer a Bíblia inteira, livro por livro, sem se perder:", label: "COMEÇAR AGORA" },
+};
 
 const headingId = (value: string) =>
   value
@@ -59,7 +73,7 @@ export const Route = createFileRoute("/blog/$slug")({
       mainEntityOfPage: canonical,
       inLanguage: "pt-BR",
       keywords: loaderData.focusKeyword ? [loaderData.focusKeyword, ...(loaderData.secondaryKeywords ?? [])] : undefined,
-      author: { "@type": "Organization", name: "Chama Viva" },
+      author: loaderData.author ? { "@type": "Person", name: loaderData.author } : { "@type": "Organization", name: "Chama Viva" },
       publisher: { "@type": "Organization", name: "Chama Viva" },
     };
 
@@ -359,7 +373,7 @@ const defaultCta = {
   end: { heading: "Avalie esta opção com calma", body: "Consulte currículo e condições diretamente na Hotmart.", label: "Ver informações oficiais" },
 };
 function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slug: string }) {
-  const copy = (courseCtaCopy[slug] ?? defaultCta)[location];
+  const copy = chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location];
   const affiliateUrl = newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
@@ -368,7 +382,7 @@ function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slu
       <a href={affiliateUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
         {copy.label}
       </a>
-      {location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
+      {chamaVivaCtaSlugs.has(slug) ? <p className="mt-3 text-sm text-muted-foreground">{chamaVivaAffiliateDisclosure}</p> : location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
     </aside>
   );
 }
@@ -443,6 +457,20 @@ function PostPage() {
           </div>
         ))}
       </article>
+
+      {post.faqItems?.length ? (
+        <section className="my-12" aria-labelledby="faq-titulo">
+          <h2 id="faq-titulo" className="font-serif text-2xl md:text-3xl">Perguntas frequentes</h2>
+          <div className="mt-5 space-y-4">
+            {post.faqItems.map((item) => (
+              <details key={item.question} className="rounded-xl border p-5">
+                <summary className="cursor-pointer font-semibold">{item.question}</summary>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{item.answer}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      ) : null}
 
       <nav className="my-10 rounded-2xl border p-6 text-center" aria-label="Compartilhar este artigo">
         <h2 className="font-serif text-xl">{socialCopy.heading}</h2>
