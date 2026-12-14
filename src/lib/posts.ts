@@ -18,6 +18,7 @@ export type Post = {
   verse: string;
   readMinutes?: number;
   date: string;
+  author?: string;
   blocks: Block[];
   question: string;
   coverImage?: string;
