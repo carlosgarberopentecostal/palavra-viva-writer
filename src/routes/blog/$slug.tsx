@@ -1,3 +1,4 @@
+import { studyCtaCopy, studySummaries } from "../../lib/chama-viva-estudos-dezembro";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getPost, formatDate, posts, type Block } from "../../lib/posts";
 
@@ -399,8 +400,8 @@ const defaultCta = {
   end: { heading: "Avalie esta opção com calma", body: "Consulte currículo e condições diretamente na Hotmart.", label: "Ver informações oficiais" },
 };
 function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slug: string }) {
-  const copy = chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location];
-  const affiliateUrl = newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
+  const copy = studyCtaCopy[slug]?.[location] ?? (chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location]);
+  const affiliateUrl = studyCtaCopy[slug] || newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
       <p className="font-serif text-xl">{copy.heading}</p>
@@ -408,7 +409,7 @@ function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slu
       <a href={affiliateUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
         {copy.label}
       </a>
-      {chamaVivaCtaSlugs.has(slug) ? <p className="mt-3 text-sm text-muted-foreground">{chamaVivaAffiliateDisclosure}</p> : location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
+      {(studyCtaCopy[slug] || chamaVivaCtaSlugs.has(slug)) ? <p className="mt-3 text-sm text-muted-foreground">{chamaVivaAffiliateDisclosure}</p> : location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
     </aside>
   );
 }
@@ -497,6 +498,15 @@ function PostPage() {
           </div>
         </section>
       ) : null}
+
+      {studySummaries[post.slug] && (
+        <section className="my-8 rounded-xl bg-secondary p-6" aria-label="Resumo final em 5 linhas">
+          <h2 className="font-serif text-xl">Resumo final em 5 linhas</h2>
+          <ol className="mt-3 list-decimal space-y-2 pl-5">
+            {studySummaries[post.slug].map((line) => <li key={line} className="leading-relaxed">{line}</li>)}
+          </ol>
+        </section>
+      )}
 
       <nav className="my-10 rounded-2xl border p-6 text-center" aria-label="Compartilhar este artigo">
         <h2 className="font-serif text-xl">{socialCopy.heading}</h2>
