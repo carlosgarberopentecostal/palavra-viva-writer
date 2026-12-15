@@ -38,7 +38,7 @@ Escreva o artigo completo seguindo rigorosamente estas instruções sobre o tema
 
 This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://palavra-viva-writer.lovable.app
+**Live app**: https://www.bibliavivaglobal.com
 
 ## Build with Lovable
 
