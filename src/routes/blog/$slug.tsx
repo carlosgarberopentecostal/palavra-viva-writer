@@ -34,6 +34,13 @@ const newCourseSlugs = new Set([
 ]);
 
 
+const affiliateStudySlugs = new Set([
+  "salmo-23-explicado-senhor-meu-pastor",
+  "joao-3-nascer-de-novo-explicado",
+  "atos-2-pentecostes-explicado",
+  "isaias-53-servo-sofredor-explicado",
+  "genesis-22-abraao-isaque-deus-provera"
+]);
 const chamaVivaCtaSlugs = new Set(["genesis-1-criacao-estudo-biblico","exodo-20-dez-mandamentos-explicado","lucas-15-filho-prodigo-explicado","romanos-8-espirito-vida-biblia","apocalipse-21-novos-ceus-nova-terra"]);
 const chamaVivaAffiliateDisclosure = "Confira preço e condições na página oficial. O Chama Viva pode receber comissão sem custo adicional para você.";
 const chamaVivaCta = {
@@ -409,7 +416,9 @@ function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slu
       <a href={affiliateUrl} target="_blank" rel="sponsored nofollow noopener" className="mt-5 inline-flex min-h-11 items-center justify-center rounded-lg bg-primary px-6 py-3 text-center font-semibold text-primary-foreground underline-offset-4 hover:underline" aria-label={`${copy.label} (abre em nova aba)`}>
         {copy.label}
       </a>
-      {(studyCtaCopy[slug] || chamaVivaCtaSlugs.has(slug)) ? <p className="mt-3 text-sm text-muted-foreground">{chamaVivaAffiliateDisclosure}</p> : location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
+      {affiliateStudySlugs.has(slug)
+        ? location === "top" && <p className="mt-3 text-sm text-muted-foreground">Este é um link de afiliado. O Chama Viva pode receber comissão, sem custo adicional para você.</p>
+        : (studyCtaCopy[slug] || chamaVivaCtaSlugs.has(slug)) ? <p className="mt-3 text-sm text-muted-foreground">{chamaVivaAffiliateDisclosure}</p> : location === "top" && <p className="mt-3 text-sm text-muted-foreground">{(courseCtaCopy[slug] ?? defaultCta).top.disclosure}</p>}
     </aside>
   );
 }
@@ -438,6 +447,10 @@ function PostPage() {
   const pageUrl = `${siteOrigin}/blog/${post.slug}`;
   const socialCopy = shareCopyBySlug[post.slug] ?? { heading: "Compartilhe este artigo", description: "Envie este conteúdo a alguém que possa aproveitá-lo.", relatedHeading: "Continue lendo" };
   const studySummary = studySummaries[post.slug];
+  const isAffiliateStudy = affiliateStudySlugs.has(post.slug);
+  const introEndIndex = isAffiliateStudy
+    ? post.blocks.findIndex((block, index) => block.type === "p" && post.blocks.slice(0, index).filter((previous) => previous.type === "p").length === 1)
+    : -1;
 
   return (
     <main id="conteudo" className="mx-auto max-w-3xl px-5 pb-20 pt-10">
@@ -462,7 +475,7 @@ function PostPage() {
         </section>
       )}
 
-      <CourseCta location="top" slug={post.slug} />
+      {!isAffiliateStudy && <CourseCta location="top" slug={post.slug} />}
 
       {headings.length > 0 && (
         <nav className="my-10 rounded-2xl border p-6" aria-label="Neste artigo">
@@ -481,6 +494,7 @@ function PostPage() {
         {post.blocks.map((block, index) => (
           <div key={index}>
             <Content block={block} />
+            {isAffiliateStudy && index === introEndIndex && <CourseCta location="top" slug={post.slug} />}
             {index === Math.floor(post.blocks.length / 2) && <CourseCta location="middle" slug={post.slug} />}
           </div>
         ))}
@@ -501,8 +515,8 @@ function PostPage() {
       ) : null}
 
       {studySummary && (
-        <section className="my-8 rounded-xl bg-secondary p-6" aria-label="Resumo final em 5 linhas">
-          <h2 className="font-serif text-xl">Resumo final em 5 linhas</h2>
+        <section className="my-8 rounded-xl bg-secondary p-6" aria-label={isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}>
+          <h2 className="font-serif text-xl">{isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5">
             {studySummary.map((line) => <li key={line} className="leading-relaxed">{line}</li>)}
           </ol>
