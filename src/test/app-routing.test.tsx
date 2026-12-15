@@ -24,4 +24,17 @@ describe("App routing", () => {
     expect(post?.slug).toBe("estudo-biblico-livro-de-rute-rute-1");
     expect(post?.blocks.length).toBeGreaterThan(0);
   });
+
+  it("keeps Psalm 23 and Psalm 91 registered once with their study content", async () => {
+    const { posts } = await import("@/lib/posts");
+    const { studyCtaCopy, studySummaries } = await import("@/lib/chama-viva-estudos-dezembro");
+    const psalm23 = posts.filter((post) => post.slug === "salmo-23-explicado-senhor-meu-pastor");
+    const psalm91 = posts.filter((post) => post.slug === "salmo-91-explicado-abrigo-e-confianca");
+
+    expect(psalm23).toHaveLength(1);
+    expect(psalm91).toHaveLength(1);
+    expect(psalm23[0]?.faqItems).toHaveLength(10);
+    expect(studySummaries["salmo-23-explicado-senhor-meu-pastor"]).toHaveLength(5);
+    expect(Object.keys(studyCtaCopy["salmo-23-explicado-senhor-meu-pastor"] ?? {})).toEqual(["top", "middle", "end"]);
+  });
 });

@@ -385,7 +385,7 @@ export const studyPosts: Post[] = studies.map((study) => ({
   slug: study.slug,
   title: study.title,
   seoTitle: study.title,
-  focusKeyword: study.title.split(":")[0],
+  focusKeyword: study.title.split(":")[0] ?? study.title,
   description: study.description,
   category: "Estudo bíblico",
   verse: study.verse,

@@ -121,7 +121,7 @@ export const Route = createFileRoute("/blog/$slug")({
 
 function Content({ block }: { block: Block }) {
   if (block.type === "p" && block.text.includes("Resumo em cinco linhas:")) {
-    const [intro, summaryWithLabel] = block.text.split("Resumo em cinco linhas:");
+    const [intro = "", summaryWithLabel = ""] = block.text.split("Resumo em cinco linhas:");
     const lines = summaryWithLabel.trim().split(/(?<=\.)\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ])/u);
     return (
       <>
@@ -207,7 +207,7 @@ function Content({ block }: { block: Block }) {
         </section>
       );
     default:
-      return <p className="mt-5 text-left text-lg leading-relaxed">{block.text}</p>;
+      return null;
   }
 }
 
@@ -437,6 +437,7 @@ function PostPage() {
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
   const pageUrl = `${siteOrigin}/blog/${post.slug}`;
   const socialCopy = shareCopyBySlug[post.slug] ?? { heading: "Compartilhe este artigo", description: "Envie este conteúdo a alguém que possa aproveitá-lo.", relatedHeading: "Continue lendo" };
+  const studySummary = studySummaries[post.slug];
 
   return (
     <main id="conteudo" className="mx-auto max-w-3xl px-5 pb-20 pt-10">
@@ -499,11 +500,11 @@ function PostPage() {
         </section>
       ) : null}
 
-      {studySummaries[post.slug] && (
+      {studySummary && (
         <section className="my-8 rounded-xl bg-secondary p-6" aria-label="Resumo final em 5 linhas">
           <h2 className="font-serif text-xl">Resumo final em 5 linhas</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5">
-            {studySummaries[post.slug].map((line) => <li key={line} className="leading-relaxed">{line}</li>)}
+            {studySummary.map((line) => <li key={line} className="leading-relaxed">{line}</li>)}
           </ol>
         </section>
       )}
