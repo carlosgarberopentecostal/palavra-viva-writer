@@ -2,6 +2,7 @@ import { studyCtaCopy, studySummaries } from "../../lib/chama-viva-estudos-dezem
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getPost, formatDate, posts, type Block } from "../../lib/posts";
 
+// Sincronização do artefato de produção: recompilação solicitada após o commit 596d382 (sem alteração de comportamento).
 const siteOrigin = "https://www.bibliavivaglobal.com";
 const courseUrl = "https://go.hotmart.com/M107871308V";
 const newCourseUrl = "https://go.hotmart.com/U81311998F";
