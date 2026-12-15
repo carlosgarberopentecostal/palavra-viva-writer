@@ -1254,7 +1254,7 @@ export const chamaVivaTopicBatch: Post[] = [
       },
       {
         "type": "p",
-        "text": "Sitemap consultado: https://www.bibliavivaglobal.com/sitemap.xml (URLs apontam para palavra-viva-writer.lovable.app)."
+        "text": "Sitemap oficial: https://www.bibliavivaglobal.com/sitemap.xml."
       },
       {
         "type": "p",
