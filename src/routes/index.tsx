@@ -9,8 +9,18 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Chama Viva — Bíblia, pregação e vida cristã" },
       { property: "og:description", content: "Guias bíblicos de pregação, estudo das Escrituras e vida cristã pentecostal." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://www.bibliavivaglobal.com/" },
+      { name: "google-site-verification", content: "cWwrR9YrMUigR1LwffzgKqG7bLY9gt5MqKTWJQ6Rqq8" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: "https://www.bibliavivaglobal.com/" }],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Chama Viva",
+      url: "https://www.bibliavivaglobal.com/",
+      inLanguage: "pt-BR",
+    }) }],
   }),
   component: Index,
 });
