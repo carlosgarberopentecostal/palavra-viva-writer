@@ -8,8 +8,10 @@ export const Route = createFileRoute("/privacidade")({
       { property: "og:title", content: "Política de Privacidade — Chama Viva" },
       { property: "og:description", content: "Informações sobre navegação, cookies, links externos e publicidade." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://www.bibliavivaglobal.com/privacidade" },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: "https://www.bibliavivaglobal.com/privacidade" }],
   }),
   component: Privacidade,
 });
