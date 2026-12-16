@@ -8,8 +8,10 @@ export const Route = createFileRoute("/sobre")({
       { property: "og:title", content: "Sobre o Chama Viva" },
       { property: "og:description", content: "Nossa proposta e nossos critérios editoriais." },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://www.bibliavivaglobal.com/sobre" },
       { name: "twitter:card", content: "summary" },
     ],
+    links: [{ rel: "canonical", href: "https://www.bibliavivaglobal.com/sobre" }],
   }),
   component: Sobre,
 });
