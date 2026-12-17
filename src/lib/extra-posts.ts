@@ -1,5 +1,6 @@
 import { studyPosts } from "./chama-viva-estudos-dezembro";
 import type { Post } from "./posts";
+import { newBiblePosts } from "./chama-viva-estudos-16-17";
 import { chamaVivaBiblePosts } from "./chama-viva-bible-posts";
 import { newBibleStudyPosts } from "./new-bible-study-articles";
 import { preachingBatchPosts } from "./preaching-batch";
@@ -15,6 +16,7 @@ import { chamaVivaTopicBatch } from "./chama-viva-topic-batch";
 import { newSermonBatch } from "./december-sermon-batch";
 
 export const extraPosts: Post[] = [
+  ...newBiblePosts,
   ...studyPosts,
   ...chamaVivaBiblePosts,
   ...preachingBatchPosts,
