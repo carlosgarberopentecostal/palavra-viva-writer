@@ -1,3 +1,4 @@
+import { newBiblePosts, newStudySummaries } from "../../lib/chama-viva-estudos-16-17";
 import { studyCtaCopy, studySummaries } from "../../lib/chama-viva-estudos-dezembro";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { getPost, formatDate, posts, type Block } from "../../lib/posts";
@@ -35,7 +36,9 @@ const newCourseSlugs = new Set([
 ]);
 
 
+const newStudySlugs = new Set(newBiblePosts.map((post) => post.slug));
 const affiliateStudySlugs = new Set([
+  ...newStudySlugs,
   "salmo-23-explicado-senhor-meu-pastor",
   "joao-3-nascer-de-novo-explicado",
   "atos-2-pentecostes-explicado",
@@ -408,8 +411,15 @@ const defaultCta = {
   end: { heading: "Avalie esta opção com calma", body: "Consulte currículo e condições diretamente na Hotmart.", label: "Ver informações oficiais" },
 };
 function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slug: string }) {
-  const copy = studyCtaCopy[slug]?.[location] ?? (chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location]);
-  const affiliateUrl = studyCtaCopy[slug] || newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
+  const isEsbocando = affiliateStudySlugs.has(slug);
+  const topic = posts.find((post) => post.slug === slug)?.title.split(":")[0] ?? "este estudo";
+  const esbocandoCopy = {
+    top: { heading: "Quer organizar suas ideias para ensinar?", body: `Se o estudo de ${topic} deixa você com muitas anotações e dificuldade para começar, conheça a proposta do Esboçando Ideias e avalie se ela ajuda na sua preparação.`, label: "Conhecer Esboçando Ideias" },
+    middle: { heading: "Escolha seu próximo passo no estudo", body: "Depois de observar o contexto e as divisões do texto, considere estudar com um método. Veja a proposta do Esboçando Ideias e compare com sua forma de preparar mensagens.", label: "Ver a proposta do curso" },
+    end: { heading: "Confira os detalhes antes de decidir", body: "Clique para consultar o conteúdo e as condições atuais do Esboçando Ideias na Hotmart. Avalie com calma se a proposta corresponde aos seus objetivos.", label: "Conferir na Hotmart" },
+  };
+  const copy = isEsbocando ? esbocandoCopy[location] : studyCtaCopy[slug]?.[location] ?? (chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location]);
+  const affiliateUrl = isEsbocando || studyCtaCopy[slug] || newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
       <p className="font-serif text-xl">{copy.heading}</p>
@@ -447,7 +457,7 @@ function PostPage() {
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
   const pageUrl = `${siteOrigin}/blog/${post.slug}`;
   const socialCopy = shareCopyBySlug[post.slug] ?? { heading: "Compartilhe este artigo", description: "Envie este conteúdo a alguém que possa aproveitá-lo.", relatedHeading: "Continue lendo" };
-  const studySummary = studySummaries[post.slug];
+  const studySummary = newStudySummaries[post.slug] ?? studySummaries[post.slug];
   const isAffiliateStudy = affiliateStudySlugs.has(post.slug);
   const introEndIndex = isAffiliateStudy
     ? post.blocks.findIndex((block, index) => block.type === "p" && post.blocks.slice(0, index).filter((previous) => previous.type === "p").length === 1)
@@ -500,6 +510,23 @@ function PostPage() {
           </div>
         ))}
       </article>
+
+      {isAffiliateStudy && studySummary && (
+        <section className="my-10 rounded-xl border p-6" aria-labelledby="checklist-titulo">
+          <h2 id="checklist-titulo" className="font-serif text-2xl">Checklist de estudo</h2>
+          <p className="mt-2 text-muted-foreground">Depois de ler a passagem, confira se consegue explicar cada ponto.</p>
+          <ul className="mt-4 space-y-3">
+            {studySummary.map((line) => (
+              <li key={line}>
+                <label className="flex items-start gap-3 leading-relaxed">
+                  <input type="checkbox" className="mt-1.5 accent-primary" />
+                  <span>{line}</span>
+                </label>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {post.faqItems?.length ? (
         <section className="my-12" aria-labelledby="faq-titulo">
