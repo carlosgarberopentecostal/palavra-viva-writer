@@ -1,3 +1,4 @@
+import { loteDetails } from "../../lib/chama-lote-dezembro";
 import { newBiblePosts, newStudySummaries } from "../../lib/chama-viva-estudos-16-17";
 import { studyCtaCopy, studySummaries } from "../../lib/chama-viva-estudos-dezembro";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
@@ -38,6 +39,7 @@ const newCourseSlugs = new Set([
 
 const newStudySlugs = new Set(newBiblePosts.map((post) => post.slug));
 const affiliateStudySlugs = new Set([
+  ...Object.keys(loteDetails),
   ...newStudySlugs,
   "salmo-23-explicado-senhor-meu-pastor",
   "joao-3-nascer-de-novo-explicado",
@@ -418,7 +420,13 @@ function CourseCta({ location, slug }: { location: "top" | "middle" | "end"; slu
     middle: { heading: "Escolha seu próximo passo no estudo", body: "Depois de observar o contexto e as divisões do texto, considere estudar com um método. Veja a proposta do Esboçando Ideias e compare com sua forma de preparar mensagens.", label: "Ver a proposta do curso" },
     end: { heading: "Confira os detalhes antes de decidir", body: "Clique para consultar o conteúdo e as condições atuais do Esboçando Ideias na Hotmart. Avalie com calma se a proposta corresponde aos seus objetivos.", label: "Conferir na Hotmart" },
   };
-  const copy = isEsbocando ? esbocandoCopy[location] : studyCtaCopy[slug]?.[location] ?? (chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location]);
+  const position = location === "top" ? 0 : location === "middle" ? 1 : 2;
+  const loteCopy = loteDetails[slug] ? {
+    heading: ["Prepare-se para ensinar a passagem", "Organize sua exposição bíblica", "Continue preparando mensagens"][position],
+    body: loteDetails[slug].ctas[position],
+    label: ["Conhecer os esboços", "Explorar Esboçando Ideias", "Consultar o material na Hotmart"][position],
+  } : undefined;
+  const copy = loteCopy ?? (isEsbocando ? esbocandoCopy[location] : studyCtaCopy[slug]?.[location] ?? (chamaVivaCtaSlugs.has(slug) ? chamaVivaCta[location] : (courseCtaCopy[slug] ?? defaultCta)[location]));
   const affiliateUrl = isEsbocando || studyCtaCopy[slug] || newCourseSlugs.has(slug) ? newCourseUrl : courseUrl;
   return (
     <aside className={`my-10 rounded-2xl border border-primary/30 bg-secondary p-6 text-center ${location === "top" ? "mt-8" : ""}`} aria-label="Formação recomendada">
@@ -457,7 +465,7 @@ function PostPage() {
   const relatedPosts = posts.filter((candidate) => candidate.slug !== post.slug && candidate.category === post.category).slice(0, 3);
   const pageUrl = `${siteOrigin}/blog/${post.slug}`;
   const socialCopy = shareCopyBySlug[post.slug] ?? { heading: "Compartilhe este artigo", description: "Envie este conteúdo a alguém que possa aproveitá-lo.", relatedHeading: "Continue lendo" };
-  const studySummary = newStudySummaries[post.slug] ?? studySummaries[post.slug];
+  const studySummary = loteDetails[post.slug]?.summary ?? newStudySummaries[post.slug] ?? studySummaries[post.slug];
   const isAffiliateStudy = affiliateStudySlugs.has(post.slug);
   const introEndIndex = isAffiliateStudy
     ? post.blocks.findIndex((block, index) => block.type === "p" && post.blocks.slice(0, index).filter((previous) => previous.type === "p").length === 1)
@@ -516,7 +524,7 @@ function PostPage() {
           <h2 id="checklist-titulo" className="font-serif text-2xl">Checklist de estudo</h2>
           <p className="mt-2 text-muted-foreground">Depois de ler a passagem, confira se consegue explicar cada ponto.</p>
           <ul className="mt-4 space-y-3">
-            {studySummary.map((line) => (
+            {(loteDetails[post.slug]?.checklist ?? studySummary).map((line) => (
               <li key={line}>
                 <label className="flex items-start gap-3 leading-relaxed">
                   <input type="checkbox" className="mt-1.5 accent-primary" />
@@ -543,8 +551,8 @@ function PostPage() {
       ) : null}
 
       {studySummary && (
-        <section className="my-8 rounded-xl bg-secondary p-6" aria-label={isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}>
-          <h2 className="font-serif text-xl">{isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}</h2>
+        <section className="my-8 rounded-xl bg-secondary p-6" aria-label={loteDetails[post.slug] ? "Resumo final em 5 linhas" : isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}>
+          <h2 className="font-serif text-xl">{loteDetails[post.slug] ? "Resumo final em 5 linhas" : isAffiliateStudy ? "Resumo final" : "Resumo final em 5 linhas"}</h2>
           <ol className="mt-3 list-decimal space-y-2 pl-5">
             {studySummary.map((line) => <li key={line} className="leading-relaxed">{line}</li>)}
           </ol>
