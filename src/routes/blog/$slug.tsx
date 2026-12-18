@@ -527,7 +527,7 @@ function PostPage() {
             {(loteDetails[post.slug]?.checklist ?? studySummary).map((line) => (
               <li key={line}>
                 <label className="flex items-start gap-3 leading-relaxed">
-                  <input type="checkbox" className="mt-1.5 accent-primary" />
+                  <input type="checkbox" defaultChecked={post.slug === "salmo-121-explicado-socorro-vem-do-senhor"} className="mt-1.5 accent-primary" />
                   <span>{line}</span>
                 </label>
               </li>

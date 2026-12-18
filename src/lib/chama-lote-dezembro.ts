@@ -8,6 +8,118 @@ type Entry = {
 
 const entries: Entry[] = [
 {
+  "slug": "salmo-121-explicado-socorro-vem-do-senhor",
+  "title": "Salmo 121 explicado: o meu socorro vem do Senhor",
+  "description": "Estude os oito versículos do Salmo 121 e compreenda o socorro do Senhor, o cuidado do Guardião de Israel e a promessa de guardar a saída e a entrada.",
+  "verse": "Salmo 121",
+  "keyword": "Salmo 121 explicado",
+  "answer": "O Salmo 121 ensina que o socorro vem do Senhor, Criador do céu e da terra. O poema descreve Deus como o Guardião atento de Israel, que não dorme e acompanha a saída e a entrada do seu povo. É um cântico de confiança para quem caminha e precisa lembrar de onde vem a sua ajuda.",
+  "sections": [
+    [
+      "O contexto do Cântico dos Degraus",
+      "O título do Salmo 121 o identifica como um Cântico de Romagem ou dos Degraus, conforme a tradução. Ele integra a coleção dos Salmos 120 a 134. Esses poemas são frequentemente relacionados às peregrinações a Jerusalém. O título, porém, não informa uma ocasião específica para a composição deste salmo nem identifica seu autor.\n\nA imagem de alguém que levanta os olhos para os montes combina com a experiência de uma viagem. Para os antigos israelitas, caminhos por regiões montanhosas envolviam esforço e incerteza. O poema conduz o leitor da pergunta sobre a origem do auxílio à confiança no Senhor. Leia os oito versículos de uma vez e observe a mudança entre a voz que pergunta no início e as palavras de cuidado dirigidas ao viajante nos versos seguintes."
+    ],
+    [
+      "Versículo 1: elevo os olhos para os montes",
+      "O salmista começa olhando para os montes e perguntando de onde virá seu socorro. A pergunta dá voz à necessidade humana de ajuda. Os montes fazem parte da paisagem contemplada, mas o verso seguinte identifica a origem do socorro. Evite atribuir um significado secreto a cada monte ou afirmar que o poeta descreve um perigo específico que o texto não menciona.\n\nNa vida diária, a pergunta pode acompanhar uma decisão difícil, uma viagem ou uma preocupação familiar. Nomear a necessidade diante de Deus é um começo honesto para a oração. Quem ensina este verso pode convidar a turma a observar a pergunta antes de antecipar a resposta."
+    ],
+    [
+      "Versículo 2: o socorro vem do Senhor",
+      "A resposta aponta para o Senhor, que fez o céu e a terra. A referência à criação amplia a perspectiva do leitor. Aquele a quem o salmista recorre tem autoridade sobre a criação inteira. O auxílio é associado ao Deus de Israel, cuja fidelidade o povo conhece pela história de sua relação com ele.\n\nO verso não oferece uma previsão detalhada de como cada pedido será atendido. Ele confessa em quem está depositada a confiança. Ao orar, apresente a situação concreta e peça sabedoria para reconhecer os recursos e as pessoas que podem ajudar. A fé no Criador pode caminhar junto com decisões prudentes e apoio da comunidade."
+    ],
+    [
+      "Versículo 3: o pé e o cuidado do Guardião",
+      "A imagem do pé que pode escorregar retoma a experiência de caminhar. O texto fala do cuidado daquele que guarda o fiel e permanece atento. Algumas traduções apresentam o início como uma súplica e outras como uma declaração de confiança. Em ambas, o foco está no cuidado divino ao longo do caminho.\n\nUm passo inseguro ajuda a compreender a imagem. A pessoa precisa de atenção justamente onde pode perder o apoio. O salmo não autoriza concluir que uma queda física revele falta de fé. Ao aplicar o verso, ore por proteção e incentive atitudes de segurança adequadas à situação."
+    ],
+    [
+      "Versículo 4: o guarda de Israel não dorme",
+      "O verso amplia o olhar da pessoa para Israel. A afirmação de que o Guardião de Israel não cochila nem dorme descreve sua vigilância contínua. Pessoas que cuidam umas das outras precisam descansar. O poeta utiliza essa diferença para confessar a atenção constante do Senhor.\n\nO nome Israel lembra que a confiança do viajante pertence à história de um povo. A fé pessoal encontra lugar na memória comunitária. Uma igreja pode ler esse verso em oração por pessoas que trabalham em turnos, cuidam de familiares ou atravessam noites difíceis. Ofereça companhia e ajuda prática a quem precisa descansar."
+    ],
+    [
+      "Versículo 5: o Senhor é a tua sombra",
+      "O Senhor é apresentado como guarda e sombra à direita do fiel. Em regiões de sol intenso, a sombra oferece proteção e descanso. A imagem comunica proximidade. A menção à direita situa o cuidado de Deus junto à pessoa que caminha.\n\nA poesia usa uma experiência corporal simples para falar de confiança. Pense na diferença entre percorrer um trecho exposto ao sol e encontrar sombra. Essa imagem pode orientar uma oração curta durante uma jornada cansativa. Na pregação, preserve o sentido da figura e evite transformá-la em uma garantia de conforto permanente."
+    ],
+    [
+      "Versículo 6: de dia e de noite",
+      "O sol de dia e a lua de noite formam um par que abrange o ciclo inteiro. O poeta expressa a continuidade do cuidado divino por meio das referências celestes. A proteção descrita acompanha o caminho durante o dia e durante a noite.\n\nA menção à lua pode gerar dúvidas. O verso não pede que o leitor atribua poder maligno ao astro. A linguagem poética une os dois períodos para reforçar o alcance do cuidado de Deus. Ao ensinar, explique a estrutura do par e convide a turma a lembrar que pode orar em qualquer horário."
+    ],
+    [
+      "Versículo 7: guardará a tua vida",
+      "O Senhor é invocado como aquele que guarda de todo mal e guarda a vida. A repetição do verbo dá força ao encerramento do poema. A palavra traduzida como vida ou alma pode apontar para a pessoa viva em sua existência. Leia a frase dentro do conjunto do salmo, que anuncia a confiança no cuidado do Senhor.\n\nCristãos também enfrentam perdas, enfermidades e perseguições. A leitura pastoral precisa acolher essa realidade e evitar culpar quem sofre. O verso sustenta a oração de confiança e a esperança em Deus. Diante de um perigo concreto, buscar proteção e assistência é uma resposta responsável."
+    ],
+    [
+      "Versículo 8: a saída e a entrada",
+      "A saída e a entrada descrevem movimentos cotidianos e podem abranger a vida em seus diferentes caminhos. O verso termina com uma expressão de duração que se estende do presente ao futuro. O cuidado do Senhor acompanha o fiel quando parte e quando retorna.\n\nUma família pode usar esse versículo para orar antes de uma viagem, lembrando também de quem fica em casa. A oração pode incluir planejamento de rota, descanso e atenção às condições do caminho. O salmo convida a confiar no Senhor ao longo da vida, inclusive nos movimentos comuns que passam despercebidos."
+    ],
+    [
+      "Aplicação prática para a oração e a pregação",
+      "Leia o salmo em voz alta e registre três movimentos. Primeiro, a pergunta e a resposta sobre a origem do socorro nos versos 1 e 2. Depois, a vigilância e a proximidade do Guardião nos versos 3 a 6. Por fim, o cuidado com a vida e os caminhos nos versos 7 e 8. Essa divisão acompanha a progressão do poema e pode servir de base a um esboço.\n\nNa tradição pentecostal, a leitura bíblica pode ser acompanhada de oração e da busca pela direção do Espírito Santo. Ao preparar uma mensagem, explique cada imagem antes de apresentar uma aplicação. Uma ideia central possível é que o Senhor, Criador e Guardião de Israel, merece a confiança de quem percorre seus caminhos.\n\nEscolha uma preocupação concreta e ore por ela. Pergunte também a alguém de confiança que apoio seria útil. Em uma reunião da igreja, ofereça espaço para pedidos voluntários e preserve a privacidade de quem prefere não compartilhar. Uma visita combinada, uma carona segura ou ajuda com uma tarefa podem expressar cuidado comunitário.\n\nPara concluir o estudo, releia o verso 2 e o verso 8. Observe como a resposta sobre a origem do socorro encontra a imagem dos caminhos no final. Quem ensina pode convidar os ouvintes a formular uma oração com suas próprias palavras, respeitando o tempo de cada pessoa."
+    ]
+  ],
+  "faq": [
+    [
+      "Qual é a mensagem principal do Salmo 121?",
+      "O socorro vem do Senhor, Criador do céu e da terra. O salmo apresenta seu cuidado contínuo com o povo e com os caminhos de cada pessoa."
+    ],
+    [
+      "Quem escreveu o Salmo 121?",
+      "O título o chama de Cântico de Romagem ou dos Degraus. Não identifica um autor individual."
+    ],
+    [
+      "O que significa elevar os olhos para os montes?",
+      "A imagem introduz a pergunta sobre a origem do auxílio. O verso seguinte aponta para o Senhor como fonte do socorro."
+    ],
+    [
+      "O que significa o meu socorro vem do Senhor?",
+      "A frase confessa confiança no Senhor, cuja autoridade é expressa pela referência à criação do céu e da terra."
+    ],
+    [
+      "Por que Deus não dorme no Salmo 121?",
+      "A imagem comunica a vigilância contínua do Guardião de Israel."
+    ],
+    [
+      "O que significa Deus ser a nossa sombra?",
+      "A sombra evoca proteção diante do sol e sugere proximidade no caminho."
+    ],
+    [
+      "O que representam o sol e a lua?",
+      "O par abrange dia e noite e reforça poeticamente a continuidade do cuidado divino."
+    ],
+    [
+      "O Salmo 121 promete uma vida sem sofrimento?",
+      "O poema confessa o cuidado de Deus. Sua aplicação deve acolher a realidade do sofrimento e a necessidade de ajuda concreta."
+    ],
+    [
+      "O que significa guardar a saída e a entrada?",
+      "A expressão abrange os caminhos e movimentos da vida, desde o presente e ao longo do futuro."
+    ],
+    [
+      "Como montar uma pregação sobre o Salmo 121?",
+      "Organize a exposição em três partes, o socorro do Criador, a vigilância do Guardião e o cuidado com os caminhos. Explique o texto e proponha uma aplicação responsável."
+    ]
+  ],
+  "checklist": [
+    "Li os oito versículos no contexto dos Cânticos de Romagem.",
+    "Identifiquei a pergunta do verso 1 e a resposta do verso 2.",
+    "Expliquei as imagens do pé, da sombra e do dia e da noite.",
+    "Reconheci o cuidado com a saída e a entrada nos versos finais.",
+    "Preparei uma aplicação prática e uma oração coerentes com o salmo."
+  ],
+  "summary": [
+    "O Salmo 121 apresenta o Senhor como fonte do socorro.",
+    "O Criador é o Guardião atento de Israel.",
+    "A sombra comunica proximidade e proteção.",
+    "O cuidado divino é confessado de dia e de noite.",
+    "A saída e a entrada convidam à confiança ao longo da vida."
+  ],
+  "ctas": [
+    "Prepare sua leitura do Salmo 121 com mais organização. Conheça o Esboçando Ideias e avalie os recursos para seu estudo.",
+    "Ao dividir o salmo em três movimentos, consulte a proposta do Esboçando Ideias para apoiar sua preparação.",
+    "Quer explorar mais possibilidades para ensinar esta passagem? Confira o material e as condições atuais do Esboçando Ideias na Hotmart."
+  ],
+  "question": "Qual imagem do Salmo 121 ajuda você a expressar sua oração hoje?"
+},
+{
   slug: "salmo-46-explicado-deus-nosso-refugio",
   title: "Salmo 46 explicado: encontre esperança em Deus, nosso refúgio e fortaleza",
   description: "Entenda o Salmo 46 em contexto e reflita sobre o refúgio de Deus, o rio da cidade e o convite à quietude em meio à angústia.",
