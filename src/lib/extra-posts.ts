@@ -1720,11 +1720,11 @@ const lote17Studies = [
   },
 ];
 const lote17Covers: Record<string, string> = {
-  "salmo-37-explicado-entrega-teu-caminho": "/images/biblia-campo-aberto.jpg",
-  "salmo-20-explicado-dia-da-angustia": "/images/biblia-ceu-amanhecer.jpg",
-  "isaias-41-explicado-nao-temas-eu-te-ajudo": "/images/biblia-montanha-amanhecer.jpg",
-  "mateus-7-explicado-casa-sobre-a-rocha": "/images/biblia-pedra-caminho.jpg",
-  "lucas-18-explicado-oracao-sem-desanimar": "/images/biblia-oracao-maos.jpg",
+  "salmo-37-explicado-entrega-teu-caminho": "/images/biblia-aberta-luz.jpg",
+  "salmo-20-explicado-dia-da-angustia": "/images/biblia-aberta-luz.jpg",
+  "isaias-41-explicado-nao-temas-eu-te-ajudo": "/images/biblia-aberta-luz.jpg",
+  "mateus-7-explicado-casa-sobre-a-rocha": "/images/biblia-aberta-luz.jpg",
+  "lucas-18-explicado-oracao-sem-desanimar": "/images/biblia-aberta-luz.jpg",
 };
 export const chamaLote17Posts: Post[] = lote17Studies.map((a) => ({
   slug: a.slug,
