@@ -15,7 +15,6 @@ import { bibleStudyBatch } from "./bible-study-batch";
 import { bibleComprehensionPosts } from "./bible-comprehension-batch";
 import { chamaVivaTopicBatch } from "./chama-viva-topic-batch";
 import { newSermonBatch } from "./december-sermon-batch";
-import { chamaLote17Posts } from "./chama-viva-lote17-artigos";
 
 export const extraPosts: Post[] = [
   ...newBiblePosts,
