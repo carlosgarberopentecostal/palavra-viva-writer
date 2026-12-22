@@ -22,7 +22,7 @@ export const extraPosts: Post[] = [
   ...chamaVivaBiblePosts,
   ...preachingBatchPosts,
   ...newBibleStudyPosts,
-  ...chamaLote17Posts,
+
   {
     slug: "como-preparar-pregacao-evangelistica-apelo-biblico",
     title: "Como preparar uma pregação evangelística com apelo bíblico e acolhedor",
