@@ -1742,7 +1742,7 @@ export const chamaLote17Posts: Post[] = lote17Studies.map((a) => ({
   blocks: a.body.map((line) =>
     line.startsWith("## ") ? { type: "h2" as const, text: line.slice(3) } : { type: "p" as const, text: line },
   ),
-  faqItems: a.faq.map(([question, answer]) => ({ question, answer })),
+  faqItems: a.faq.map(([question, answer]) => ({ question: question ?? "", answer: answer ?? "" })),
 }));
 extraPosts.push(...chamaLote17Posts);
 
@@ -2326,7 +2326,7 @@ export const chamaLote18Posts: Post[] = lote18Studies.map((a): Post => ({
       ? { type: "h2" as const, text: line.replace(/^##\s+/, "") }
       : { type: "p" as const, text: line },
   ),
-  faqItems: a.faq.map(([question, answer]) => ({ question, answer })),
+  faqItems: a.faq.map(([question, answer]) => ({ question: question ?? "", answer: answer ?? "" })),
 }));
 
 extraPosts.push(...chamaLote18Posts);
