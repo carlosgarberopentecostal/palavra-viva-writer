@@ -50,6 +50,11 @@ const affiliateStudySlugs = new Set([
   "isaias-41-explicado-nao-temas-eu-te-ajudo",
   "mateus-7-explicado-casa-sobre-a-rocha",
   "lucas-18-explicado-oracao-sem-desanimar",
+  "salmo-139-explicado-deus-me-conhece",
+  "isaias-43-explicado-eis-que-faco-coisa-nova",
+  "joao-10-explicado-bom-pastor",
+  "jeremias-29-explicado-planos-de-paz",
+  "salmo-19-explicado-ceus-declaram-gloria",
 ]);
 const chamaVivaCtaSlugs = new Set([
   "genesis-1-criacao-estudo-biblico",
