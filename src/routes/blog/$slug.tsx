@@ -95,6 +95,26 @@ export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
     const post = getPost(params.slug);
     if (!post) throw notFound();
+
+    [
+      "lucas-2-explicado-nascimento-de-jesus",
+      "isaias-9-explicado-menino-nos-nasceu",
+      "joao-1-explicado-verbo-se-fez-carne",
+      "mateus-2-explicado-magos-estrela-belem",
+      "salmo-100-explicado-entrai-com-gratidao",
+      "salmo-139-explicado-deus-me-conhece",
+      "isaias-43-explicado-eis-que-faco-coisa-nova",
+      "joao-10-explicado-bom-pastor",
+      "jeremias-29-explicado-planos-de-paz",
+      "salmo-19-explicado-ceus-declaram-gloria",
+    ].forEach((slug) => newCourseSlugs.add(slug));
+    [
+      "lucas-2-explicado-nascimento-de-jesus",
+      "isaias-9-explicado-menino-nos-nasceu",
+      "joao-1-explicado-verbo-se-fez-carne",
+      "mateus-2-explicado-magos-estrela-belem",
+      "salmo-100-explicado-entrai-com-gratidao",
+    ].forEach((slug) => affiliateStudySlugs.add(slug));
     return post;
   },
   head: ({ loaderData }) => {
