@@ -3366,7 +3366,15 @@ const chamaLote20Posts: Post[] = lote20Studies.map((study) => ({
   date: "2026-12-25",
   coverImage: lote20Covers[study.slug] ?? "/images/biblia-aberta-luz.jpg",
   coverAlt: study.title,
-  blocks: study.body,
-  faqItems: study.faq.map(([q, a]) => ({ q, a })),
+  blocks: study.body.flatMap((line) =>
+    line
+      .split("\n")
+      .map((part) =>
+        part.startsWith("## ")
+          ? { type: "h2" as const, text: part.replace(/^##\s+/, "") }
+          : { type: "p" as const, text: part },
+      ),
+  ),
+  faqItems: study.faq.map(([question, answer]) => ({ question: question ?? "", answer: answer ?? "" })),
 }));
 extraPosts.push(...chamaLote20Posts);
