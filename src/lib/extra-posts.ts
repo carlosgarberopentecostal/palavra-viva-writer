@@ -3348,10 +3348,10 @@ const lote20Studies = [
 
 const lote20Covers: Record<string, string> = {
   "salmo-1-explicado-arvore-plantada-junto-as-aguas": "/images/estudo-contexto-capa.svg",
-  "salmo-63-explicado-minha-alma-tem-sede-de-deus": "/images/estudo-meditacao-capa.svg",
-  "isaias-54-explicado-nenhuma-arma-prosperara": "/images/estudo-esperanca-capa.svg",
-  "romanos-12-explicado-mente-renovada-sacrificio-vivo": "/images/estudo-aplicacao-capa.svg",
-  "salmo-90-explicado-ensina-nos-a-contar-os-dias": "/images/estudo-tempo-capa.svg",
+  "salmo-63-explicado-minha-alma-tem-sede-de-deus": "/images/estudo-contexto-capa.svg",
+  "isaias-54-explicado-nenhuma-arma-prosperara": "/images/estudo-contexto-capa.svg",
+  "romanos-12-explicado-mente-renovada-sacrificio-vivo": "/images/estudo-contexto-capa.svg",
+  "salmo-90-explicado-ensina-nos-a-contar-os-dias": "/images/estudo-contexto-capa.svg",
 };
 const chamaLote20Posts: Post[] = lote20Studies.map((study) => ({
   slug: study.slug,
