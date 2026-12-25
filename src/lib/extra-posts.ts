@@ -3345,29 +3345,28 @@ const lote20Studies = [
     ],
   },
 ];
+
 const lote20Covers: Record<string, string> = {
-  "salmo-1-explicado-arvore-plantada-junto-as-aguas":
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80",
-  "salmo-63-explicado-minha-alma-tem-sede-de-deus":
-    "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1600&q=80",
-  "isaias-54-explicado-nenhuma-arma-prosperara":
-    "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80",
-  "romanos-12-explicado-mente-renovada-sacrificio-vivo":
-    "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1600&q=80",
-  "salmo-90-explicado-ensina-nos-a-contar-os-dias":
-    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=80",
+  "salmo-1-explicado-arvore-plantada-junto-as-aguas": "/images/estudo-contexto-capa.svg",
+  "salmo-63-explicado-minha-alma-tem-sede-de-deus": "/images/estudo-meditacao-capa.svg",
+  "isaias-54-explicado-nenhuma-arma-prosperara": "/images/estudo-esperanca-capa.svg",
+  "romanos-12-explicado-mente-renovada-sacrificio-vivo": "/images/estudo-aplicacao-capa.svg",
+  "salmo-90-explicado-ensina-nos-a-contar-os-dias": "/images/estudo-tempo-capa.svg",
 };
-const chamaLote20Posts: BlogPost[] = lote20Studies.map((study) => ({
+const chamaLote20Posts: Post[] = lote20Studies.map((study) => ({
   slug: study.slug,
   title: study.title,
+  seoTitle: study.title,
   description: study.description,
-  date: "2026-12-25",
-  readingTime: `${Math.max(5, Math.round(study.body.join(" ").split(/\\s+/).length / 210))} min de leitura`,
-  cover: lote20Covers[study.slug],
-  coverAlt: study.title,
-  verse: study.verse,
+  question: study.title,
   quickAnswer: study.quickAnswer,
-  content: study.body.join("\n\n"),
-  faqs: study.faq.map(([question, answer]) => ({ question, answer })),
+  category: "Estudos Bíblicos",
+  verse: study.verse,
+  readMinutes: Math.max(5, Math.round(study.body.join(" ").split(/\\s+/).length / 210)),
+  date: "2026-12-25",
+  coverImage: lote20Covers[study.slug] ?? "/images/biblia-aberta-luz.jpg",
+  coverAlt: study.title,
+  blocks: study.body,
+  faqItems: study.faq.map(([q, a]) => ({ q, a })),
 }));
 extraPosts.push(...chamaLote20Posts);
