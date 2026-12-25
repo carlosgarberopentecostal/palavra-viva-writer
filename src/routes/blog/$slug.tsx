@@ -1507,3 +1507,18 @@ function PostPage() {
   "mateus-2-explicado-magos-estrela-belem",
   "salmo-100-explicado-entrai-com-gratidao",
 ].forEach((slug) => affiliateStudySlugs.add(slug));
+
+[
+  "salmo-1-explicado-arvore-plantada-junto-as-aguas",
+  "salmo-63-explicado-minha-alma-tem-sede-de-deus",
+  "isaias-54-explicado-nenhuma-arma-prosperara",
+  "romanos-12-explicado-mente-renovada-sacrificio-vivo",
+  "salmo-90-explicado-ensina-nos-a-contar-os-dias",
+].forEach((slug) => newCourseSlugs.add(slug));
+[
+  "salmo-1-explicado-arvore-plantada-junto-as-aguas",
+  "salmo-63-explicado-minha-alma-tem-sede-de-deus",
+  "isaias-54-explicado-nenhuma-arma-prosperara",
+  "romanos-12-explicado-mente-renovada-sacrificio-vivo",
+  "salmo-90-explicado-ensina-nos-a-contar-os-dias",
+].forEach((slug) => affiliateStudySlugs.add(slug));
