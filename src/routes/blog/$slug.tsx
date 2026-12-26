@@ -1522,3 +1522,17 @@ function PostPage() {
   "romanos-12-explicado-mente-renovada-sacrificio-vivo",
   "salmo-90-explicado-ensina-nos-a-contar-os-dias",
 ].forEach((slug) => affiliateStudySlugs.add(slug));
+[
+  "salmo-8-explicado-quem-e-o-homem",
+  "salmo-24-explicado-rei-da-gloria",
+  "salmo-84-explicado-anelo-pelos-atrios",
+  "isaias-61-explicado-ungido-para-curar-coracoes",
+  "lucas-7-explicado-muito-foi-perdoado",
+].forEach((slug) => newCourseSlugs.add(slug));
+[
+  "salmo-8-explicado-quem-e-o-homem",
+  "salmo-24-explicado-rei-da-gloria",
+  "salmo-84-explicado-anelo-pelos-atrios",
+  "isaias-61-explicado-ungido-para-curar-coracoes",
+  "lucas-7-explicado-muito-foi-perdoado",
+].forEach((slug) => affiliateStudySlugs.add(slug));
