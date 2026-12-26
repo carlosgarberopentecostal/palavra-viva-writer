@@ -3917,3 +3917,18 @@ const chamaLote21Posts: Post[] = lote21Studies.map((study) => ({
   ],
 }));
 extraPosts.push(...chamaLote21Posts);
+
+chamaLote21Posts.forEach((post, index) => {
+  const study = lote21Studies[index];
+  post.blocks = study.body.flatMap((line) =>
+    line
+      .split("\n")
+      .map((part) =>
+        part.startsWith("## ")
+          ? { type: "h2" as const, text: part.replace(/^##\s+/, "") }
+          : { type: "p" as const, text: part },
+      ),
+  );
+  post.faqItems = study.faq.map(([question, answer]) => ({ question: question ?? "", answer: answer ?? "" }));
+  post.coverImage = "/images/estudo-contexto-capa.svg";
+});
