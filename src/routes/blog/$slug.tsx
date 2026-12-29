@@ -1536,3 +1536,15 @@ function PostPage() {
   "isaias-61-explicado-ungido-para-curar-coracoes",
   "lucas-7-explicado-muito-foi-perdoado",
 ].forEach((slug) => affiliateStudySlugs.add(slug));
+
+// Lote 22 (29/12/2026): novos estudos com o novo curso e link de afiliado confirmado.
+[
+  "salmo-40-explicado-esperei-pacientemente-no-senhor",
+  "salmo-103-explicado-bendize-alma-minha-ao-senhor",
+  "salmo-130-explicado-das-profundezas-clamo",
+  "isaias-26-explicado-mente-firme-em-paz",
+  "mateus-28-explicado-ressurreicao-ide-fazei-discipulos",
+].forEach((slug) => {
+  newCourseSlugs.add(slug);
+  affiliateStudySlugs.add(slug);
+});
