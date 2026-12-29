@@ -4474,3 +4474,8 @@ lote22Studies.forEach((s) => {
   );
   p.faqItems = s.faq.map((f: any) => ({ q: f.q, a: f.a }));
 });
+
+lote22Studies.forEach((s) => {
+  const p: any = extraPosts.find((x: any) => x.slug === s.slug);
+  if (p) p.faqItems = s.faq.map((f: any) => ({ question: f.q, answer: f.a }));
+});
