@@ -4456,3 +4456,21 @@ lote22Studies.forEach((s) => {
     faq: s.faq,
   });
 });
+
+// Correção lote 22: normaliza os posts para o schema Post (mesmo do lote 21).
+lote22Studies.forEach((s) => {
+  const p: any = extraPosts.find((x: any) => x.slug === s.slug);
+  if (!p) return;
+  p.seoTitle = s.title;
+  p.category = "Estudo Bíblico";
+  p.verse = s.verse.split(" — ")[0];
+  p.readMinutes = 9;
+  p.question = s.description;
+  p.coverImage = "/images/estudo-contexto-capa.svg";
+  p.coverAlt = s.title;
+  p.quickAnswer = s.quickAnswer;
+  p.blocks = s.body.map((t: string) =>
+    t.startsWith("## ") ? { type: "h2", text: t.slice(3) } : { type: "p", text: t },
+  );
+  p.faqItems = s.faq.map((f: any) => ({ q: f.q, a: f.a }));
+});
