@@ -1548,3 +1548,14 @@ function PostPage() {
   newCourseSlugs.add(slug);
   affiliateStudySlugs.add(slug);
 });
+
+[
+  "salmo-125-explicado-como-monte-siao-nao-se-abala",
+  "salmo-112-explicado-nao-temera-mas-noticias",
+  "salmo-16-explicado-nao-serei-abalado-alegria",
+  "romanos-15-explicado-deus-da-esperanca",
+  "lamentacoes-3-explicado-misericordias-se-renovam",
+].forEach((slug) => {
+  newCourseSlugs.add(slug);
+  affiliateStudySlugs.add(slug);
+});
