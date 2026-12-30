@@ -4479,3 +4479,29 @@ lote22Studies.forEach((s) => {
   const p: any = extraPosts.find((x: any) => x.slug === s.slug);
   if (p) p.faqItems = s.faq.map((f: any) => ({ question: f.q, answer: f.a }));
 });
+import { chamaLote23 } from "../data/chama-lote23-2026-12-30-compacto";
+chamaLote23.forEach((s: any) => {
+  extraPosts.push({
+    slug: s.slug,
+    title: s.title,
+    seoTitle: s.title,
+    description: s.description,
+    question: s.description,
+    quickAnswer: s.quickAnswer,
+    category: "Estudo Bíblico",
+    verse: s.verse.split(" — ")[0],
+    readMinutes: 9,
+    date: "2026-12-30",
+    cover: "/images/estudo-contexto-capa.svg",
+    coverImage: "/images/estudo-contexto-capa.svg",
+    coverAlt: s.title,
+    image: "/images/estudo-contexto-capa.svg",
+    body: s.body,
+    cta: s.cta,
+    blocks: s.body.map((t: string) =>
+      t.startsWith("## ") ? { type: "h2", text: t.slice(3) } : { type: "p", text: t },
+    ),
+    faq: s.faq,
+    faqItems: s.faq.map((f: any) => ({ question: f[0], answer: f[1] })),
+  } as any);
+});
