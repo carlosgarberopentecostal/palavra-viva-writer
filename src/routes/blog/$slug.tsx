@@ -1559,3 +1559,15 @@ function PostPage() {
   newCourseSlugs.add(slug);
   affiliateStudySlugs.add(slug);
 });
+
+// Lote 24 (31/12/2026): estudos novos com curso U81311998F.
+[
+  "salmo-62-explicado-so-em-deus-descansa-minha-alma",
+  "salmo-118-explicado-este-e-o-dia-que-o-senhor-fez",
+  "salmo-147-explicado-sara-os-quebrantados-de-coracao",
+  "isaias-55-explicado-vinde-as-aguas-palavra-nao-volta-vazia",
+  "joao-16-explicado-no-mundo-tereis-aflicoes-tende-bom-animo",
+].forEach((s) => {
+  newCourseSlugs.add(s);
+  affiliateStudySlugs.add(s);
+});
