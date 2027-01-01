@@ -1571,3 +1571,16 @@ function PostPage() {
   newCourseSlugs.add(s);
   affiliateStudySlugs.add(s);
 });
+
+
+// Lote 25 (01/01/2027): estudos novos com curso U81311998F.
+[
+  "salmo-65-explicado-coroas-o-ano-com-a-tua-bondade",
+  "filipenses-3-explicado-esquecendo-o-passado-prossigo-para-o-alvo",
+  "salmo-4-explicado-em-paz-me-deito-e-durmo",
+  "2-corintios-5-explicado-nova-criatura-coisas-velhas-passaram",
+  "habacuque-3-explicado-ainda-que-a-figueira-nao-floresca",
+].forEach((s) => {
+  newCourseSlugs.add(s);
+  affiliateStudySlugs.add(s);
+});
