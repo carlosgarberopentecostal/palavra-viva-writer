@@ -2867,6 +2867,76 @@ export const chamaLote19Posts: Post[] = lote19Studies.map((a): Post => ({
   faqItems: a.faq.map(([question, answer]) => ({ question: question ?? "", answer: answer ?? "" })),
 }));
 extraPosts.push(...chamaLote19Posts);
+{
+  const p = extraPosts.find((x) => x.slug === "isaias-9-explicado-menino-nos-nasceu");
+  if (p) {
+    p.date = "2027-01-02";
+    p.readMinutes = Math.max(p.readMinutes, 9);
+    p.blocks.splice(
+      1,
+      0,
+      { type: "h2" as const, text: "Resposta direta: o que Isaías 9 anuncia?" },
+      {
+        type: "p" as const,
+        text: "Isaías 9 anuncia que, em meio às trevas da invasão assíria, Deus faria nascer um Rei da linhagem de Davi cuja luz alcançaria a Galileia. O menino de Isaías 9:6 é apresentado como Maravilhoso Conselheiro, Deus Forte, Pai da Eternidade e Príncipe da Paz — títulos que o Novo Testamento aplica a Jesus, cujo ministério começou justamente na Galileia (Mateus 4:12-16).",
+      },
+      { type: "h2" as const, text: "Tabela-resumo de Isaías 9 versículo por versículo" },
+      {
+        type: "table" as const,
+        caption: "Resumo de Isaías 9:1-7 — da escuridão da Galileia ao governo do Príncipe da Paz",
+        headers: ["Versículo", "O que acontece", "Significado"],
+        rows: [
+          [
+            "Isaías 9:1",
+            "Zebulom e Naftali, antes humilhadas, serão glorificadas",
+            "A Galileia, primeira a sofrer com a Assíria, será a primeira a ver a luz",
+          ],
+          [
+            "Isaías 9:2",
+            "O povo em trevas vê uma grande luz",
+            "Deus inverte a noite da opressão; Mateus 4:16 cita este versículo sobre Jesus",
+          ],
+          [
+            "Isaías 9:3-5",
+            "Alegria, jugo quebrado e fim da guerra",
+            "Libertação completa, como no dia de Midiã (Juízes 7)",
+          ],
+          [
+            "Isaías 9:6",
+            "Um menino nasce e recebe quatro títulos reais",
+            "O Rei prometido é humano (nasceu) e divino (Deus Forte)",
+          ],
+          [
+            "Isaías 9:7",
+            "Governo sem fim sobre o trono de Davi",
+            "Reino de justiça e paz sustentado pelo zelo do Senhor",
+          ],
+        ],
+      },
+      { type: "h2" as const, text: "Contexto histórico: Assíria, Acaz e a Galileia humilhada" },
+      {
+        type: "p" as const,
+        text: "Isaías profetizou no século VIII a.C., quando Tiglate-Pileser III, rei da Assíria, avançava sobre Israel. Em 734–732 a.C. os assírios tomaram a Galileia — terras de Zebulom e Naftali — e deportaram parte do povo (2 Reis 15:29). Judá, governado por Acaz, vivia pressionado pela guerra siro-efraimita e tentado a buscar socorro humano em vez de confiar em Deus. É nesse cenário que Isaías 9 promete luz exatamente onde a escuridão começou. Veja o cumprimento do nascimento em [Lucas 2 explicado: o nascimento de Jesus](/blog/lucas-2-explicado-nascimento-de-jesus) e o Servo que sofreria por esse Reino em [Isaías 53 explicado: o Servo Sofredor](/blog/isaias-53-explicado-o-servo-sofredor).",
+      },
+      {
+        type: "p" as const,
+        text: "Continue o estudo com [Isaías 40 explicado: consolai o meu povo](/blog/isaias-40-explicado-consolai-meu-povo), [Salmo 2 explicado: o Filho e o cetro de ferro](/blog/salmo-2-explicado-filho-cetro-de-ferro) e [João 1 explicado: o Verbo se fez carne](/blog/joao-1-explicado-verbo-se-fez-carne), que mostram o mesmo Rei prometido sob outros ângulos.",
+      },
+    );
+    p.faqItems?.push(
+      {
+        question: "Qual é o contexto histórico de Isaías 9?",
+        answer:
+          "Isaías 9 foi anunciado no século VIII a.C., durante a expansão da Assíria de Tiglate-Pileser III, que humilhou a Galileia (Zebulom e Naftali) em 734–732 a.C. A promessa de luz nasce sobre a região mais atingida pela invasão.",
+      },
+      {
+        question: "Por que Mateus cita Isaías 9 sobre a Galileia?",
+        answer:
+          "Mateus 4:12-16 cita Isaías 9:1-2 ao narrar o início do ministério de Jesus na Galileia, mostrando que a luz prometida chegou justamente à terra antes humilhada pela Assíria.",
+      },
+    );
+  }
+}
 
 const lote20Studies = [
   {
